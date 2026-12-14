@@ -67,6 +67,7 @@ async function main(){
   if (!Array.isArray(projects) || !projects.length) throw new Error('Invalid or empty projects.json');
   const errors=[];
   for(const p of projects){try{await generateOne(p);}catch(e){errors.push(`${p.slug}: ${e.message}`);console.error(errors.at(-1));}}
-  if(errors.length) throw new Error(`${errors.length} previews failed; existing workflow will not commit partial results.\n${errors.join('\n')}`);
+  if(errors.length === projects.length) throw new Error('All previews failed; nothing to publish');
+  if(errors.length) console.warn(`${errors.length} previews skipped; successful previews will be saved.\n${errors.join('\n')}`);
 }
 main().catch(e=>{console.error(e);process.exitCode=1;});
