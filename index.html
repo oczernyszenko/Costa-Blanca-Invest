@@ -1072,7 +1072,9 @@
       }
     }
   
-.directions-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.bank-note,.extra-links{text-align:center;margin-top:22px;padding:16px;border-top:1px solid var(--line)}.extra-links a{color:var(--primary-dark);text-decoration:underline}.featured-price{font-size:23px;font-weight:600;color:var(--primary-dark)}#resale{display:flex;align-items:center;background:var(--primary-pale)}@media(max-width:768px){.directions-grid{grid-template-columns:1fr}}
+.directions-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.bank-note,.extra-links{text-align:center;margin-top:22px;padding:16px;border-top:1px solid var(--line)}.extra-links a{color:var(--primary-dark);text-decoration:underline}.featured-price{font-size:23px;font-weight:600;color:var(--primary-dark)}#directions .direction-card{display:flex;flex-direction:column;align-items:stretch;min-width:0}#directions .direction-card img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;flex-shrink:0}#directions .direction-card .card-body{flex:1;min-width:0}@media(max-width:768px){.directions-grid{grid-template-columns:1fr}}
+
+#featured .direction-card{display:flex;flex-direction:column;min-width:0}#featured .featured-media{position:relative;overflow:hidden}#featured .featured-media img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}#featured .featured-promo{position:absolute;top:14px;left:14px;max-width:calc(100% - 28px);z-index:2;background:#b91c1c;color:#fff;padding:9px 13px;border-radius:8px;font-size:14px;font-weight:600;line-height:1.35;box-shadow:0 3px 12px #0003}#featured .card-body{flex:1}
 </style>
 </head>
 <body>
@@ -1721,7 +1723,9 @@
           const item=featuredData.find(x=>x.slug===slug);const a=document.createElement('a');a.className='direction-card card-investments';
           const url=new URL('/pl/new-developments/xml-catalog/',location.origin);url.searchParams.set('slug',slug);if(state.currentLang!=='pl')url.searchParams.set('lang',state.currentLang);a.href=url.href;
           const title=slug==='penthouse-torrevieja'?'Dorotea 9':'Monteagudo 17';
-          if(item){const image=item.image||item.images?.[0];if(typeof image==='string'&&image){const img=document.createElement('img');img.src=image;img.alt=title;img.loading='lazy';img.decoding='async';a.append(img);}}
+          const promos={pl:['Ostatni penthouse! Gotowość 99%','Zainwestuj, póki obowiązują stare ceny!'],es:['¡Último ático! Obra al 99%','¡Invierte antes de que suban los precios!'],en:['Last penthouse! 99% complete','Invest while the old prices still apply!'],ru:['Последний пентхаус! Готовность 99%','Успейте инвестировать по старой цене!']};
+          const promo=(promos[state.currentLang]||promos.pl)[slug==='penthouse-torrevieja'?0:1];
+          if(item){const image=item.image||item.images?.[0];if(typeof image==='string'&&image){const media=document.createElement('div');media.className='featured-media';const img=document.createElement('img');img.src=image;img.alt=title;img.loading='lazy';img.decoding='async';const badge=document.createElement('span');badge.className='featured-promo';badge.textContent=promo;media.append(img,badge);a.append(media);}}
           const body=document.createElement('div');body.className='card-body';const h=document.createElement('h3');h.textContent=title;body.append(h);
           if(item?.price){const price=document.createElement('p');price.className='featured-price';price.textContent=item.price;body.append(price);}
           const label=document.createElement('span');label.textContent=t.view_offer+' →';body.append(label);a.append(body);grid.append(a);
