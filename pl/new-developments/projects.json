@@ -1,7 +1,633 @@
 [
   {
-    "slug": "bonalba-golf-hills",
+    "slug": "penthouse-torrevieja",
     "sortOrder": 1,
+    "catalogTier": "curated-premium",
+    "status": "active",
+    "title": "Dorotea 9",
+    "image": "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2026/12/10054198/conversions/property-399810-28-medium.jpg",
+    "images": [
+      "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2026/12/10054198/conversions/property-399810-28-medium.jpg",
+      "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2026/12/10054201/conversions/property-399810-31-medium.jpg",
+      "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/10/3703402/conversions/01K8333Z48YFHKG256TJ4D16SN-medium.jpg",
+      "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/10/3703399/conversions/01K8333YMZV9TT570A0EDXSKEZ-medium.jpg",
+      "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/10/3703400/conversions/01K8333YTNSZXFWSCKQ2HAAQA0-medium.jpg",
+      "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/10/3703401/conversions/01K8333YZJWW0F8AHCDGPJ82XD-medium.jpg",
+      "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/10/3703403/conversions/01K8333Z93JHDRRT8DSC8JJNEE-medium.jpg",
+      "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/10/3703404/conversions/01K8333ZE8632P9ZM7N06ASBCJ-medium.jpg",
+      "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/10/3703405/conversions/01K8333ZK0YHYACTZHZY0ZM52R-medium.jpg",
+      "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/10/3703406/conversions/01K8333ZQWKEEJK5Y7FV4EXAXW-medium.jpg",
+      "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/10/3703407/conversions/01K8333ZWW9A2EMKATZHQ06546-medium.jpg",
+      "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/10/3703408/conversions/01K83340211KKEKZYJY3RYAG52-medium.jpg",
+      "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/10/3703409/conversions/01K833406H7GFWRAY8VZXAGWZ2-medium.jpg",
+      "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/10/3703410/conversions/01K83340AHAT8JTYG7C3AQ868D-medium.jpg",
+      "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/10/3703411/conversions/01K83340EP1NRM1PT6FAYFVNSP-medium.jpg",
+      "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/10/3703412/conversions/01K83340JV2NZ9NQ63QK20R4FY-medium.jpg",
+      "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/10/3703413/conversions/01K83340Q1D6J3M8VGN5DZK1ZA-medium.jpg",
+      "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/10/3703414/conversions/01K83340TY0ABV9MGKY8QGB4KG-medium.jpg",
+      "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/10/3703415/conversions/01K83340ZAP4BN2X18Y417Q3RW-medium.jpg",
+      "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/10/3703416/conversions/01K8334138ECNW6KFPVFPW7GMH-medium.jpg",
+      "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/10/3703417/conversions/01K833417E90T6TGEEM0XKNBQH-medium.jpg",
+      "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/10/3703418/conversions/01K83341BDY0RGNFBRHKBFYK85-medium.jpg",
+      "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/10/3703419/conversions/01K83341FV9WNBVY7BFGN4B7JD-medium.jpg",
+      "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/10/3703420/conversions/01K83341MERKYPPVM4M3XE3HDQ-medium.jpg",
+      "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/10/3703421/conversions/01K83341RHJTGMZG867PCDGQSN-medium.jpg",
+      "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2026/12/10054207/conversions/HijBWZhvV2IR44xChcw8TZb3DklDU8MEAQgc7SDE-medium.jpg",
+      "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2026/12/10054208/conversions/86Gw3QSnt5qw35W5CanJhD2cBDHdJPuBLjDqb1VO-medium.jpg",
+      "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2026/12/10054209/conversions/57Go0qmvFdsnpUWPfP939YQePHhmDICb12ikWZQM-medium.jpg",
+      "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2026/12/10054210/conversions/c5QPmzO8uHCXP41GYdw5yBZAhwQ97Wv69kxIZ4Fl-medium.jpg",
+      "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2026/12/10054211/conversions/sNXCsPIvXLR9OPg4XD3vV8BfDtZa2kilHanv3rRO-medium.jpg",
+      "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2026/12/10054212/conversions/KpcNwKpScQ2JRsPgo9uFxdgL8iKDAyPxMjqNzcxn-medium.jpg"
+    ],
+    "href": "/pl/new-developments/xml-catalog/?slug=penthouse-torrevieja",
+    "price": "325 000 €",
+    "priceValue": 325000,
+    "currency": "EUR",
+    "filterLocation": "torrevieja",
+    "meta": "Torrevieja · Costa Blanca South",
+    "desc": "Ostatni gotowy penthouse Dorotea 9 w Torrevieja: 3 sypialnie, 2 łazienki, 71 m² powierzchni i prywatne solarium 63 m².",
+    "chip": "Penthouse",
+    "seoTitle": "Dorotea 9 | Nowa inwestycja Costa Blanca",
+    "seoDescription": "Ostatni gotowy penthouse Dorotea 9 w Torrevieja: 3 sypialnie, 2 łazienki, 71 m² powierzchni i prywatne solarium 63 m².",
+    "keywords": [
+      "Dorotea 9",
+      "Torrevieja · Costa Blanca South",
+      "Penthouse",
+      "nieruchomości Costa Blanca",
+      "nowe inwestycje Hiszpania",
+      "zakup bez prowizji",
+      "Costa Blanca Invest"
+    ],
+    "badges": [
+      "Penthouse",
+      "Torrevieja · Costa Blanca South",
+      "Curated premium"
+    ],
+    "cta": {
+      "pl": "Poproś o aktualną dostępność",
+      "es": "Solicitar disponibilidad actual",
+      "en": "Request current availability",
+      "ru": "Запросить актуальную доступность"
+    },
+    "contact": {
+      "name": "Olga",
+      "phone": "+34 604 158 859",
+      "email": "olga@a1invest4u.com",
+      "whatsapp": "+34604158859"
+    },
+    "objectCode": "778",
+    "publicCode": "CBI-778",
+    "canonicalSlug": "penthouse-torrevieja",
+    "shareSlug": "penthouse-torrevieja",
+    "location": {
+      "country": "Spain",
+      "province": "Alicante",
+      "city": "Torrevieja",
+      "area": "Costa Blanca",
+      "address": "Torrevieja · Costa Blanca South",
+      "filterLocation": "torrevieja",
+      "distanceToSea": null,
+      "distanceToBeach": null,
+      "latitude": null,
+      "longitude": null,
+      "mapUrl": ""
+    },
+    "pricing": {
+      "currency": "EUR",
+      "priceText": "325 000 €",
+      "priceFrom": 325000,
+      "priceTo": 325000,
+      "priceStatus": "published",
+      "commission": "no_buyer_commission"
+    },
+    "specs": {
+      "propertyType": "Penthouse",
+      "bedrooms": "3",
+      "bathrooms": "2",
+      "builtArea": "71 m²",
+      "terraceArea": "63 m²",
+      "plotArea": null,
+      "pool": null,
+      "parking": null
+    },
+    "construction": {
+      "deliveryYear": null,
+      "status": "completed",
+      "paymentPlan": ""
+    },
+    "media": {
+      "mainImage": "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2026/12/10054198/conversions/property-399810-28-medium.jpg",
+      "gallery": [
+        "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2026/12/10054198/conversions/property-399810-28-medium.jpg",
+        "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2026/12/10054201/conversions/property-399810-31-medium.jpg",
+        "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/10/3703402/conversions/01K8333Z48YFHKG256TJ4D16SN-medium.jpg",
+        "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/10/3703399/conversions/01K8333YMZV9TT570A0EDXSKEZ-medium.jpg",
+        "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/10/3703400/conversions/01K8333YTNSZXFWSCKQ2HAAQA0-medium.jpg",
+        "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/10/3703401/conversions/01K8333YZJWW0F8AHCDGPJ82XD-medium.jpg",
+        "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/10/3703403/conversions/01K8333Z93JHDRRT8DSC8JJNEE-medium.jpg",
+        "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/10/3703404/conversions/01K8333ZE8632P9ZM7N06ASBCJ-medium.jpg",
+        "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/10/3703405/conversions/01K8333ZK0YHYACTZHZY0ZM52R-medium.jpg",
+        "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/10/3703406/conversions/01K8333ZQWKEEJK5Y7FV4EXAXW-medium.jpg",
+        "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/10/3703407/conversions/01K8333ZWW9A2EMKATZHQ06546-medium.jpg",
+        "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/10/3703408/conversions/01K83340211KKEKZYJY3RYAG52-medium.jpg",
+        "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/10/3703409/conversions/01K833406H7GFWRAY8VZXAGWZ2-medium.jpg",
+        "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/10/3703410/conversions/01K83340AHAT8JTYG7C3AQ868D-medium.jpg",
+        "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/10/3703411/conversions/01K83340EP1NRM1PT6FAYFVNSP-medium.jpg",
+        "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/10/3703412/conversions/01K83340JV2NZ9NQ63QK20R4FY-medium.jpg",
+        "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/10/3703413/conversions/01K83340Q1D6J3M8VGN5DZK1ZA-medium.jpg",
+        "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/10/3703414/conversions/01K83340TY0ABV9MGKY8QGB4KG-medium.jpg",
+        "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/10/3703415/conversions/01K83340ZAP4BN2X18Y417Q3RW-medium.jpg",
+        "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/10/3703416/conversions/01K8334138ECNW6KFPVFPW7GMH-medium.jpg",
+        "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/10/3703417/conversions/01K833417E90T6TGEEM0XKNBQH-medium.jpg",
+        "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/10/3703418/conversions/01K83341BDY0RGNFBRHKBFYK85-medium.jpg",
+        "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/10/3703419/conversions/01K83341FV9WNBVY7BFGN4B7JD-medium.jpg",
+        "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/10/3703420/conversions/01K83341MERKYPPVM4M3XE3HDQ-medium.jpg",
+        "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/10/3703421/conversions/01K83341RHJTGMZG867PCDGQSN-medium.jpg",
+        "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2026/12/10054207/conversions/HijBWZhvV2IR44xChcw8TZb3DklDU8MEAQgc7SDE-medium.jpg",
+        "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2026/12/10054208/conversions/86Gw3QSnt5qw35W5CanJhD2cBDHdJPuBLjDqb1VO-medium.jpg",
+        "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2026/12/10054209/conversions/57Go0qmvFdsnpUWPfP939YQePHhmDICb12ikWZQM-medium.jpg",
+        "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2026/12/10054210/conversions/c5QPmzO8uHCXP41GYdw5yBZAhwQ97Wv69kxIZ4Fl-medium.jpg",
+        "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2026/12/10054211/conversions/sNXCsPIvXLR9OPg4XD3vV8BfDtZa2kilHanv3rRO-medium.jpg",
+        "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2026/12/10054212/conversions/KpcNwKpScQ2JRsPgo9uFxdgL8iKDAyPxMjqNzcxn-medium.jpg"
+      ],
+      "floorPlans": [],
+      "documents": [],
+      "imageOptimized": {
+        "src": "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2026/12/10054198/conversions/property-399810-28-medium.jpg",
+        "loading": "eager",
+        "fetchPriority": "high",
+        "decoding": "async"
+      },
+      "galleryOptimized": [
+        {
+          "src": "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2026/12/10054198/conversions/property-399810-28-medium.jpg",
+          "loading": "lazy",
+          "decoding": "async"
+        },
+        {
+          "src": "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2026/12/10054201/conversions/property-399810-31-medium.jpg",
+          "loading": "lazy",
+          "decoding": "async"
+        },
+        {
+          "src": "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/10/3703402/conversions/01K8333Z48YFHKG256TJ4D16SN-medium.jpg",
+          "loading": "lazy",
+          "decoding": "async"
+        },
+        {
+          "src": "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/10/3703399/conversions/01K8333YMZV9TT570A0EDXSKEZ-medium.jpg",
+          "loading": "lazy",
+          "decoding": "async"
+        },
+        {
+          "src": "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/10/3703400/conversions/01K8333YTNSZXFWSCKQ2HAAQA0-medium.jpg",
+          "loading": "lazy",
+          "decoding": "async"
+        },
+        {
+          "src": "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/10/3703401/conversions/01K8333YZJWW0F8AHCDGPJ82XD-medium.jpg",
+          "loading": "lazy",
+          "decoding": "async"
+        },
+        {
+          "src": "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/10/3703403/conversions/01K8333Z93JHDRRT8DSC8JJNEE-medium.jpg",
+          "loading": "lazy",
+          "decoding": "async"
+        },
+        {
+          "src": "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/10/3703404/conversions/01K8333ZE8632P9ZM7N06ASBCJ-medium.jpg",
+          "loading": "lazy",
+          "decoding": "async"
+        },
+        {
+          "src": "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/10/3703405/conversions/01K8333ZK0YHYACTZHZY0ZM52R-medium.jpg",
+          "loading": "lazy",
+          "decoding": "async"
+        },
+        {
+          "src": "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/10/3703406/conversions/01K8333ZQWKEEJK5Y7FV4EXAXW-medium.jpg",
+          "loading": "lazy",
+          "decoding": "async"
+        },
+        {
+          "src": "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/10/3703407/conversions/01K8333ZWW9A2EMKATZHQ06546-medium.jpg",
+          "loading": "lazy",
+          "decoding": "async"
+        },
+        {
+          "src": "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/10/3703408/conversions/01K83340211KKEKZYJY3RYAG52-medium.jpg",
+          "loading": "lazy",
+          "decoding": "async"
+        },
+        {
+          "src": "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/10/3703409/conversions/01K833406H7GFWRAY8VZXAGWZ2-medium.jpg",
+          "loading": "lazy",
+          "decoding": "async"
+        },
+        {
+          "src": "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/10/3703410/conversions/01K83340AHAT8JTYG7C3AQ868D-medium.jpg",
+          "loading": "lazy",
+          "decoding": "async"
+        },
+        {
+          "src": "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/10/3703411/conversions/01K83340EP1NRM1PT6FAYFVNSP-medium.jpg",
+          "loading": "lazy",
+          "decoding": "async"
+        },
+        {
+          "src": "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/10/3703412/conversions/01K83340JV2NZ9NQ63QK20R4FY-medium.jpg",
+          "loading": "lazy",
+          "decoding": "async"
+        },
+        {
+          "src": "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/10/3703413/conversions/01K83340Q1D6J3M8VGN5DZK1ZA-medium.jpg",
+          "loading": "lazy",
+          "decoding": "async"
+        },
+        {
+          "src": "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/10/3703414/conversions/01K83340TY0ABV9MGKY8QGB4KG-medium.jpg",
+          "loading": "lazy",
+          "decoding": "async"
+        },
+        {
+          "src": "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/10/3703415/conversions/01K83340ZAP4BN2X18Y417Q3RW-medium.jpg",
+          "loading": "lazy",
+          "decoding": "async"
+        },
+        {
+          "src": "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/10/3703416/conversions/01K8334138ECNW6KFPVFPW7GMH-medium.jpg",
+          "loading": "lazy",
+          "decoding": "async"
+        },
+        {
+          "src": "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/10/3703417/conversions/01K833417E90T6TGEEM0XKNBQH-medium.jpg",
+          "loading": "lazy",
+          "decoding": "async"
+        },
+        {
+          "src": "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/10/3703418/conversions/01K83341BDY0RGNFBRHKBFYK85-medium.jpg",
+          "loading": "lazy",
+          "decoding": "async"
+        },
+        {
+          "src": "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/10/3703419/conversions/01K83341FV9WNBVY7BFGN4B7JD-medium.jpg",
+          "loading": "lazy",
+          "decoding": "async"
+        },
+        {
+          "src": "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/10/3703420/conversions/01K83341MERKYPPVM4M3XE3HDQ-medium.jpg",
+          "loading": "lazy",
+          "decoding": "async"
+        },
+        {
+          "src": "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/10/3703421/conversions/01K83341RHJTGMZG867PCDGQSN-medium.jpg",
+          "loading": "lazy",
+          "decoding": "async"
+        },
+        {
+          "src": "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2026/12/10054207/conversions/HijBWZhvV2IR44xChcw8TZb3DklDU8MEAQgc7SDE-medium.jpg",
+          "loading": "lazy",
+          "decoding": "async"
+        },
+        {
+          "src": "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2026/12/10054208/conversions/86Gw3QSnt5qw35W5CanJhD2cBDHdJPuBLjDqb1VO-medium.jpg",
+          "loading": "lazy",
+          "decoding": "async"
+        },
+        {
+          "src": "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2026/12/10054209/conversions/57Go0qmvFdsnpUWPfP939YQePHhmDICb12ikWZQM-medium.jpg",
+          "loading": "lazy",
+          "decoding": "async"
+        },
+        {
+          "src": "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2026/12/10054210/conversions/c5QPmzO8uHCXP41GYdw5yBZAhwQ97Wv69kxIZ4Fl-medium.jpg",
+          "loading": "lazy",
+          "decoding": "async"
+        },
+        {
+          "src": "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2026/12/10054211/conversions/sNXCsPIvXLR9OPg4XD3vV8BfDtZa2kilHanv3rRO-medium.jpg",
+          "loading": "lazy",
+          "decoding": "async"
+        },
+        {
+          "src": "https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2026/12/10054212/conversions/KpcNwKpScQ2JRsPgo9uFxdgL8iKDAyPxMjqNzcxn-medium.jpg",
+          "loading": "lazy",
+          "decoding": "async"
+        }
+      ]
+    },
+    "floorPlans": [],
+    "documents": [],
+    "translations": {
+      "pl": {
+        "title": "Dorotea 9",
+        "meta": "Torrevieja · Costa Blanca South",
+        "price": "325 000 €",
+        "desc": "Ostatni gotowy penthouse Dorotea 9 w Torrevieja: 3 sypialnie, 2 łazienki, 71 m² powierzchni i prywatne solarium 63 m².",
+        "chip": "Penthouse",
+        "alt": "Dorotea 9 — Costa Blanca Invest",
+        "shortIntro": "Ostatni gotowy penthouse Dorotea 9 w Torrevieja: 3 sypialnie, 2 łazienki, 71 m² powierzchni i prywatne solarium 63 m².",
+        "pageDescription": "Ostatni gotowy penthouse Dorotea 9 w Torrevieja: 3 sypialnie, 2 łazienki, 71 m² powierzchni i prywatne solarium 63 m².",
+        "seoTitle": "Dorotea 9 | Nowa inwestycja Costa Blanca",
+        "seoDescription": "Ostatni gotowy penthouse Dorotea 9 w Torrevieja: 3 sypialnie, 2 łazienki, 71 m² powierzchni i prywatne solarium 63 m².",
+        "focusKeyword": "Dorotea 9 Costa Blanca"
+      },
+      "es": {
+        "title": "Dorotea 9",
+        "meta": "Torrevieja · Costa Blanca South",
+        "price": "325 000 €",
+        "desc": "Último ático terminado de Dorotea 9 en Torrevieja: 3 dormitorios, 2 baños, 71 m² y solárium privado de 63 m².",
+        "chip": "Ático",
+        "alt": "Dorotea 9 — Costa Blanca Invest",
+        "shortIntro": "Último ático terminado de Dorotea 9 en Torrevieja: 3 dormitorios, 2 baños, 71 m² y solárium privado de 63 m².",
+        "pageDescription": "Último ático terminado de Dorotea 9 en Torrevieja: 3 dormitorios, 2 baños, 71 m² y solárium privado de 63 m².",
+        "seoTitle": "Dorotea 9 | Obra nueva en Costa Blanca",
+        "seoDescription": "Último ático terminado de Dorotea 9 en Torrevieja: 3 dormitorios, 2 baños, 71 m² y solárium privado de 63 m².",
+        "focusKeyword": "Dorotea 9 Costa Blanca"
+      },
+      "en": {
+        "title": "Dorotea 9",
+        "meta": "Torrevieja · Costa Blanca South",
+        "price": "325 000 €",
+        "desc": "Last completed penthouse at Dorotea 9 in Torrevieja: 3 bedrooms, 2 bathrooms, 71 m² and a 63 m² private solarium.",
+        "chip": "Penthouse",
+        "alt": "Dorotea 9 — Costa Blanca Invest",
+        "shortIntro": "Last completed penthouse at Dorotea 9 in Torrevieja: 3 bedrooms, 2 bathrooms, 71 m² and a 63 m² private solarium.",
+        "pageDescription": "Last completed penthouse at Dorotea 9 in Torrevieja: 3 bedrooms, 2 bathrooms, 71 m² and a 63 m² private solarium.",
+        "seoTitle": "Dorotea 9 | New development on Costa Blanca",
+        "seoDescription": "Last completed penthouse at Dorotea 9 in Torrevieja: 3 bedrooms, 2 bathrooms, 71 m² and a 63 m² private solarium.",
+        "focusKeyword": "Dorotea 9 Costa Blanca"
+      },
+      "ru": {
+        "title": "Dorotea 9",
+        "meta": "Torrevieja · Costa Blanca South",
+        "price": "325 000 €",
+        "desc": "Последний готовый пентхаус Dorotea 9 в Торревьехе: 3 спальни, 2 санузла, 71 м² и частный солярий 63 м².",
+        "chip": "Пентхаус",
+        "alt": "Dorotea 9 — Costa Blanca Invest",
+        "shortIntro": "Последний готовый пентхаус Dorotea 9 в Торревьехе: 3 спальни, 2 санузла, 71 м² и частный солярий 63 м².",
+        "pageDescription": "Последний готовый пентхаус Dorotea 9 в Торревьехе: 3 спальни, 2 санузла, 71 м² и частный солярий 63 м².",
+        "seoTitle": "Dorotea 9 | Новостройка на Costa Blanca",
+        "seoDescription": "Последний готовый пентхаус Dorotea 9 в Торревьехе: 3 спальни, 2 санузла, 71 м² и частный солярий 63 м².",
+        "focusKeyword": "Dorotea 9 Costa Blanca"
+      }
+    },
+    "shortIntro": {
+      "pl": "Ostatni gotowy penthouse Dorotea 9 w Torrevieja: 3 sypialnie, 2 łazienki, 71 m² powierzchni i prywatne solarium 63 m².",
+      "es": "Último ático terminado de Dorotea 9 en Torrevieja: 3 dormitorios, 2 baños, 71 m² y solárium privado de 63 m².",
+      "en": "Last completed penthouse at Dorotea 9 in Torrevieja: 3 bedrooms, 2 bathrooms, 71 m² and a 63 m² private solarium.",
+      "ru": "Последний готовый пентхаус Dorotea 9 в Торревьехе: 3 спальни, 2 санузла, 71 м² и частный солярий 63 м²."
+    },
+    "seoDescriptionMultilang": {
+      "pl": "Ostatni gotowy penthouse Dorotea 9 w Torrevieja: 3 sypialnie, 2 łazienki, 71 m² powierzchni i prywatne solarium 63 m².",
+      "es": "Último ático terminado de Dorotea 9 en Torrevieja: 3 dormitorios, 2 baños, 71 m² y solárium privado de 63 m².",
+      "en": "Last completed penthouse at Dorotea 9 in Torrevieja: 3 bedrooms, 2 bathrooms, 71 m² and a 63 m² private solarium.",
+      "ru": "Последний готовый пентхаус Dorotea 9 в Торревьехе: 3 спальни, 2 санузла, 71 м² и частный солярий 63 м²."
+    },
+    "seoFinalMultilang": {
+      "pl": {
+        "title": "Dorotea 9 | Nowa inwestycja Costa Blanca",
+        "description": "Ostatni gotowy penthouse Dorotea 9 w Torrevieja: 3 sypialnie, 2 łazienki, 71 m² powierzchni i prywatne solarium 63 m².",
+        "focusKeyword": "Dorotea 9 Costa Blanca",
+        "robots": "index,follow,max-image-preview:large"
+      },
+      "es": {
+        "title": "Dorotea 9 | Obra nueva en Costa Blanca",
+        "description": "Último ático terminado de Dorotea 9 en Torrevieja: 3 dormitorios, 2 baños, 71 m² y solárium privado de 63 m².",
+        "focusKeyword": "Dorotea 9 Costa Blanca",
+        "robots": "index,follow,max-image-preview:large"
+      },
+      "en": {
+        "title": "Dorotea 9 | New development on Costa Blanca",
+        "description": "Last completed penthouse at Dorotea 9 in Torrevieja: 3 bedrooms, 2 bathrooms, 71 m² and a 63 m² private solarium.",
+        "focusKeyword": "Dorotea 9 Costa Blanca",
+        "robots": "index,follow,max-image-preview:large"
+      },
+      "ru": {
+        "title": "Dorotea 9 | Новостройка на Costa Blanca",
+        "description": "Последний готовый пентхаус Dorotea 9 в Торревьехе: 3 спальни, 2 санузла, 71 м² и частный солярий 63 м².",
+        "focusKeyword": "Dorotea 9 Costa Blanca",
+        "robots": "index,follow,max-image-preview:large"
+      }
+    },
+    "keyFactsMultilang": {
+      "pl": [
+        {
+          "key": "area",
+          "label": "Powierzchnia",
+          "value": "71 m²"
+        },
+        {
+          "key": "bedrooms",
+          "label": "Sypialnie",
+          "value": "3"
+        },
+        {
+          "key": "bathrooms",
+          "label": "Łazienki",
+          "value": "2"
+        },
+        {
+          "key": "terrace",
+          "label": "Taras",
+          "value": "63 m²"
+        },
+        {
+          "key": "location",
+          "label": "Lokalizacja",
+          "value": "Torrevieja · Costa Blanca South"
+        },
+        {
+          "key": "available",
+          "label": "Dostępne",
+          "value": "1"
+        },
+        {
+          "key": "price",
+          "label": "Cena",
+          "value": "325 000 €"
+        },
+        {
+          "key": "type",
+          "label": "Typ",
+          "value": "Penthouse"
+        }
+      ],
+      "es": [
+        {
+          "key": "area",
+          "label": "Superficie",
+          "value": "71 m²"
+        },
+        {
+          "key": "bedrooms",
+          "label": "Dormitorios",
+          "value": "3"
+        },
+        {
+          "key": "bathrooms",
+          "label": "Baños",
+          "value": "2"
+        },
+        {
+          "key": "terrace",
+          "label": "Terraza",
+          "value": "63 m²"
+        },
+        {
+          "key": "location",
+          "label": "Ubicación",
+          "value": "Torrevieja · Costa Blanca South"
+        },
+        {
+          "key": "available",
+          "label": "Disponibles",
+          "value": "1"
+        },
+        {
+          "key": "price",
+          "label": "Precio",
+          "value": "325 000 €"
+        },
+        {
+          "key": "type",
+          "label": "Tipo",
+          "value": "Ático"
+        }
+      ],
+      "en": [
+        {
+          "key": "area",
+          "label": "Area",
+          "value": "71 m²"
+        },
+        {
+          "key": "bedrooms",
+          "label": "Bedrooms",
+          "value": "3"
+        },
+        {
+          "key": "bathrooms",
+          "label": "Bathrooms",
+          "value": "2"
+        },
+        {
+          "key": "terrace",
+          "label": "Terrace",
+          "value": "63 m²"
+        },
+        {
+          "key": "location",
+          "label": "Location",
+          "value": "Torrevieja · Costa Blanca South"
+        },
+        {
+          "key": "available",
+          "label": "Available",
+          "value": "1"
+        },
+        {
+          "key": "price",
+          "label": "Price",
+          "value": "325 000 €"
+        },
+        {
+          "key": "type",
+          "label": "Type",
+          "value": "Penthouse"
+        }
+      ],
+      "ru": [
+        {
+          "key": "area",
+          "label": "Площадь",
+          "value": "71 m²"
+        },
+        {
+          "key": "bedrooms",
+          "label": "Спальни",
+          "value": "3"
+        },
+        {
+          "key": "bathrooms",
+          "label": "Ванные",
+          "value": "2"
+        },
+        {
+          "key": "terrace",
+          "label": "Терраса",
+          "value": "63 m²"
+        },
+        {
+          "key": "location",
+          "label": "Локация",
+          "value": "Torrevieja · Costa Blanca South"
+        },
+        {
+          "key": "available",
+          "label": "Доступно",
+          "value": "1"
+        },
+        {
+          "key": "price",
+          "label": "Цена",
+          "value": "325 000 €"
+        },
+        {
+          "key": "type",
+          "label": "Тип",
+          "value": "Пентхаус"
+        }
+      ]
+    },
+    "templateVisibility": {
+      "showSeoDescription": true,
+      "showKeyFacts": true,
+      "showGallery": true,
+      "showContactForm": true,
+      "showRelated": true,
+      "showFloorPlans": false,
+      "showDocuments": false,
+      "showAmenities": false,
+      "showWhyThisProject": false,
+      "showIdealFor": false,
+      "showInvestmentBlock": false,
+      "showDeveloperPublic": false,
+      "showSpecification": false
+    },
+    "renderBlocks": {
+      "hero": true,
+      "gallery": true,
+      "keyFacts": true,
+      "seoDescription": true,
+      "contact": true,
+      "related": true,
+      "floorPlans": false,
+      "documents": false,
+      "hideWhyThisProject": true,
+      "hideIdealFor": true,
+      "hideAmenitiesAsSeparateBlock": true,
+      "hideInvestmentDescription": true,
+      "hideStatusActive": true,
+      "hideTechnicalJson": true
+    },
+    "dataQuality": {
+      "missingKeyFacts": [
+        "beach"
+      ],
+      "hasPriceRange": false,
+      "hasAreaRange": false,
+      "hasBedroomRange": false,
+      "rangeLogicOk": true,
+      "uniquePhotosCount": 4,
+      "notes": "Clean curated JSON. Missing values are intentionally not invented; confirm with developer/source before publishing as facts."
+    },
+    "version": "2026-05-13-curated-premium-clean-final-v3",
+    "availableUnits": 1
+  },
+  {
+    "slug": "bonalba-golf-hills",
+    "sortOrder": 2,
     "catalogTier": "curated-premium",
     "status": "active",
     "title": "Bonalba Golf Hills",
@@ -390,346 +1016,6 @@
       "hasPriceRange": true,
       "hasAreaRange": true,
       "hasBedroomRange": true,
-      "rangeLogicOk": true,
-      "uniquePhotosCount": 4,
-      "notes": "Clean curated JSON. Missing values are intentionally not invented; confirm with developer/source before publishing as facts."
-    },
-    "version": "2026-05-13-curated-premium-clean-final-v3"
-  },
-  {
-    "slug": "penthouse-torrevieja",
-    "sortOrder": 2,
-    "catalogTier": "curated-premium",
-    "status": "active",
-    "title": "Penthouse Torrevieja",
-    "image": "https://costa-blanca-invest.com/pl/new-developments/penthouse-torrevieja/1.jpg",
-    "images": [
-      "https://costa-blanca-invest.com/pl/new-developments/penthouse-torrevieja/1.jpg",
-      "https://costa-blanca-invest.com/pl/new-developments/penthouse-torrevieja/2.jpg",
-      "https://costa-blanca-invest.com/pl/new-developments/penthouse-torrevieja/3.jpg",
-      "https://costa-blanca-invest.com/pl/new-developments/penthouse-torrevieja/4.jpg"
-    ],
-    "href": "/pl/new-developments/xml-catalog/?slug=penthouse-torrevieja",
-    "price": "305 000 €",
-    "priceValue": 305000,
-    "currency": "EUR",
-    "filterLocation": "torrevieja",
-    "meta": "Torrevieja · Costa Blanca South",
-    "desc": "Penthouse Torrevieja to propozycja dla klientów, którzy szukają prywatnej przestrzeni na górnej kondygnacji, dobrego światła i wygodnego dostępu do usług Costa Blanca South.",
-    "chip": "Penthouse",
-    "seoTitle": "Penthouse Torrevieja | Nowa inwestycja Costa Blanca",
-    "seoDescription": "Penthouse Torrevieja to propozycja dla klientów, którzy szukają prywatnej przestrzeni na górnej kondygnacji, dobrego światła i wygodnego dostępu do usług…",
-    "keywords": [
-      "Penthouse Torrevieja",
-      "Torrevieja · Costa Blanca South",
-      "Penthouse",
-      "nieruchomości Costa Blanca",
-      "nowe inwestycje Hiszpania",
-      "zakup bez prowizji",
-      "Costa Blanca Invest"
-    ],
-    "badges": [
-      "Penthouse",
-      "Torrevieja · Costa Blanca South",
-      "Curated premium"
-    ],
-    "cta": {
-      "pl": "Poproś o aktualną dostępność",
-      "es": "Solicitar disponibilidad actual",
-      "en": "Request current availability",
-      "ru": "Запросить актуальную доступность"
-    },
-    "contact": {
-      "name": "Olga",
-      "phone": "+34 604 158 859",
-      "email": "olga@a1invest4u.com",
-      "whatsapp": "+34604158859"
-    },
-    "objectCode": "778",
-    "publicCode": "CBI-778",
-    "canonicalSlug": "penthouse-torrevieja",
-    "shareSlug": "penthouse-torrevieja",
-    "location": {
-      "country": "Spain",
-      "province": "Alicante",
-      "city": "Torrevieja",
-      "area": "Costa Blanca",
-      "address": "Torrevieja · Costa Blanca South",
-      "filterLocation": "torrevieja",
-      "distanceToSea": null,
-      "distanceToBeach": null,
-      "latitude": null,
-      "longitude": null,
-      "mapUrl": ""
-    },
-    "pricing": {
-      "currency": "EUR",
-      "priceText": "305 000 €",
-      "priceFrom": 305000,
-      "priceTo": 305000,
-      "priceStatus": "published",
-      "commission": "no_buyer_commission"
-    },
-    "specs": {
-      "propertyType": "Penthouse",
-      "bedrooms": null,
-      "bathrooms": null,
-      "builtArea": null,
-      "terraceArea": null,
-      "plotArea": null,
-      "pool": null,
-      "parking": null
-    },
-    "construction": {
-      "deliveryYear": null,
-      "status": "active",
-      "paymentPlan": ""
-    },
-    "media": {
-      "mainImage": "https://costa-blanca-invest.com/pl/new-developments/penthouse-torrevieja/1.jpg",
-      "gallery": [
-        "https://costa-blanca-invest.com/pl/new-developments/penthouse-torrevieja/1.jpg",
-        "https://costa-blanca-invest.com/pl/new-developments/penthouse-torrevieja/2.jpg",
-        "https://costa-blanca-invest.com/pl/new-developments/penthouse-torrevieja/3.jpg",
-        "https://costa-blanca-invest.com/pl/new-developments/penthouse-torrevieja/4.jpg"
-      ],
-      "floorPlans": [],
-      "documents": [],
-      "imageOptimized": {
-        "src": "https://costa-blanca-invest.com/pl/new-developments/penthouse-torrevieja/1.jpg",
-        "loading": "eager",
-        "fetchPriority": "high",
-        "decoding": "async"
-      },
-      "galleryOptimized": [
-        {
-          "src": "https://costa-blanca-invest.com/pl/new-developments/penthouse-torrevieja/1.jpg",
-          "loading": "lazy",
-          "decoding": "async"
-        },
-        {
-          "src": "https://costa-blanca-invest.com/pl/new-developments/penthouse-torrevieja/2.jpg",
-          "loading": "lazy",
-          "decoding": "async"
-        },
-        {
-          "src": "https://costa-blanca-invest.com/pl/new-developments/penthouse-torrevieja/3.jpg",
-          "loading": "lazy",
-          "decoding": "async"
-        },
-        {
-          "src": "https://costa-blanca-invest.com/pl/new-developments/penthouse-torrevieja/4.jpg",
-          "loading": "lazy",
-          "decoding": "async"
-        }
-      ]
-    },
-    "floorPlans": [],
-    "documents": [],
-    "translations": {
-      "pl": {
-        "title": "Penthouse Torrevieja",
-        "meta": "Torrevieja · Costa Blanca South",
-        "price": "305 000 €",
-        "desc": "Penthouse Torrevieja to propozycja dla klientów, którzy szukają prywatnej przestrzeni na górnej kondygnacji, dobrego światła i wygodnego dostępu do usług Costa Blanca South.",
-        "chip": "Penthouse",
-        "alt": "Penthouse Torrevieja — Costa Blanca Invest",
-        "shortIntro": "Penthouse Torrevieja to propozycja dla klientów, którzy szukają prywatnej przestrzeni na górnej kondygnacji, dobrego światła i wygodnego dostępu do usług Costa Blanca South.",
-        "pageDescription": "Penthouse Torrevieja to propozycja dla klientów, którzy szukają prywatnej przestrzeni na górnej kondygnacji, dobrego światła i wygodnego dostępu do usług Costa Blanca South. Format penthouse dobrze sprawdza się jako mieszkanie wakacyjne, adres do pracy zdalnej albo nieruchomość pod wynajem sezonowy. Costa Blanca Invest pomaga potwierdzić szczegóły układu, tarasu, dostępności oraz aktualne warunki zakupu.",
-        "seoTitle": "Penthouse Torrevieja | Nowa inwestycja Costa Blanca",
-        "seoDescription": "Penthouse Torrevieja to propozycja dla klientów, którzy szukają prywatnej przestrzeni na górnej kondygnacji, dobrego światła i wygodnego dostępu do usług…",
-        "focusKeyword": "Penthouse Torrevieja Costa Blanca"
-      },
-      "es": {
-        "title": "Penthouse Torrevieja",
-        "meta": "Torrevieja · Costa Blanca South",
-        "price": "305 000 €",
-        "desc": "Penthouse Torrevieja es una opción para compradores que buscan una vivienda en planta alta con privacidad, buena luz y acceso cómodo a los servicios de la Costa Blanca South.",
-        "chip": "Ático",
-        "alt": "Penthouse Torrevieja — Costa Blanca Invest",
-        "shortIntro": "Penthouse Torrevieja es una opción para compradores que buscan una vivienda en planta alta con privacidad, buena luz y acceso cómodo a los servicios de la Costa Blanca South.",
-        "pageDescription": "Penthouse Torrevieja es una opción para compradores que buscan una vivienda en planta alta con privacidad, buena luz y acceso cómodo a los servicios de la Costa Blanca South. El formato ático funciona bien como vivienda vacacional, base para teletrabajo o activo para alquiler de temporada. Costa Blanca Invest ayuda a confirmar distribución, terraza, disponibilidad y condiciones actuales de compra.",
-        "seoTitle": "Penthouse Torrevieja | Obra nueva en Costa Blanca",
-        "seoDescription": "Penthouse Torrevieja es una opción para compradores que buscan una vivienda en planta alta con privacidad, buena luz y acceso cómodo a los servicios de…",
-        "focusKeyword": "Penthouse Torrevieja Costa Blanca"
-      },
-      "en": {
-        "title": "Penthouse Torrevieja",
-        "meta": "Torrevieja · Costa Blanca South",
-        "price": "305 000 €",
-        "desc": "Penthouse Torrevieja is aimed at buyers looking for a private upper-floor home with natural light and easy access to Costa Blanca South services.",
-        "chip": "Penthouse",
-        "alt": "Penthouse Torrevieja — Costa Blanca Invest",
-        "shortIntro": "Penthouse Torrevieja is aimed at buyers looking for a private upper-floor home with natural light and easy access to Costa Blanca South services.",
-        "pageDescription": "Penthouse Torrevieja is aimed at buyers looking for a private upper-floor home with natural light and easy access to Costa Blanca South services. The penthouse format can work as a holiday base, remote-work address or seasonal rental asset. Costa Blanca Invest helps confirm layout details, terrace, availability and current purchase conditions.",
-        "seoTitle": "Penthouse Torrevieja | New development on Costa Blanca",
-        "seoDescription": "Penthouse Torrevieja is aimed at buyers looking for a private upper-floor home with natural light and easy access to Costa Blanca South services. The…",
-        "focusKeyword": "Penthouse Torrevieja Costa Blanca"
-      },
-      "ru": {
-        "title": "Penthouse Torrevieja",
-        "meta": "Torrevieja · Costa Blanca South",
-        "price": "305 000 €",
-        "desc": "Penthouse Torrevieja — вариант для покупателей, которым важны верхний этаж, приватность, свет и удобный доступ к инфраструктуре Costa Blanca South.",
-        "chip": "Пентхаус",
-        "alt": "Penthouse Torrevieja — Costa Blanca Invest",
-        "shortIntro": "Penthouse Torrevieja — вариант для покупателей, которым важны верхний этаж, приватность, свет и удобный доступ к инфраструктуре Costa Blanca South.",
-        "pageDescription": "Penthouse Torrevieja — вариант для покупателей, которым важны верхний этаж, приватность, свет и удобный доступ к инфраструктуре Costa Blanca South. Формат пентхауса подходит для отдыха, удалённой работы или сезонной аренды. Costa Blanca Invest помогает уточнить планировку, террасу, наличие и актуальные условия покупки.",
-        "seoTitle": "Penthouse Torrevieja | Новостройка на Costa Blanca",
-        "seoDescription": "Penthouse Torrevieja — вариант для покупателей, которым важны верхний этаж, приватность, свет и удобный доступ к инфраструктуре Costa Blanca South.…",
-        "focusKeyword": "Penthouse Torrevieja Costa Blanca"
-      }
-    },
-    "shortIntro": {
-      "pl": "Penthouse Torrevieja to propozycja dla klientów, którzy szukają prywatnej przestrzeni na górnej kondygnacji, dobrego światła i wygodnego dostępu do usług Costa Blanca South.",
-      "es": "Penthouse Torrevieja es una opción para compradores que buscan una vivienda en planta alta con privacidad, buena luz y acceso cómodo a los servicios de la Costa Blanca South.",
-      "en": "Penthouse Torrevieja is aimed at buyers looking for a private upper-floor home with natural light and easy access to Costa Blanca South services.",
-      "ru": "Penthouse Torrevieja — вариант для покупателей, которым важны верхний этаж, приватность, свет и удобный доступ к инфраструктуре Costa Blanca South."
-    },
-    "seoDescriptionMultilang": {
-      "pl": "Penthouse Torrevieja to propozycja dla klientów, którzy szukają prywatnej przestrzeni na górnej kondygnacji, dobrego światła i wygodnego dostępu do usług Costa Blanca South. Format penthouse dobrze sprawdza się jako mieszkanie wakacyjne, adres do pracy zdalnej albo nieruchomość pod wynajem sezonowy. Costa Blanca Invest pomaga potwierdzić szczegóły układu, tarasu, dostępności oraz aktualne warunki zakupu.",
-      "es": "Penthouse Torrevieja es una opción para compradores que buscan una vivienda en planta alta con privacidad, buena luz y acceso cómodo a los servicios de la Costa Blanca South. El formato ático funciona bien como vivienda vacacional, base para teletrabajo o activo para alquiler de temporada. Costa Blanca Invest ayuda a confirmar distribución, terraza, disponibilidad y condiciones actuales de compra.",
-      "en": "Penthouse Torrevieja is aimed at buyers looking for a private upper-floor home with natural light and easy access to Costa Blanca South services. The penthouse format can work as a holiday base, remote-work address or seasonal rental asset. Costa Blanca Invest helps confirm layout details, terrace, availability and current purchase conditions.",
-      "ru": "Penthouse Torrevieja — вариант для покупателей, которым важны верхний этаж, приватность, свет и удобный доступ к инфраструктуре Costa Blanca South. Формат пентхауса подходит для отдыха, удалённой работы или сезонной аренды. Costa Blanca Invest помогает уточнить планировку, террасу, наличие и актуальные условия покупки."
-    },
-    "seoFinalMultilang": {
-      "pl": {
-        "title": "Penthouse Torrevieja | Nowa inwestycja Costa Blanca",
-        "description": "Penthouse Torrevieja to propozycja dla klientów, którzy szukają prywatnej przestrzeni na górnej kondygnacji, dobrego światła i wygodnego dostępu do usług…",
-        "focusKeyword": "Penthouse Torrevieja Costa Blanca",
-        "robots": "index,follow,max-image-preview:large"
-      },
-      "es": {
-        "title": "Penthouse Torrevieja | Obra nueva en Costa Blanca",
-        "description": "Penthouse Torrevieja es una opción para compradores que buscan una vivienda en planta alta con privacidad, buena luz y acceso cómodo a los servicios de…",
-        "focusKeyword": "Penthouse Torrevieja Costa Blanca",
-        "robots": "index,follow,max-image-preview:large"
-      },
-      "en": {
-        "title": "Penthouse Torrevieja | New development on Costa Blanca",
-        "description": "Penthouse Torrevieja is aimed at buyers looking for a private upper-floor home with natural light and easy access to Costa Blanca South services. The…",
-        "focusKeyword": "Penthouse Torrevieja Costa Blanca",
-        "robots": "index,follow,max-image-preview:large"
-      },
-      "ru": {
-        "title": "Penthouse Torrevieja | Новостройка на Costa Blanca",
-        "description": "Penthouse Torrevieja — вариант для покупателей, которым важны верхний этаж, приватность, свет и удобный доступ к инфраструктуре Costa Blanca South.…",
-        "focusKeyword": "Penthouse Torrevieja Costa Blanca",
-        "robots": "index,follow,max-image-preview:large"
-      }
-    },
-    "keyFactsMultilang": {
-      "pl": [
-        {
-          "key": "location",
-          "label": "Lokalizacja",
-          "value": "Torrevieja · Costa Blanca South"
-        },
-        {
-          "key": "price",
-          "label": "Cena",
-          "value": "305 000 €"
-        },
-        {
-          "key": "type",
-          "label": "Typ",
-          "value": "Penthouse"
-        }
-      ],
-      "es": [
-        {
-          "key": "location",
-          "label": "Ubicación",
-          "value": "Torrevieja · Costa Blanca South"
-        },
-        {
-          "key": "price",
-          "label": "Precio",
-          "value": "305 000 €"
-        },
-        {
-          "key": "type",
-          "label": "Tipo",
-          "value": "Ático"
-        }
-      ],
-      "en": [
-        {
-          "key": "location",
-          "label": "Location",
-          "value": "Torrevieja · Costa Blanca South"
-        },
-        {
-          "key": "price",
-          "label": "Price",
-          "value": "305 000 €"
-        },
-        {
-          "key": "type",
-          "label": "Type",
-          "value": "Penthouse"
-        }
-      ],
-      "ru": [
-        {
-          "key": "location",
-          "label": "Локация",
-          "value": "Torrevieja · Costa Blanca South"
-        },
-        {
-          "key": "price",
-          "label": "Цена",
-          "value": "305 000 €"
-        },
-        {
-          "key": "type",
-          "label": "Тип",
-          "value": "Пентхаус"
-        }
-      ]
-    },
-    "templateVisibility": {
-      "showSeoDescription": true,
-      "showKeyFacts": true,
-      "showGallery": true,
-      "showContactForm": true,
-      "showRelated": true,
-      "showFloorPlans": false,
-      "showDocuments": false,
-      "showAmenities": false,
-      "showWhyThisProject": false,
-      "showIdealFor": false,
-      "showInvestmentBlock": false,
-      "showDeveloperPublic": false,
-      "showSpecification": false
-    },
-    "renderBlocks": {
-      "hero": true,
-      "gallery": true,
-      "keyFacts": true,
-      "seoDescription": true,
-      "contact": true,
-      "related": true,
-      "floorPlans": false,
-      "documents": false,
-      "hideWhyThisProject": true,
-      "hideIdealFor": true,
-      "hideAmenitiesAsSeparateBlock": true,
-      "hideInvestmentDescription": true,
-      "hideStatusActive": true,
-      "hideTechnicalJson": true
-    },
-    "dataQuality": {
-      "missingKeyFacts": [
-        "delivery",
-        "area",
-        "bedrooms",
-        "bathrooms",
-        "beach"
-      ],
-      "hasPriceRange": false,
-      "hasAreaRange": false,
-      "hasBedroomRange": false,
       "rangeLogicOk": true,
       "uniquePhotosCount": 4,
       "notes": "Clean curated JSON. Missing values are intentionally not invented; confirm with developer/source before publishing as facts."
