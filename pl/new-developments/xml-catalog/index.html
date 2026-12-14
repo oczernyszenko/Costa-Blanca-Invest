@@ -725,6 +725,14 @@ body{background:#fff!important;}
 @media(max-width:768px){.hero-overlay{gap:14px}.hero-price-box{min-width:0;width:100%;max-width:100%}.gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important}.curated-description{font-size:15px;line-height:1.78}.curated-spec-list li{grid-template-columns:1fr;gap:4px}.section-card,.cta-box{padding:22px}}
 @media(max-width:560px){.gallery-grid{grid-template-columns:1fr!important}.gallery-item{aspect-ratio:1.08/1!important;border-radius:22px!important}.hero-media,.hero-media img{min-height:300px!important}.section-card,.cta-box{border-radius:20px;padding:18px}.curated-luxury-card{border-radius:22px;padding:18px}.curated-value,.curated-label{font-size:13px}}
 
+
+/* Property card layout — preserves existing data and actions */
+.site-brand{display:block;color:var(--primary);font-size:26px;font-weight:900;margin:0 0 16px;letter-spacing:-.04em}
+.hero-overlay[hidden]{display:none!important}.hero-media::before{display:none}.hero-card{display:grid;grid-template-columns:1.45fr 1fr;gap:12px;padding:12px}.hero-media,.hero-media img{min-height:0!important;height:100%;aspect-ratio:1.45;object-fit:cover}.hero-media{box-shadow:none}.preview-gallery{grid-template-columns:repeat(2,minmax(0,1fr))!important;margin:0!important;gap:10px!important}.preview-gallery:not(.expanded) .gallery-item:nth-child(n+5){display:none}.preview-gallery .gallery-item{border-radius:16px!important;aspect-ratio:1.4!important}.preview-gallery.expanded{grid-column:1/-1;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))!important}.gallery-toggle{grid-column:1/-1;justify-self:end;min-height:40px}.property-summary{display:grid;grid-template-columns:1.1fr .9fr;gap:22px;align-items:center;margin-top:24px}.summary-title .hero-title,.summary-title .subtitle,.summary-title .property-code-small{text-align:left;margin-left:0}.summary-title .hero-title{font-size:clamp(30px,4vw,52px)}.summary-price{background:linear-gradient(135deg,#183746,#234e63);color:white;padding:22px;border-radius:24px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}.summary-price small,.summary-price .price{width:100%;text-align:left;color:white;margin:0}.summary-price .price{font-size:clamp(28px,4vw,44px)}.summary-price .btn-light,.btn-light{background:#128c4a!important;color:white}.summary-share{min-height:42px}.curated-description p{margin:0 0 16px;line-height:1.85;white-space:pre-line}.curated-description p:last-child{margin-bottom:0}.curated-luxury-grid{align-items:start}.map-link{display:block;margin-top:18px;color:var(--primary);font-weight:800;text-decoration:underline}.share-block{margin:8px 0 0;text-align:left}.share-preview{margin-left:0}.share-actions:empty{display:none}
+@media(max-width:768px){.hero-card,.property-summary{grid-template-columns:1fr}.hero-media,.hero-media img{aspect-ratio:1.4}.preview-gallery{grid-template-columns:repeat(2,minmax(0,1fr))!important}.summary-price .btn{flex:1}.gallery-toggle{justify-self:stretch}.site-brand{font-size:22px}}
+
+.summary-title .subtitle,.price-soft,.luxury-param-line{font-size:16px;font-weight:500!important;color:var(--primary)}
+.curated-description p{font-size:16px;font-weight:400;line-height:1.8;text-align:left;color:var(--text-soft)}
 </style>
 </head>
 <body>
@@ -735,7 +743,8 @@ Only one primary H1 + one main metadata line kept to avoid duplicate semantic bl
 
   <main class="page">
     <div class="container">
-      <div class="top-controls">
+      <a class="site-brand" href="/">Costa Blanca Invest</a>
+       <div class="top-controls">
         <a class="back-link" id="backLink" href="/pl/new-developments/">← Wróć do katalogu</a>
         <div class="lang-switcher" aria-label="Language switcher">
           <button class="lang-btn active" type="button" data-lang="pl">PL</button>
@@ -759,7 +768,7 @@ Only one primary H1 + one main metadata line kept to avoid duplicate semantic bl
 
   <script>
     // First source is the new full multilingual JSON. Old projects.json remains as fallback.
-    const PROJECTS_URLS = ['/pl/new-developments/ultimate_properties_master_beautiful_multilang.json','./ultimate_properties_master_beautiful_multilang.json','ultimate_properties_master_beautiful_multilang.json','/pl/new-developments/projects.json','./projects.json','projects.json'];
+    const PROJECTS_URLS = ['/pl/new-developments/projects.json','./projects.json','projects.json','/pl/new-developments/ultimate_properties_master_beautiful_multilang.json','./ultimate_properties_master_beautiful_multilang.json','ultimate_properties_master_beautiful_multilang.json'];
     const LIVE_CATEGORY_PATH = '/pl/new-developments/';
     const SHARE_BASE_PATH = '/pl/new-developments/share/';
     const SITE_ORIGIN = 'https://costa-blanca-invest.com';
@@ -1865,16 +1874,9 @@ function sectionTitle(key){
     }
 
     function finalDescription(item, data){
-      /* Render only ONE long SEO article on the public page.
-         Duplicate reserve fields stay in JSON, but are not printed here. */
-      const candidates = [
-        item.translations?.[currentLang]?.pageDescription,
-        item.translations?.pl?.pageDescription
-      ];
-      const bad = /(starannie wybrana nieruchomość|warto analizować przez pryzmat|Atuty projektu|Cena:\s|Lokalizacja:\s)/i;
-      return candidates
-        .map(v => String(v || '').trim())
-        .find(v => v && !bad.test(v) && v.length > 70) || '';
+      const candidates = [item.translations?.[currentLang]?.pageDescription,
+        item.translations?.pl?.pageDescription, data?.desc];
+      return candidates.filter(v=>typeof v==='string').map(v=>v.trim()).find(Boolean)||'';
     }
 
     function finalAmenities(item){
@@ -1939,12 +1941,20 @@ function sectionTitle(key){
       </section>`;
     }
 
+    function propertyMapLink(item,data){
+      const loc=item.location||{};
+      const query=(loc.latitude!=null && loc.longitude!=null) ? `${loc.latitude},${loc.longitude}` : [loc.address||loc.city||data.meta,loc.country||'Spain'].filter(Boolean).join(', ');
+      if(!query || query==='Spain') return '';
+      const label={pl:'Zobacz na mapie',es:'Ver en el mapa',en:'View on map',ru:'Посмотреть на карте'}[currentLang];
+      return `<a class="map-link" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}" target="_blank" rel="noopener noreferrer">📍 ${esc(label)}</a>`;
+    }
+
     function finalCuratedRender(item, data){
       item = item || {};
       data = data || {};
       const desc = finalDescription(item, data);
       const specs = finalSpecs(item);
-      const aboutTitle = currentLang === 'ru' ? 'О проекте' : currentLang === 'en' ? 'About the development' : currentLang === 'es' ? 'Sobre el proyecto' : 'O inwestycji';
+      const aboutTitle = currentLang === 'ru' ? 'Описание объекта' : currentLang === 'en' ? 'Property description' : currentLang === 'es' ? 'Descripción de la propiedad' : 'Opis nieruchomości';
       const specsTitle = currentLang === 'ru' ? 'Ключевые параметры' : currentLang === 'en' ? 'Key details' : currentLang === 'es' ? 'Datos principales' : 'Kluczowe parametry';
 
       const main = (desc || specs.length) ? `
@@ -1952,11 +1962,12 @@ function sectionTitle(key){
           <div class="curated-luxury-grid">
             ${desc ? `<div class="curated-luxury-card">
               <h2>${esc(aboutTitle)}</h2>
-              <p class="curated-description">${esc(desc)}</p>
+              <div class="curated-description">${desc.split(/\n\s*\n/).map(p=>`<p>${esc(p.trim())}</p>`).join('')}</div>
             </div>` : ''}
             ${specs.length ? `<div class="curated-luxury-card">
               <h3>${esc(specsTitle)}</h3>
               ${finalList(specs)}
+              ${propertyMapLink(item,data)}
             </div>` : ''}
           </div>
         </section>` : '';
@@ -2130,7 +2141,8 @@ function sectionTitle(key){
       const data=buildData(item);
       applyMeta(data);
       // No limits: render every unique photo and every plan from galleryOrdered/images/floorPlans.
-      const gallery=data.images.map((src,index)=>`<div class="gallery-item" data-media-src="${esc(src)}"><img src="${esc(src)}" alt="${esc(data.title)} ${index+1}" loading="lazy" decoding="async" fetchpriority="low" decoding="async" sizes="(max-width:480px) 100vw, (max-width:768px) 50vw, (max-width:1100px) 33vw, 25vw" onerror="window.handleBrokenImage&&window.handleBrokenImage(this)"></div>`).join('');
+      const previewImages=data.images.filter(src=>src!==data.image);
+      const gallery=previewImages.map((src,index)=>`<div class="gallery-item" data-media-src="${esc(src)}"><img src="${esc(src)}" alt="${esc(data.title)} ${index+1}" loading="lazy" decoding="async" fetchpriority="low" decoding="async" sizes="(max-width:480px) 100vw, (max-width:768px) 50vw, (max-width:1100px) 33vw, 25vw" onerror="window.handleBrokenImage&&window.handleBrokenImage(this)"></div>`).join('');
       const floorPlansHtml=data.floorPlans.map((plan,index)=>plan.src?`<div class="gallery-item" data-media-src="${esc(plan.src)}"><img src="${esc(plan.src)}" alt="${esc(plan.title || data.title + ' plan ' + (index+1))}" loading="lazy" decoding="async" fetchpriority="low" decoding="async" sizes="(max-width:480px) 100vw, (max-width:768px) 50vw, (max-width:1100px) 33vw, 25vw" onerror="window.handleBrokenImage&&window.handleBrokenImage(this)"></div>`:`<div class="why-item floor-plan-card"><div><strong>${esc(plan.title || 'Plan')}</strong><p>${esc(plan.note || '')}</p></div></div>`).join('');
       const documentsHtml=data.documents.map(doc=>`<li>${doc.href?`<a href="${esc(doc.href)}" target="_blank" rel="noopener noreferrer">${esc(doc.title)}</a>`:esc(doc.title)}</li>`).join('');
       const curatedLuxuryHtml=finalCuratedRender(item,data);
@@ -2161,7 +2173,7 @@ function sectionTitle(key){
           <div class="hero-media" data-media-src="${esc(data.image)}">
             <img id="heroImage" src="${esc(data.image)}" alt="${esc(data.title)}" fetchpriority="high" loading="eager" decoding="async" onerror="window.handleBrokenImage&&window.handleBrokenImage(this)">
             <div class="hero-badge">${esc(data.chip)}</div>
-            <div class="hero-overlay">
+            <div class="hero-overlay" hidden>
               <div class="hero-copy">
                 <div class="hero-kicker">Costa Blanca Invest</div>
                 <div class="hero-display">${esc(data.title)}</div>
@@ -2180,17 +2192,37 @@ function sectionTitle(key){
             </div>
           </div>
           
-          <div class="gallery-grid">${gallery}</div>
+          <div class="gallery-grid preview-gallery">${gallery}</div>
+          ${previewImages.length>4?`<button class="btn gallery-toggle" type="button" aria-expanded="false">${esc(({pl:'Wszystkie zdjęcia',es:'Todas las fotos',en:'All photos',ru:'Все фотографии'})[currentLang])} (${data.images.length})</button>`:''}
         </section>
         ${floorPlansHtml?`<section class="section-card gallery-section"><h2>${currentLang==='ru'?'Планировки':currentLang==='en'?'Floor plans':currentLang==='es'?'Planos':'Plany'}</h2><div class="gallery-grid">${floorPlansHtml}</div></section>`:''}
         ${documentsHtml?`<section class="section-card"><h2>${currentLang==='ru'?'Документы':currentLang==='en'?'Documents':currentLang==='es'?'Documentos':'Dokumenty'}</h2><ul class="document-list">${documentsHtml}</ul></section>`:''}
-        <div class="content">
+        <div class="content property-summary">
+          <div class="summary-title">
           <h1 class="hero-title">${esc(data.title)}</h1>${renderProductCode(item)}
           <div class="subtitle">${esc(data.meta)}</div>
-          <div class="price">${esc(data.price)}</div>
-          <div class="price-soft">Costa Blanca Invest</div>
-          <div class="luxury-param-line">${paramsHtml}</div>
-          ${data.leads.filter(text=>!/(starannie wybrana nieruchomość|warto analizować przez pryzmat|Atuty projektu|Lokalizacja:|Cena:)/i.test(String(text))).slice(0,2).map(text=>`<p class="lead">${esc(text)}</p>`).join('')}
+          <button class="btn summary-share" type="button" id="sharePropertyBtn" aria-label="${esc(data.ui.share_plain)}">↗ ${esc(data.ui.share_plain)}</button>
+          </div>
+          <div class="summary-price"><small>${esc(data.ui.price_box_title)}</small><div class="price">${esc(data.price)}</div><a class="btn btn-light" href="https://wa.me/${CONTACT.whatsapp}?text=${waText}" target="_blank" rel="noopener noreferrer">WhatsApp</a><a class="btn btn-main" href="#contact">${esc(data.ui.form_submit)}</a></div>
+        </div>
+        <div class="share-block">
+          <div class="share-actions">
+            
+          </div>
+          <div class="share-preview" id="sharePreviewBox" aria-hidden="true">
+            <img src="${esc(data.shareImage || data.image)}" alt="${esc(data.title)}" loading="lazy" decoding="async" fetchpriority="low" onerror="window.handleBrokenImage&&window.handleBrokenImage(this)">
+            <div>
+              <div class="share-preview-title">${esc(data.title)}</div>
+              <div class="share-preview-price">${esc(getShareLine(data))}</div>
+              
+              <div class="share-preview-actions">
+                <button class="share-mini-btn" type="button" id="copyPreviewLink">${esc(data.ui.copy_plain)}</button>
+                <button class="share-mini-btn light" type="button" id="nativeSharePreview">${esc(data.ui.share_plain)}</button>
+                <a class="share-mini-btn whatsapp" href="https://wa.me/?text=${waText}" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+                <button class="share-mini-btn facebook" type="button" id="facebookSharePreview" aria-label="Share on Facebook">Facebook</button>
+              </div>
+            </div>
+          </div>
         </div>
         ${curatedLuxuryHtml}
         ${featuresHtml}
@@ -2203,25 +2235,13 @@ function sectionTitle(key){
           <div class="cta-actions"><a class="btn btn-main" href="tel:${CONTACT.phone}">${esc(data.ui.call_btn)}</a><a class="btn btn-light" href="https://wa.me/${CONTACT.whatsapp}?text=${waText}" target="_blank" rel="noopener noreferrer">${esc(data.ui.wa_btn)}</a></div>
           <form class="contact-form" id="contact-form"><div class="contact-form-grid"><input name="name" placeholder="${esc(data.ui.form_name)}" required><input name="phone" placeholder="${esc(data.ui.form_phone)}" required></div><input name="email" placeholder="${esc(data.ui.form_email)}"><textarea name="message" placeholder="${esc(data.ui.form_message)}">${esc(data.title)}</textarea><button class="btn btn-main" type="submit">${esc(data.ui.form_submit)}</button></form>
         </section>
-        <div class="share-block">
-          <div class="share-actions">
-            <button class="share-icon-btn" type="button" id="sharePropertyBtn" data-share-url="${esc(shareUrl)}" aria-label="Share this property" title="${esc(data.title)} · ${esc(data.price)} · ${esc(shareUrl)}">🔗</button>
-          </div>
-          <div class="share-preview" id="sharePreviewBox" aria-hidden="true">
-            <img src="${esc(data.shareImage || data.image)}" alt="${esc(data.title)}" loading="lazy" decoding="async" fetchpriority="low" onerror="window.handleBrokenImage&&window.handleBrokenImage(this)">
-            <div>
-              <div class="share-preview-title">${esc(data.title)}</div>
-              <div class="share-preview-price">${esc(getShareLine(data))}</div>
-              
-              <div class="share-preview-actions">
-                <button class="share-mini-btn" type="button" id="copyPreviewLink">${esc(data.ui.copy_plain)}</button>
-                <button class="share-mini-btn light" type="button" id="nativeSharePreview">${esc(data.ui.share_plain)}</button>
-                <button class="share-mini-btn facebook" type="button" id="facebookSharePreview" aria-label="Share on Facebook">Facebook</button>
-              </div>
-            </div>
-          </div>
-        </div>`;
+`;
       bindDynamicEvents(data);
+      document.querySelector('.gallery-toggle')?.addEventListener('click',event=>{
+        const expanded=document.querySelector('.preview-gallery').classList.toggle('expanded');
+        event.currentTarget.setAttribute('aria-expanded',String(expanded));
+        event.currentTarget.textContent=expanded?({pl:'Zwiń zdjęcia',es:'Ocultar fotos',en:'Show fewer photos',ru:'Свернуть фото'})[currentLang]:({pl:'Wszystkie zdjęcia',es:'Todas las fotos',en:'All photos',ru:'Все фотографии'})[currentLang]+` (${data.images.length})`;
+      });
       document.getElementById('sharePropertyBtn')?.addEventListener('click',()=>{
         // Main share icon always opens the beautiful share panel.
         // This avoids silent failures in Facebook/desktop browsers.
@@ -2295,7 +2315,7 @@ function sectionTitle(key){
           const projects=await fetchJsonFrom(url);
           allProjects=projects;
           const item=findProject(projects,requestedSlug);
-          if(!item){renderNotFound(projects);return;}
+          if(!item){continue;}
           await prepareProjectTranslations(item);
           renderProperty(item);
           console.info('projects.json loaded from',url);
@@ -2306,7 +2326,8 @@ function sectionTitle(key){
       }
       console.warn('projects.json failed, using fallback',errors);
       allProjects=FALLBACK_PROJECTS;
-      const fallback=findProject(FALLBACK_PROJECTS,requestedSlug)||FALLBACK_PROJECTS[0];
+      const fallback=findProject(FALLBACK_PROJECTS,requestedSlug);
+      if(!fallback){renderNotFound(allProjects);return;}
       await prepareProjectTranslations(fallback);
       renderProperty(fallback);
     }
