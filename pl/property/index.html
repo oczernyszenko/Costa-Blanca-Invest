@@ -1,0 +1,1681 @@
+<!DOCTYPE html>
+<!-- COSTA BLANCA INVEST • UNIVERSAL PROPERTY CARD TEMPLATE • ULTRA PREMIUM v2026-05-01 • FIXED GALLERY • SHARE • SEO -->
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title id="dynamicTitle">Property</title>
+  <meta name="description" content="Szczegóły oferty nieruchomości Costa Blanca Invest.">
+  <link rel="canonical" id="canonicalLink" href="">
+  <link rel="image_src" id="imageSrcLink" href="">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <meta name="author" content="Olga Chernyshenko">
+  <meta name="theme-color" content="#0f6f85">
+  <meta name="format-detection" content="telephone=no">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:site_name" content="Costa Blanca Invest">
+  <meta property="og:title" content="Oferta nieruchomości | Costa Blanca Invest">
+  <meta property="og:description" content="Szczegóły oferty nieruchomości Costa Blanca Invest.">
+  <meta property="og:url" content="">
+  <meta property="og:image" content="">
+  <meta property="og:image:url" content="">
+  <meta property="og:image:secure_url" content="">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Costa Blanca Invest — oferta nieruchomości">
+  <meta property="og:image:type" content="image/jpeg">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Oferta nieruchomości | Costa Blanca Invest">
+  <meta name="twitter:description" content="Szczegóły oferty nieruchomości Costa Blanca Invest.">
+  <meta name="twitter:image" content="">
+  <meta name="twitter:url" content="">
+
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="/assets/css/property.css">
+</head>
+<body>
+
+<!-- SEO PRIORITY:
+Only one primary H1 + one main metadata line kept to avoid duplicate semantic blocks.
+-->
+
+  <main class="page">
+    <div class="container">
+      <a class="site-brand" href="/">Costa Blanca Invest</a>
+       <div class="top-controls">
+        <a class="back-link" id="backLink" href="/pl/new-developments/">← Wróć do katalogu</a>
+        <div class="lang-switcher" aria-label="Language switcher">
+          <button class="lang-btn active" type="button" data-lang="pl">PL</button>
+          <button class="lang-btn" type="button" data-lang="es">ES</button>
+          <button class="lang-btn" type="button" data-lang="en">EN</button>
+          <button class="lang-btn" type="button" data-lang="ru">RU</button>
+        </div>
+      </div>
+      <div id="templateApp" class="loading">Ładowanie oferty...</div>
+      <div id="persistentContact"></div>
+      <footer id="persistentFooter" style="text-align:center;padding:32px 12px;color:var(--text-soft)"><a href="/">Costa Blanca Invest</a> · <a href="/pl/new-developments/">Nowe inwestycje</a> · <a href="/pl/resale/">Rynek wtórny</a><p>© 2026 Olga Chernyshenko</p></footer>
+    </div>
+  </main>
+
+  <div class="media-lightbox" id="mediaLightbox" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="media-lightbox-inner">
+      <button class="media-lightbox-close" type="button" id="mediaLightboxClose" aria-label="Zamknij">×</button>
+      <div id="mediaLightboxContent"></div>
+    </div>
+  </div>
+
+  <script type="application/ld+json" id="schemaJson"></script>
+
+  <script>
+    // First source is the new full multilingual JSON. Old projects.json remains as fallback.
+    const category = new URLSearchParams(location.search).get('category') === 'resale' || location.pathname.startsWith('/pl/resale/') ? 'resale' : 'new-developments';
+    const PROJECTS_URLS = [`/pl/${category}/projects.json`];
+    const LIVE_CATEGORY_PATH = `/pl/${category}/`;
+    const SHARE_BASE_PATH = `${LIVE_CATEGORY_PATH}share/`;
+    const SITE_ORIGIN = 'https://costa-blanca-invest.com';
+    const FALLBACK_IMAGE = '/pl/new-developments/images/new-developments-costa-blanca.jpg';
+    const AGENT_AVATAR = '/avatar.png';
+    const SUPPORTED_LANGS = ['pl','es','en','ru'];
+    // Secure auto-translation: put your DeepL/OpenAI key on the server, never inside this HTML.
+    // Endpoint accepts: { text, targetLang, sourceLang } and returns: { text } or { translatedText }.
+    const TRANSLATE_ENDPOINT = '/api/translate';
+    const TRANSLATION_CACHE_VERSION = '2026-05-05-v1';
+
+    const CONTACT = {
+      phone: '+34604158859',
+      whatsapp: '34604158859',
+      email: 'olga@a1invest4u.com',
+      name: 'Olga Chernyshenko',
+      brand: 'Costa Blanca Invest'
+    };
+
+    const params = new URLSearchParams(window.location.search);
+    const requestedSlug = params.get('slug') || '';
+    const templateApp = document.getElementById('templateApp');
+
+    const UI = {
+      pl:{back_link:'← Wróć do katalogu', price_box_title:'Cena i parametry', params_title:'Parametry oferty', why_section_title:'Dlaczego ta oferta', spec_title:'Co wyróżnia projekt', roi_title:'Dla inwestora', audience_title:'Dla kogo jest ta oferta', urgency_note:'💡 Szybka odpowiedź', contact_title:'Zapytaj o tę ofertę', contact_intro:'Skontaktuj się, aby otrzymać szczegóły, aktualną dostępność i podobne propozycje.', representative_role:'Costa Blanca Invest', representative_meta:'Bez prowizji dla kupującego · bezpośrednie warunki dewelopera.', call_btn:'Zadzwoń', wa_btn:'WhatsApp', form_name:'Imię', form_phone:'Telefon / WhatsApp', form_email:'Email', form_message:'Wiadomość', form_submit:'Wyślij zapytanie', copy_link:'🔗 Kopiuj link', copy_plain:'Kopiuj link', share_plain:'Udostępnij', copied:'✓ Skopiowano', not_found:'Nie znaleziono oferty', error:'Błąd ładowania oferty', related:'Podobne inwestycje'},
+      es:{back_link:'← Volver al catálogo', price_box_title:'Precio y parámetros', params_title:'Parámetros de la oferta', why_section_title:'Por qué esta oferta', spec_title:'Qué destaca el proyecto', roi_title:'Para inversores', audience_title:'Para quién es esta oferta', urgency_note:'💡 Respuesta rápida', contact_title:'Solicitar información', contact_intro:'Contacta para recibir detalles, disponibilidad actual y ofertas similares.', representative_role:'Costa Blanca Invest', representative_meta:'Sin comisión para el comprador · condiciones directas del promotor.', call_btn:'Llamar', wa_btn:'WhatsApp', form_name:'Nombre', form_phone:'Teléfono / WhatsApp', form_email:'Email', form_message:'Mensaje', form_submit:'Enviar solicitud', copy_link:'🔗 Copiar enlace', copy_plain:'Copiar enlace', share_plain:'Compartir', copied:'✓ Copiado', not_found:'Oferta no encontrada', error:'Error al cargar la oferta', related:'Promociones similares'},
+      en:{back_link:'← Back to catalog', price_box_title:'Price and details', params_title:'Property details', why_section_title:'Why this offer', spec_title:'Project highlights', roi_title:'For investors', audience_title:'Who this offer is for', urgency_note:'💡 Quick response', contact_title:'Ask about this offer', contact_intro:'Contact us to receive details, current availability and similar options.', representative_role:'Costa Blanca Invest', representative_meta:'No buyer commission · direct developer conditions.', call_btn:'Call', wa_btn:'WhatsApp', form_name:'Name', form_phone:'Phone / WhatsApp', form_email:'Email', form_message:'Message', form_submit:'Send request', copy_link:'🔗 Copy link', copy_plain:'Copy link', share_plain:'Share', copied:'✓ Copied', not_found:'Offer not found', error:'Error loading offer', related:'Similar projects'},
+      ru:{back_link:'← Вернуться в каталог', price_box_title:'Цена и параметры', params_title:'Параметры объекта', why_section_title:'Почему этот объект', spec_title:'Что выделяет проект', roi_title:'Для инвестора', audience_title:'Для кого этот объект', urgency_note:'💡 Быстрый ответ', contact_title:'Запросить информацию', contact_intro:'Свяжитесь, чтобы получить детали, актуальную доступность и похожие предложения.', representative_role:'Costa Blanca Invest', representative_meta:'Без комиссии для покупателя · прямые условия девелопера.', call_btn:'Позвонить', wa_btn:'WhatsApp', form_name:'Имя', form_phone:'Телефон / WhatsApp', form_email:'Email', form_message:'Сообщение', form_submit:'Отправить запрос', copy_link:'🔗 Скопировать ссылку', copy_plain:'Скопировать ссылку', share_plain:'Поделиться', copied:'✓ Скопировано', not_found:'Объект не найден', error:'Ошибка загрузки объекта', related:'Похожие объекты'}
+    };
+
+    let currentLang = SUPPORTED_LANGS.includes(params.get('lang')) ? params.get('lang') : 'pl';
+    let currentProperty = null;
+    let allProjects = [];
+
+    const GALLERY_PATCHES = {
+      'bonalba-golf-hills': [
+        '/pl/new-developments/bonalba-golf-hills/images/bonalba-golf-hills-main.jpg',
+        '/pl/new-developments/bonalba-golf-hills/images/bonalba-golf-hills-exterior-1.jpg',
+        '/pl/new-developments/bonalba-golf-hills/images/bonalba-golf-hills-interior-1.jpg',
+        '/pl/new-developments/bonalba-golf-hills/images/bonalba-golf-hills-lifestyle-1.jpg'
+      ],
+      'penthouse-torrevieja': [
+        '/pl/new-developments/penthouse-torrevieja/1.jpg',
+        '/pl/new-developments/penthouse-torrevieja/2.jpg',
+        '/pl/new-developments/penthouse-torrevieja/3.jpg',
+        '/pl/new-developments/penthouse-torrevieja/4.jpg'
+      ],
+      'maranon': [
+        '/pl/new-developments/maranon/1.jpg',
+        '/pl/new-developments/maranon/2.jpg',
+        '/pl/new-developments/maranon/3.jpg',
+        '/pl/new-developments/maranon/4.jpg'
+      ],
+      'monteagudo': [
+        '/pl/new-developments/monteagudo/1.jpg',
+        '/pl/new-developments/monteagudo/2.jpg',
+        '/pl/new-developments/monteagudo/3.jpg',
+        '/pl/new-developments/monteagudo/4.jpg'
+      ],
+      '16-villas-polop': [
+        'https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/12/3983658/conversions/01KBN2DEYCS8J2KC5DP9DWEWYE-medium.jpg',
+        'https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/12/3983659/conversions/01KBN2DF40D6P1SZCJDP0D2RZQ-medium.jpg',
+        'https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/12/3983660/conversions/01KBN2DF9XNG4KC0383P1Z9H3V-medium.jpg',
+        'https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/12/3983661/conversions/01KBN2DFF9D106994XSKZZ7S4C-medium.jpg',
+        'https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/12/3983662/conversions/01KBN2DFKWJYFJTV2BY1G55N0Q-medium.jpg',
+        'https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/12/3983663/conversions/01KBN2DFT6SNKS3Y0FG54FAYBA-medium.jpg',
+        'https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/12/3983664/conversions/01KBN2DG01K06768EYY717NEF5-medium.jpg',
+        'https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/12/3983665/conversions/01KBN2DG414PB4BW61X4ATC7Y7-medium.jpg',
+        'https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/12/3983666/conversions/01KBN2DG8BK3W3BCJEJH1PZJ9Y-medium.jpg',
+        'https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/12/3983667/conversions/01KBN2DGDDS0729H3BR8ZEXHXZ-medium.jpg',
+        'https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/12/3983668/conversions/01KBN2DGH8KKSR8ZTF4W8M1V44-medium.jpg',
+        'https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/12/3983669/conversions/01KBN2DGN37KA9VQDV5CEXFC8P-medium.jpg'
+      ],
+      '16-villas-en-polop-polop-430412': '16-villas-polop',
+      'calpe-balcones': [
+        'https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/04/2692621/conversions/01JRNKQ3C1K1N7EZYKGAZ55QNQ-medium.jpg',
+        'https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/04/2692622/conversions/01JRNKQ4037MD6VE92SJ4A7R7R-medium.jpg',
+        'https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/04/2692623/conversions/01JRNKQ4P7PRGWE407Q35D6R8H-medium.jpg',
+        'https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/04/2692625/conversions/01JRNKQ5F4XMSD0YV6YY9V3Y78-medium.jpg',
+        'https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/04/2692631/conversions/01JRNKQ8BEX4QM1ERA7FC3FKQK-medium.jpg',
+        'https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/04/2692630/conversions/01JRNKQ85P244NHJV2TERHVSZG-medium.jpg',
+        'https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/04/2692626/conversions/01JRNKQ62M1571ZZGWQ2BHHR02-medium.jpg',
+        'https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/04/2692627/conversions/01JRNKQ6QDJDGBHAPVKAX8S13Q-medium.jpg',
+        'https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/04/2692624/conversions/01JRNKQ59J66QJPNEY7E5R1QD6-medium.jpg',
+        'https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/04/2692629/conversions/01JRNKQ7JCC6H68C2BT409484M-medium.jpg',
+        'https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/05/2800309/conversions/01JTQYJ78A87TV3426P6KGF75G-medium.jpg',
+        'https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/05/2800310/conversions/01JTQYJ7SZNBP1Y2EANG23NRD8-medium.jpg'
+      ],
+      'residencial-los-balcones-de-calpe-calpe-395273': 'calpe-balcones',
+      'royal-star': [
+        'https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2024/08/899794/conversions/01J4VVEGD9YYW78CY3XBWXKB02-medium.jpg',
+        'https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2024/08/899789/conversions/01J4VVEFKR9SDK02BB3JE5472W-medium.jpg',
+        'https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2024/08/899790/conversions/01J4VVEFRZJFX1KTQDGPK5B0CN-medium.jpg',
+        'https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2024/08/899791/conversions/01J4VVEFXBN4NFE5MPPJD3DQKV-medium.jpg',
+        'https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2024/08/899793/conversions/01J4VVEG98AY52MA3PCAC1P41T-medium.jpg',
+        'https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2024/08/899795/conversions/01J4VVEGKWX8ZC76RYVCV43YRG-medium.jpg',
+        'https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/01/2196019/conversions/01JH09AFP31HM6KHK8MA5YAHZM-medium.jpg',
+        'https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/01/2196020/conversions/01JH09AFV0DBP4T4SJ95XMS227-medium.jpg',
+        'https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/01/2196021/conversions/01JH09AFZ14W8M52GN2KFN3R8M-medium.jpg',
+        'https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/01/2196022/conversions/01JH09AG31D8FEM6X4HCH33TVV-medium.jpg',
+        'https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/01/2196023/conversions/01JH09AG755VF41TARA29GE9HZ-medium.jpg',
+        'https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/01/2196024/conversions/01JH09AGB2DBAQQCKXMBVET5D1-medium.jpg'
+      ],
+      'royal-star-guardamar-del-segura-324846': 'royal-star',
+      'nature-views': [
+        'https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2023/11/315884/conversions/property-21564-11-medium.jpg',
+        'https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2023/11/315857/conversions/property-21564-5-medium.jpg',
+        'https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2023/11/315862/conversions/property-21564-6-medium.jpg',
+        'https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2023/11/315867/conversions/property-21564-7-medium.jpg',
+        'https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2023/11/315873/conversions/property-21564-8-medium.jpg',
+        'https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2023/11/315876/conversions/property-21564-9-medium.jpg',
+        'https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2023/11/315890/conversions/property-21564-12-medium.jpg',
+        'https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2023/11/315897/conversions/property-21564-13-medium.jpg',
+        'https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2023/11/315902/conversions/property-21564-14-medium.jpg',
+        'https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2023/11/315918/conversions/property-21564-16-medium.jpg',
+        'https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2023/11/315924/conversions/property-21564-17-medium.jpg',
+        'https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2023/11/315930/conversions/property-21564-18-medium.jpg'
+      ],
+      'nature-views-torrevieja-319004': 'nature-views',
+      'alonis-villas': [
+        'https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/07/3201671/conversions/01JZT5WG23KZ8JA279R6BD8V7H-medium.jpg',
+        'https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/07/3201670/conversions/01JZT5WFRG1YRESJZ9TFFYZYWZ-medium.jpg',
+        'https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/07/3201667/conversions/01JZT5WEZYX8R9BHRA0XRMDP24-medium.jpg',
+        'https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/07/3201668/conversions/01JZT5WF8N054YSJ9209EB9SPX-medium.jpg',
+        'https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/07/3201669/conversions/01JZT5WFGNJEZT21CZ9J00T98E-medium.jpg'
+      ],
+      'alonis-villas-la-villajoyosa-vila-joiosa-230606': 'alonis-villas'
+    };
+
+function esc(value){return String(value ?? '').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#039;'}[ch]));}
+    function normalize(value){return String(value || '').toLowerCase().trim();}
+    function abs(path){
+      if(!path) return `${SITE_ORIGIN}${FALLBACK_IMAGE}`;
+      if(/^https?:\/\//i.test(path)) return path;
+      if(path.startsWith('/')) return SITE_ORIGIN + path;
+      return SITE_ORIGIN + '/' + path.replace(/^\.\//,'');
+    }
+    function arr(value,fallback=[]){return Array.isArray(value)?value:fallback;}
+    function getTranslation(item){return item?.translations?.[currentLang] || item?.translations?.pl || item || {};}
+    function safeLocation(value){return typeof value === 'string' ? value : '';}
+    function getGalleryPatch(item){
+      const keys = slugCandidates(item);
+      const patchKey = Object.keys(GALLERY_PATCHES).find(key =>
+        keys.some(candidate => candidate.includes(key) || key.includes(candidate))
+      );
+      if(!patchKey) return [];
+      const patch = GALLERY_PATCHES[patchKey];
+      if(Array.isArray(patch)) return patch;
+      if(typeof patch === 'string' && Array.isArray(GALLERY_PATCHES[patch])) return GALLERY_PATCHES[patch];
+      return [];
+    }
+
+
+    function normalizeImageKey(url){
+      return String(url || '')
+        .trim()
+        .replace(/^https?:\/\//i,'')
+        .replace(/-(preview|medium|large|small)(?=\.(jpg|jpeg|png|webp))/i,'')
+        .replace(/\/conversions\//i,'/')
+        .toLowerCase();
+    }
+
+    function getImages(item){
+      const galleryPatch = [];
+      const imageNumberFields = Object.keys(item)
+        .filter(key => key.toLowerCase().startsWith('image') && key.length > 5)
+        .sort((a,b) => parseInt(a.replace('image',''),10) - parseInt(b.replace('image',''),10))
+        .map(key => item[key]);
+
+      // IMPORTANT FOR SHARING:
+      // The first image in this array becomes data.image and is used for og:image,
+      // Twitter image, schema image and the share preview. Put property/card images
+      // before generic category images from projects.json.
+      const rawImages = [
+        item.shareImage,
+        item.ogImage,
+        item.mainImage,
+        item?.media?.mainImage,
+        ...arr(item?.galleryOrdered?.photos, []),
+        ...arr(item?.media?.gallery, []),
+        ...arr(item?.media?.images, []),
+        ...galleryPatch,
+        item.image,
+        ...imageNumberFields,
+        ...arr(item.images, []),
+        ...arr(item.gallery, []),
+        ...arr(item.photos, [])
+      ];
+
+      const seen = new Set();
+      const cleanImages = [];
+
+      rawImages
+        .filter(src => typeof src === 'string' && src.trim().length > 0)
+        .map(src => src.trim())
+        .forEach(src => {
+          const add = value => {
+            const finalUrl = abs(value);
+            const imageKey = normalizeImageKey(finalUrl);
+            if(!seen.has(imageKey)){
+              seen.add(imageKey);
+              cleanImages.push(finalUrl);
+            }
+          };
+
+          // already full URL
+          if(/^https?:\/\//i.test(src)){
+            add(src);
+            return;
+          }
+
+          // already correct absolute path
+          if(src.startsWith('/pl/')){
+            add(src);
+            return;
+          }
+
+          // fallback: build from slug
+          if(src.startsWith('/')){
+            add(src);
+            return;
+          }
+
+          if(src.includes('/')){
+            add(LIVE_CATEGORY_PATH + src.replace(/^\.\//,''));
+            return;
+          }
+
+          if(item.slug){
+            add(`/pl/${category}/${item.slug}/images/${src}`);
+            add(`/pl/${category}/${item.slug}/${src}`);
+          }else{
+            add(src);
+          }
+        });
+
+      const finalClean = [];
+      const finalSeen = new Set();
+      cleanImages.forEach(url => {
+        const key = finalNormalizeImageKey(url);
+        if(!finalSeen.has(key)){
+          finalSeen.add(key);
+          finalClean.push(url);
+        }
+      });
+      return finalClean.length ? finalClean : [abs(FALLBACK_IMAGE)];
+    }
+    function getImage(item,index=0){return getImages(item)[index] || getImages(item)[0] || abs(FALLBACK_IMAGE);}
+    function splitPrice(price){
+      const text = String(price || '');
+      const clean = text.split('·')[0].trim();
+      const parts = clean.split(/[–—-]/).map(s => s.trim()).filter(Boolean);
+      if(parts.length >= 2) return [parts[0], parts[1]];
+      return [clean, ''];
+    }
+    function moneyNumber(price){const found=String(price||'').replace(/\s/g,'').match(/\d+/g);return found?found[0]:'';}
+    function setAttr(selector,attr,value){const node=document.querySelector(selector);if(node && value)node.setAttribute(attr,value);}
+    function getMinPrice(price){
+      return String(price || '')
+        .split('·')[0]
+        .split('–')[0]
+        .split('-')[0]
+        .trim();
+    }
+    function getFromLabel(){
+      return currentLang === 'es' ? 'desde' : currentLang === 'ru' ? 'от' : currentLang === 'pl' ? 'od' : 'from';
+    }
+    function getToLabel(){
+      return currentLang === 'es' ? 'hasta' : currentLang === 'ru' ? 'до' : currentLang === 'pl' ? 'do' : 'to';
+    }
+    function getShareLine(data){
+      const minPrice = getMinPrice(data.price);
+      return `${data.title} · ${getFromLabel()} ${minPrice}`.trim();
+    }
+    function getPropertyUrl(data, options={}){
+      const langPart = currentLang === 'pl' ? '' : `&lang=${encodeURIComponent(currentLang)}`;
+      const versionPart = options.cacheBust ? `&v=${Date.now()}` : '';
+      return `${SITE_ORIGIN}/pl/${category}/xml-catalog/?slug=${encodeURIComponent(data.slug)}${langPart}${versionPart}`;
+    }
+
+    function slugifyShareValue(value){
+      return String(value || '')
+        .toLowerCase()
+        .trim()
+        .normalize('NFD')
+        .replace(/[\u0300-\u036f]/g,'')
+        .replace(/[^a-z0-9]+/g,'-')
+        .replace(/^-+|-+$/g,'');
+    }
+
+    function resolveShareSlug(itemOrData){
+      const item = itemOrData || {};
+
+      // 1) Best option: define this once in projects.json and everything works automatically.
+      const explicit = item.shareSlug || item.share_slug || item.canonicalSlug || item.canonical_slug || item.shortSlug || item.short_slug;
+      if(explicit) return slugifyShareValue(explicit);
+
+      // 2) Existing aliases from GALLERY_PATCHES, for objects imported with long CRM/API slugs.
+      const directPatch = GALLERY_PATCHES[item.slug];
+      if(typeof directPatch === 'string') return slugifyShareValue(directPatch);
+
+      const keys = slugCandidates(item);
+      const patchKey = Object.keys(GALLERY_PATCHES).find(key =>
+        keys.some(candidate => candidate === normalize(key) || candidate.includes(key) || key.includes(candidate))
+      );
+      if(patchKey){
+        const patch = GALLERY_PATCHES[patchKey];
+        if(typeof patch === 'string') return slugifyShareValue(patch);
+        return slugifyShareValue(patchKey);
+      }
+
+      // 3) Universal fallback for all future pages.
+      return slugifyShareValue(item.slug || requestedSlug || item.title || 'property');
+    }
+
+    function getShareUrl(data, options={}){
+      const shareSlug = data.shareSlug || data.canonicalSlug || data.slug || requestedSlug;
+      const versionPart = options.cacheBust ? `?v=${Date.now()}` : '';
+      return category==='resale' ? `${SITE_ORIGIN}/pl/property/?category=resale&slug=${encodeURIComponent(data.slug)}${params.get('preview')==='1'?'&preview=1':''}` : `${SITE_ORIGIN}/pl/${category}/share/${encodeURIComponent(shareSlug)}.html${versionPart}`;
+    }
+
+    function getShareImageUrl(data){
+      const shareSlug = data.shareSlug || data.canonicalSlug || data.slug || requestedSlug;
+      return category==='resale'?getImage(data):`${SITE_ORIGIN}/pl/${category}/share-images/${encodeURIComponent(shareSlug)}.jpg`;
+    }
+    async function copyText(value){
+      try{
+        if(navigator.clipboard && window.isSecureContext){
+          await navigator.clipboard.writeText(value);
+          return true;
+        }
+      }catch(error){console.warn('Clipboard API failed:', error);}
+
+      const input=document.createElement('textarea');
+      input.value=value;
+      input.setAttribute('readonly','');
+      input.style.position='fixed';
+      input.style.left='-9999px';
+      document.body.appendChild(input);
+      input.select();
+      let ok=false;
+      try{ok=document.execCommand('copy');}catch(error){console.warn('execCommand copy failed:', error);}
+      document.body.removeChild(input);
+      if(!ok) window.prompt('Copy link:', value);
+      return ok;
+    }
+
+    function canUseNativeShare(){
+      return typeof navigator !== 'undefined' && typeof navigator.share === 'function';
+    }
+
+    function shouldUseNativeShareFirst(){
+      return canUseNativeShare() && (window.matchMedia('(max-width: 768px)').matches || /Android|iPhone|iPad|iPod/i.test(navigator.userAgent));
+    }
+
+    async function shareProperty(data){
+      const shareUrl=getShareUrl(data);
+      const shareTitle=data.title || 'Costa Blanca Invest';
+      const shareText=getShareLine(data);
+
+      try{
+        if(canUseNativeShare()){
+          await navigator.share({title:shareTitle,text:shareText,url:shareUrl});
+          return true;
+        }
+      }catch(error){
+        if(error.name === 'AbortError') return true;
+        console.warn('Native share failed:', error);
+      }
+
+      return false;
+    }
+
+
+    function openFacebookShare(shareUrl){
+      const url=`https://www.facebook.com/sharer/sharer.php?display=popup&u=${encodeURIComponent(shareUrl)}`;
+      const width=760;
+      const height=760;
+      const left=Math.max(0, Math.round((window.screen.width-width)/2));
+      const top=Math.max(0, Math.round((window.screen.height-height)/2));
+      const popup=window.open(url,'facebook-share',`width=${width},height=${height},left=${left},top=${top},resizable=yes,scrollbars=yes,toolbar=no,menubar=no,location=yes,status=no`);
+      if(popup) popup.focus();
+      else window.open(url,'_blank','noopener,noreferrer');
+    }
+
+    function toggleSharePreview(){
+      const box=document.getElementById('sharePreviewBox');
+      if(!box) return;
+      box.classList.toggle('open');
+      box.setAttribute('aria-hidden', box.classList.contains('open') ? 'false' : 'true');
+    }
+
+    function slugCandidates(project){
+      const values=[project.slug,project.source_id,project.id,project.href,project.source_url,project.title,project?.translations?.pl?.title];
+      return values.filter(Boolean).map(v=>normalize(v)).flatMap(v=>{
+        const out=[v];
+        if(v.includes('slug=')) out.push(v.split('slug=').pop());
+        if(v.includes('/')) out.push(v.split('/').filter(Boolean).pop());
+        return out;
+      }).filter(Boolean);
+    }
+    function findProject(projects,slug){
+      const req=normalize(slug);
+      if(!req)return null;
+      return projects.find(project=>slugCandidates(project).some(candidate=>candidate===req || candidate.includes(req) || req.includes(candidate)));
+    }
+
+    function syncLanguageUI(){
+      document.documentElement.lang=currentLang;
+      document.querySelectorAll('.lang-btn').forEach(btn=>btn.classList.toggle('active',btn.dataset.lang===currentLang));
+      const back=document.getElementById('backLink');
+      if(back){back.textContent=(UI[currentLang]||UI.pl).back_link;back.href=LIVE_CATEGORY_PATH;}
+    }
+
+    function localizeValue(value,label=''){
+      let text=String(value ?? '');
+      if(currentLang==='pl') return text;
+
+      const key=getParamKey(label);
+      const exact={
+        en:{'Apartamenty':'Apartments','Willa':'Villa','od':'from'},
+        es:{'Apartamenty':'Apartamentos','Willa':'Villa','Penthouse':'Ático','od':'desde'},
+        ru:{'Apartamenty':'Апартаменты','Willa':'Вилла','Penthouse':'Пентхаус','Bungalows':'Бунгало','od':'от'}
+      }[currentLang]||{};
+
+      Object.keys(exact).forEach(from=>{
+        text=text.split(from).join(exact[from]);
+      });
+      if(key==='rooms') text=text.replace(/pokoje|pokoi|rooms?/gi,currentLang==='en'?'rooms':currentLang==='es'?'habitaciones':'комнаты');
+      if(key==='bedrooms') text=text.replace(/sypialnie|bedrooms?/gi,currentLang==='en'?'bedrooms':currentLang==='es'?'dormitorios':'спальни');
+      if(key==='bathrooms') text=text.replace(/łazienki|lazienki|bathrooms?/gi,currentLang==='en'?'bathrooms':currentLang==='es'?'baños':'ванные');
+      return text;
+    }
+
+    function fallbackDesc(item,title,meta,price){
+      if(currentLang==='en') return `${title} is a selected Costa Blanca property offer with a premium location, clear parameters and investment potential.`;
+      if(currentLang==='es') return `${title} es una oferta seleccionada en la Costa Blanca con ubicación premium, parámetros claros y potencial de inversión.`;
+      if(currentLang==='ru') return `${title} — выбранный объект на Costa Blanca с премиальной локацией, понятными параметрами и инвестиционным потенциалом.`;
+      return item.desc || `${title} — oferta nieruchomości Costa Blanca Invest.`;
+    }
+
+    function translateParamLabel(label){
+      const normalized = normalize(label)
+        .replace(/ł/g,'l')
+        .replace(/ó/g,'o')
+        .replace(/ż/g,'z')
+        .replace(/ź/g,'z')
+        .replace(/ć/g,'c')
+        .replace(/ń/g,'n')
+        .replace(/ą/g,'a')
+        .replace(/ę/g,'e')
+        .replace(/ś/g,'s');
+
+      const dict = {
+        location: {pl:'Lokalizacja', en:'Location', es:'Ubicación', ru:'Локация'},
+        area: {pl:'Powierzchnia', en:'Area', es:'Superficie', ru:'Площадь'},
+        rooms: {pl:'Pokoje', en:'Rooms', es:'Habitaciones', ru:'Комнаты'},
+        bedrooms: {pl:'Sypialnie', en:'Bedrooms', es:'Dormitorios', ru:'Спальни'},
+        bathrooms: {pl:'Łazienki', en:'Bathrooms', es:'Baños', ru:'Ванные'},
+        price: {pl:'Cena', en:'Price', es:'Precio', ru:'Цена'},
+        type: {pl:'Typ', en:'Type', es:'Tipo', ru:'Тип'},
+        terrace: {pl:'Taras', en:'Terrace', es:'Terraza', ru:'Терраса'}
+      };
+
+      let key = '';
+      if (normalized.includes('lokal') || normalized.includes('location') || normalized.includes('ubic')) key = 'location';
+      else if (normalized.includes('powierz') || normalized.includes('area') || normalized.includes('superficie') || normalized.includes('площад')) key = 'area';
+      else if (normalized.includes('poko') || normalized.includes('rooms') || normalized.includes('habitaciones') || normalized.includes('комнат')) key = 'rooms';
+      else if (normalized.includes('sypial') || normalized.includes('bed') || normalized.includes('dormitorio') || normalized.includes('спаль')) key = 'bedrooms';
+      else if (normalized.includes('laz') || normalized.includes('bath') || normalized.includes('bano') || normalized.includes('baño') || normalized.includes('ванн')) key = 'bathrooms';
+      else if (normalized.includes('cena') || normalized.includes('price') || normalized.includes('precio') || normalized.includes('цена')) key = 'price';
+      else if (normalized.includes('typ') || normalized.includes('type') || normalized.includes('tipo') || normalized.includes('тип')) key = 'type';
+      else if (normalized.includes('taras') || normalized.includes('terrace') || normalized.includes('terraza') || normalized.includes('террас')) key = 'terrace';
+
+      return key ? (dict[key][currentLang] || dict[key].pl) : label;
+    }
+
+    function getParamKey(label){
+      const normalized = normalize(label)
+        .replace(/ł/g,'l')
+        .replace(/ó/g,'o')
+        .replace(/ż/g,'z')
+        .replace(/ź/g,'z')
+        .replace(/ć/g,'c')
+        .replace(/ń/g,'n')
+        .replace(/ą/g,'a')
+        .replace(/ę/g,'e')
+        .replace(/ś/g,'s');
+
+      if (normalized.includes('lokal') || normalized.includes('location') || normalized.includes('ubic') || normalized.includes('лока')) return 'location';
+      if (normalized.includes('powierz') || normalized.includes('area') || normalized.includes('superficie') || normalized.includes('площад')) return 'area';
+      if (normalized.includes('poko') || normalized.includes('rooms') || normalized.includes('habitaciones') || normalized.includes('комнат')) return 'rooms';
+      if (normalized.includes('sypial') || normalized.includes('bed') || normalized.includes('dormitorio') || normalized.includes('спаль')) return 'bedrooms';
+      if (normalized.includes('laz') || normalized.includes('bath') || normalized.includes('bano') || normalized.includes('baño') || normalized.includes('ванн')) return 'bathrooms';
+      if (normalized.includes('cena') || normalized.includes('price') || normalized.includes('precio') || normalized.includes('цена')) return 'price';
+      if (normalized.includes('typ') || normalized.includes('type') || normalized.includes('tipo') || normalized.includes('тип')) return 'type';
+      if (normalized.includes('taras') || normalized.includes('terrace') || normalized.includes('terraza') || normalized.includes('террас')) return 'terrace';
+      return 'other';
+    }
+
+    function translationTargetName(lang){
+      return lang === 'ru' ? 'Russian' : lang === 'es' ? 'Spanish' : lang === 'en' ? 'English' : 'Polish';
+    }
+
+    function translationCacheKey(text, targetLang){
+      return `cbi-translation:${TRANSLATION_CACHE_VERSION}:${targetLang}:${String(text || '').trim()}`;
+    }
+
+    function looksPolish(text){
+      const value = normalize(text);
+      return /\b(to|oraz|jest|dla|klientów|klientow|szukających|szukajacych|położona|polozona|spokojnym|otoczeniu|blisko|łączy|laczy|prywatność|prywatnosc|komunikację|komunikacje|dostęp|dostep|usług|uslug|nieruchomość|nieruchomosc)\b/.test(value);
+    }
+
+    function localTranslationFallback(text, targetLang){
+      let value = String(text || '');
+      if(!value || targetLang === 'pl') return value;
+
+      const replacements = {
+        en: [
+          ['to kameralna inwestycja premium', 'is a boutique premium development'],
+          ['położona w spokojnym otoczeniu golfa i natury', 'located in a peaceful golf and nature setting'],
+          ['położona w spokojnym otoczeniu', 'located in a peaceful setting'],
+          ['blisko Alicante', 'near Alicante'],
+          ['Projekt jest odpowiedni dla klientów szukających eleganckiego second home, spokojnego stylu życia oraz stabilnego potencjału inwestycyjnego.', 'The project is ideal for clients looking for an elegant second home, a calm lifestyle and stable investment potential.'],
+          ['Lokalizacja łączy prywatność, dobrą komunikację i dostęp do usług Costa Blanca.', 'The location combines privacy, good connections and access to Costa Blanca services.'],
+          ['Kameralna inwestycja premium', 'Boutique premium development'],
+          ['w otoczeniu golfa i natury', 'surrounded by golf and nature'],
+          ['styl życia, prywatność i stabilny potencjał inwestycyjny', 'lifestyle, privacy and stable investment potential'],
+          ['Oferta może być analizowana jako second home, zakup wakacyjny lub inwestycja.', 'The offer can be considered as a second home, holiday purchase or investment.']
+        ],
+        es: [
+          ['to kameralna inwestycja premium', 'es una promoción premium boutique'],
+          ['położona w spokojnym otoczeniu golfa i natury', 'ubicada en un entorno tranquilo de golf y naturaleza'],
+          ['położona w spokojnym otoczeniu', 'ubicada en un entorno tranquilo'],
+          ['blisko Alicante', 'cerca de Alicante'],
+          ['Projekt jest odpowiedni dla klientów szukających eleganckiego second home, spokojnego stylu życia oraz stabilnego potencjału inwestycyjnego.', 'El proyecto es ideal para clientes que buscan una segunda residencia elegante, un estilo de vida tranquilo y un potencial de inversión estable.'],
+          ['Lokalizacja łączy prywatność, dobrą komunikację i dostęp do usług Costa Blanca.', 'La ubicación combina privacidad, buenas conexiones y acceso a los servicios de la Costa Blanca.'],
+          ['Kameralna inwestycja premium', 'Promoción premium boutique'],
+          ['w otoczeniu golfa i natury', 'rodeada de golf y naturaleza'],
+          ['styl życia, prywatność i stabilny potencjał inwestycyjny', 'estilo de vida, privacidad y potencial de inversión estable'],
+          ['Oferta może być analizowana jako second home, zakup wakacyjny lub inwestycja.', 'La oferta puede analizarse como segunda residencia, compra vacacional o inversión.']
+        ],
+        ru: [
+          ['to kameralna inwestycja premium', 'это камерный премиальный проект'],
+          ['położona w spokojnym otoczeniu golfa i natury', 'расположенный в спокойном окружении гольфа и природы'],
+          ['położona w spokojnym otoczeniu', 'расположенный в спокойной локации'],
+          ['blisko Alicante', 'рядом с Аликанте'],
+          ['Projekt jest odpowiedni dla klientów szukających eleganckiego second home, spokojnego stylu życia oraz stabilnego potencjału inwestycyjnego.', 'Проект подходит клиентам, которые ищут элегантный второй дом, спокойный образ жизни и стабильный инвестиционный потенциал.'],
+          ['Lokalizacja łączy prywatność, dobrą komunikację i dostęp do usług Costa Blanca.', 'Локация сочетает приватность, удобную транспортную доступность и доступ к сервисам Costa Blanca.'],
+          ['Kameralna inwestycja premium', 'Камерный премиальный проект'],
+          ['w otoczeniu golfa i natury', 'в окружении гольфа и природы'],
+          ['styl życia, prywatność i stabilny potencjał inwestycyjny', 'стиль жизни, приватность и стабильный инвестиционный потенциал'],
+          ['Oferta może być analizowana jako second home, zakup wakacyjny lub inwestycja.', 'Объект можно рассматривать как второй дом, покупку для отдыха или инвестицию.']
+        ]
+      };
+
+      (replacements[targetLang] || []).forEach(([from, to]) => {
+        value = value.split(from).join(to);
+      });
+      return value;
+    }
+
+    async function translateTextViaApi(text, targetLang){
+      const sourceText = String(text || '').trim();
+      if(!sourceText || targetLang === 'pl') return sourceText;
+
+      const cacheKey = translationCacheKey(sourceText, targetLang);
+      try{
+        const cached = localStorage.getItem(cacheKey);
+        if(cached) return cached;
+      }catch(error){
+        console.warn('Translation cache unavailable:', error);
+      }
+
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), 6500);
+      try{
+        const response = await fetch(TRANSLATE_ENDPOINT, {
+          method: 'POST',
+          headers: {'Content-Type':'application/json'},
+          body: JSON.stringify({
+            text: sourceText,
+            sourceLang: 'pl',
+            targetLang,
+            targetLanguage: translationTargetName(targetLang),
+            context: 'Luxury real estate listing for Costa Blanca Invest. Keep brand names, prices and locations unchanged.'
+          }),
+          signal: controller.signal
+        });
+        clearTimeout(timer);
+        if(!response.ok) throw new Error(`Translation API HTTP ${response.status}`);
+        const data = await response.json();
+        const translated = String(data.text || data.translatedText || data.translation || '').trim();
+        if(translated){
+          try{ localStorage.setItem(cacheKey, translated); }catch(error){}
+          return translated;
+        }
+      }catch(error){
+        clearTimeout(timer);
+        console.warn('Translation API fallback:', error.message || error);
+      }
+
+      const fallback = localTranslationFallback(sourceText, targetLang);
+      try{ localStorage.setItem(cacheKey, fallback); }catch(error){}
+      return fallback;
+    }
+
+    async function translateManyViaApi(values, targetLang){
+      const cleanValues = arr(values, []).filter(Boolean).map(value => String(value));
+      const results = [];
+      for(const value of cleanValues){
+        results.push(await translateTextViaApi(value, targetLang));
+      }
+      return results;
+    }
+
+    async function prepareProjectTranslations(item){
+      if(!item || currentLang === 'pl') return item;
+      item.translations = item.translations || {};
+      if(item.translations[currentLang]?.__autoTranslated) return item;
+
+      const existing = item.translations[currentLang] || {};
+      const pl = item.translations.pl || item;
+      const title=cleanPropertyTitle(existing.title || existing.page_h1 || pl.title || pl.page_h1 || item.title || item.slug || '');
+      const metaSource = existing.meta || existing.subtitle || pl.meta || pl.subtitle || item.meta || safeLocation(item.location) || item.city || '';
+      const descSource = existing.desc || existing.seoDescription || existing.hero_subtext || pl.desc || pl.seoDescription || pl.hero_subtext || item.desc || item.seoDescription || '';
+      const seoDescription2Source = existing.seoDescription2 || pl.seoDescription2 || item.seoDescription2 || '';
+      const leadSource = arr(existing.lead, []).length ? arr(existing.lead, []) : arr(pl.lead, arr(item.lead, []));
+
+      const shouldTranslateLead = leadSource.some(looksPolish) || !arr(existing.lead, []).length;
+
+      item.translations[currentLang] = {
+        ...existing,
+        title,
+        page_h1: existing.page_h1 || title,
+        hero_title: existing.hero_title || title,
+        meta: looksPolish(metaSource) ? await translateTextViaApi(metaSource, currentLang) : localizeValue(metaSource, 'Lokalizacja'),
+        subtitle: looksPolish(metaSource) ? await translateTextViaApi(metaSource, currentLang) : localizeValue(metaSource, 'Lokalizacja'),
+        desc: descSource ? await translateTextViaApi(descSource, currentLang) : existing.desc,
+        hero_subtext: descSource ? await translateTextViaApi(descSource, currentLang) : existing.hero_subtext,
+        seoDescription: descSource ? await translateTextViaApi(descSource, currentLang) : existing.seoDescription,
+        seoDescription2: seoDescription2Source ? await translateTextViaApi(seoDescription2Source, currentLang) : existing.seoDescription2,
+        lead: shouldTranslateLead ? await translateManyViaApi(leadSource, currentLang) : leadSource,
+        __autoTranslated: true
+      };
+      return item;
+    }
+
+    function asCardItems(value, fallbackTitle){
+      const input = arr(value, []);
+      if(!input.length) return [];
+      return input.map((entry, index) => {
+        if(typeof entry === 'string'){
+          return {title: fallbackTitle || `${index + 1}`, text: entry};
+        }
+        return {
+          title: entry.title || entry.name || entry.label || fallbackTitle || `${index + 1}`,
+          text: entry.text || entry.desc || entry.description || entry.value || ''
+        };
+      }).filter(item => item.title || item.text);
+    }
+
+    function getBeautifulBlock(item){
+      return item?.beautifulMultilang?.[currentLang] || item?.beautifulMultilang?.pl || {};
+    }
+
+    function getSeoBlock(item){
+      return item?.seoFinalMultilang?.[currentLang] || item?.seoFinalMultilang?.pl || item?.seoFinal || {};
+    }
+
+    function getFloorPlans(item){
+      const raw = [
+        ...arr(item?.galleryOrdered?.floorPlans, []),
+        ...arr(item.floorPlans, []),
+        ...arr(item?.media?.floorPlans, []),
+        ...arr(item.floor_plans, []),
+        ...arr(item.plans, []),
+        ...arr(item.layouts, [])
+      ];
+      const seen = new Set();
+      return raw.map((entry, index) => {
+        if(typeof entry === 'string'){
+          return {src: abs(entry), title: `Plan ${index + 1}`, note: ''};
+        }
+        const src = entry.src || entry.url || entry.href || entry.image || entry.file || '';
+        return {
+          src: src ? abs(src) : '',
+          title: entry.title || entry.name || entry.label || `Plan ${entry.index || index + 1}`,
+          note: entry.note || entry.description || ''
+        };
+      }).filter(entry => entry.src || entry.title || entry.note).filter(entry => {
+        const key = entry.src || `${entry.title}:${entry.note}`;
+        if(seen.has(key)) return false;
+        seen.add(key);
+        return true;
+      });
+    }
+
+    function getDocuments(item){
+      const raw = [
+        ...arr(item?.galleryOrdered?.documents, []),
+        ...arr(item.documents, []),
+        ...arr(item?.media?.documents, [])
+      ];
+      const seen = new Set();
+      return raw.map((entry, index) => {
+        if(typeof entry === 'string') return {href: abs(entry), title: `Document ${index + 1}`};
+        const href = entry.href || entry.url || entry.src || entry.file || '';
+        return {href: href ? abs(href) : '', title: entry.title || entry.name || entry.label || `Document ${index + 1}`};
+      }).filter(entry => entry.href || entry.title).filter(entry => {
+        const key = entry.href || entry.title;
+        if(seen.has(key)) return false;
+        seen.add(key);
+        return true;
+      });
+    }
+
+
+    
+function safeLangValue(obj, field){
+  if(!obj || typeof obj !== 'object') return '';
+  const preferred=[currentLang,'pl','en','es','ru'];
+  for(const lang of preferred){
+    if(obj[lang] && obj[lang][field]) return obj[lang][field];
+  }
+  return '';
+}
+
+function sectionTitle(key){
+      const dict={
+        main:{pl:'Pełne parametry',en:'Full specifications',es:'Características completas',ru:'Полные параметры'},
+        pricing:{pl:'Cena i koszty',en:'Price and costs',es:'Precio y costes',ru:'Цена и условия'},
+        location:{pl:'Lokalizacja i odległości',en:'Location and distances',es:'Ubicación y distancias',ru:'Локация и расстояния'},
+        construction:{pl:'Budowa i dostępność',en:'Construction and availability',es:'Construcción y disponibilidad',ru:'Строительство и доступность'},
+        metainmo:{pl:'Dane Metainmo',en:'Metainmo data',es:'Datos Metainmo',ru:'Данные Metainmo'},
+        developer:{pl:'Zastępca / deweloper',en:'Developer / promoter',es:'Promotor / desarrollador',ru:'Застройщик / девелопер'},
+        media:{pl:'Media i źródła',en:'Media and sources',es:'Media y fuentes',ru:'Медиа и источники'}
+      };
+      return (dict[key] && dict[key][currentLang]) || key;
+    }
+
+    function fieldLabel(key){
+      const labels={
+        slug:{pl:'Slug',en:'Slug',es:'Slug',ru:'Slug'},
+        id:{pl:'ID',en:'ID',es:'ID',ru:'ID'},
+        ref:{pl:'Ref.',en:'Ref.',es:'Ref.',ru:'Ref.'},
+        source:{pl:'Źródło',en:'Source',es:'Fuente',ru:'Источник'},
+        source_url:{pl:'Strona źródłowa',en:'Source page',es:'Página fuente',ru:'Страница источника'},
+        type:{pl:'Typ',en:'Type',es:'Tipo',ru:'Тип'},
+        propertyType:{pl:'Typ nieruchomości',en:'Property type',es:'Tipo de propiedad',ru:'Тип недвижимости'},
+        bedrooms:{pl:'Sypialnie',en:'Bedrooms',es:'Dormitorios',ru:'Спальни'},
+        bedroomsRange:{pl:'Sypialnie',en:'Bedrooms',es:'Dormitorios',ru:'Спальни'},
+        bathrooms:{pl:'Łazienki',en:'Bathrooms',es:'Baños',ru:'Ванные'},
+        area:{pl:'Powierzchnia',en:'Area',es:'Superficie',ru:'Площадь'},
+        builtArea:{pl:'Powierzchnia zabudowana',en:'Built area',es:'Superficie construida',ru:'Площадь застройки'},
+        builtAreaText:{pl:'Powierzchnia',en:'Area',es:'Superficie',ru:'Площадь'},
+        propertyAreaRange:{pl:'Zakres powierzchni',en:'Area range',es:'Rango de superficie',ru:'Диапазон площадей'},
+        usable_living_area:{pl:'Pow. użytkowa',en:'Usable living area',es:'Superficie útil',ru:'Жилая площадь'},
+        terrace:{pl:'Taras',en:'Terrace',es:'Terraza',ru:'Терраса'},
+        terraceArea:{pl:'Taras',en:'Terrace',es:'Terraza',ru:'Терраса'},
+        plotArea:{pl:'Działka',en:'Plot',es:'Parcela',ru:'Участок'},
+        solariumArea:{pl:'Solarium',en:'Solarium',es:'Solárium',ru:'Солярий'},
+        gardenArea:{pl:'Ogród',en:'Garden',es:'Jardín',ru:'Сад'},
+        price:{pl:'Cena',en:'Price',es:'Precio',ru:'Цена'},
+        priceFrom:{pl:'Cena od',en:'Price from',es:'Precio desde',ru:'Цена от'},
+        priceTo:{pl:'Cena do',en:'Price to',es:'Precio hasta',ru:'Цена до'},
+        pricePerM2FromText:{pl:'Cena za m²',en:'Price per m²',es:'Precio por m²',ru:'Цена за м²'},
+        currency:{pl:'Waluta',en:'Currency',es:'Moneda',ru:'Валюта'},
+        city:{pl:'Miasto',en:'City',es:'Ciudad',ru:'Город'},
+        province:{pl:'Prowincja',en:'Province',es:'Provincia',ru:'Провинция'},
+        country:{pl:'Kraj',en:'Country',es:'País',ru:'Страна'},
+        address:{pl:'Adres',en:'Address',es:'Dirección',ru:'Адрес'},
+        distanceToBeach:{pl:'Do plaży',en:'To beach',es:'A la playa',ru:'До пляжа'},
+        distanceToSea:{pl:'Do morza',en:'To sea',es:'Al mar',ru:'До моря'},
+        distance_beach:{pl:'Do plaży',en:'To beach',es:'A la playa',ru:'До пляжа'},
+        distance_airport:{pl:'Do lotniska',en:'To airport',es:'Al aeropuerto',ru:'До аэропорта'},
+        distance_golf:{pl:'Do golfa',en:'To golf',es:'Al golf',ru:'До гольфа'},
+        distanceToAirport:{pl:'Do lotniska',en:'To airport',es:'Al aeropuerto',ru:'До аэропорта'},
+        deliveryYear:{pl:'Rok oddania',en:'Delivery year',es:'Año de entrega',ru:'Год сдачи'},
+        completion_date:{pl:'Termin',en:'Completion',es:'Finalización',ru:'Срок'},
+        completionPeriod:{pl:'Okres oddania',en:'Completion period',es:'Periodo de entrega',ru:'Период сдачи'},
+        constructionStatus:{pl:'Status budowy',en:'Construction status',es:'Estado de obra',ru:'Статус строительства'},
+        building_status:{pl:'Status budowy',en:'Building status',es:'Estado',ru:'Статус'},
+        buildingPermit:{pl:'Pozwolenie',en:'Building permit',es:'Licencia',ru:'Разрешение'},
+        kitchenEquipment:{pl:'Kuchnia',en:'Kitchen',es:'Cocina',ru:'Кухня'},
+        kitchen_type:{pl:'Typ kuchni',en:'Kitchen type',es:'Tipo de cocina',ru:'Тип кухни'},
+        kitchen_furniture:{pl:'Kuchnia',en:'Kitchen furniture',es:'Mobiliario cocina',ru:'Кухня'},
+        energyCertificate:{pl:'Certyfikat energ.',en:'Energy certificate',es:'Certificado energético',ru:'Энергосертификат'},
+        energy_certificate:{pl:'Certyfikat energ.',en:'Energy certificate',es:'Certificado energético',ru:'Энергосертификат'},
+        energyClass:{pl:'Klasa energ.',en:'Energy class',es:'Clase energética',ru:'Энергокласс'},
+        parking:{pl:'Parking',en:'Parking',es:'Parking',ru:'Паркинг'},
+        storage_room:{pl:'Komórka',en:'Storage room',es:'Trastero',ru:'Кладовая'},
+        garage_included:{pl:'Garaż',en:'Garage',es:'Garaje',ru:'Гараж'},
+        pool:{pl:'Basen',en:'Pool',es:'Piscina',ru:'Бассейн'},
+        floors:{pl:'Piętra',en:'Floors',es:'Plantas',ru:'Этажи'},
+        unitCount:{pl:'Liczba lokali',en:'Units',es:'Unidades',ru:'Кол-во юнитов'},
+        totalProperties:{pl:'Łącznie lokali',en:'Total properties',es:'Total propiedades',ru:'Всего объектов'},
+        developer:{pl:'Deweloper',en:'Developer',es:'Promotor',ru:'Застройщик'},
+        agent_name:{pl:'Representative',en:'Representative',es:'Representativee',ru:'Представитель проекта'},
+        contact_phone:{pl:'Telefon',en:'Phone',es:'Teléfono',ru:'Телефон'},
+        contact_email:{pl:'Email',en:'Email',es:'Email',ru:'Email'},
+        video_url:{pl:'Video',en:'Video',es:'Video',ru:'Видео'},
+        photosDeclaredCount:{pl:'Zdjęcia wg źródła',en:'Photos in source',es:'Fotos en fuente',ru:'Фото в источнике'},
+        floorPlansDeclaredCount:{pl:'Plany wg źródła',en:'Plans in source',es:'Planos en fuente',ru:'Планировки в источнике'}
+      };
+      return (labels[key] && labels[key][currentLang]) || key.replace(/_/g,' ').replace(/([A-Z])/g,' $1').trim();
+    }
+
+    function valueIsUseful(value){
+      if(value === null || value === undefined || value === '') return false;
+      if(Array.isArray(value)) return value.length > 0;
+      if(typeof value === 'object') return Object.keys(value).length > 0;
+      return true;
+    }
+
+    function valueToDisplay(value){
+      if(!valueIsUseful(value)) return '';
+      if(Array.isArray(value)){
+        return value.map(v => typeof v === 'object' ? (v.title || v.name || v.label || v.value || JSON.stringify(v)) : String(v)).filter(Boolean).join(', ');
+      }
+      if(typeof value === 'object'){
+        return Object.entries(value).filter(([,v])=>valueIsUseful(v)).map(([k,v])=>`${fieldLabel(k)}: ${valueToDisplay(v)}`).join(' · ');
+      }
+      return localizeValue(String(value));
+    }
+
+    function addField(list, key, value, customLabel){
+      if(!valueIsUseful(value)) return;
+      const text=valueToDisplay(value);
+      if(!text) return;
+      const label=customLabel || fieldLabel(key);
+      const duplicate=list.some(item => item.label === label && item.value === text);
+      if(!duplicate) list.push({label, value:text});
+    }
+
+    function buildSourceLinks(item){
+      const links=[];
+      const add=(title,href)=>{
+        if(!href || typeof href !== 'string') return;
+        const url=abs(href);
+        if(!links.some(x=>x.href===url)) links.push({title,href:url});
+      };
+      add('Metainmo', item.source_url);
+      add('Project', item.href);
+      if(item.metainmoVerified) add('Verified source', item.metainmoVerified.source_url);
+      if(item.location && item.location.mapUrl) add('Map', item.location.mapUrl);
+      add('Video', item.video_url);
+      return links;
+    }
+
+    function buildFeatureBadges(item){
+      const raw=[
+        ...arr(item.features,[]),
+        ...arr(item.amenities,[]),
+        ...arr(item.badges,[]),
+        ...arr(item.metainmoVerified?.amenities,[]),
+        ...arr(item.metainmoVerified?.propertyTypes,[])
+      ];
+      const seen=new Set();
+      return raw.map(x=>String(x).trim()).filter(Boolean).filter(x=>{
+        const key=normalize(x);
+        if(seen.has(key)) return false;
+        seen.add(key);
+        return true;
+      });
+    }
+
+    function buildFullSections(item){
+      const specs=item.specs||{};
+      const pricing=item.pricing||{};
+      const loc=(typeof item.location === 'object' && item.location) ? item.location : {};
+      const construction=item.construction||{};
+      const verified=item.metainmoVerified||{};
+      const sections=[];
+
+      const main=[];
+      [
+        ['type',item.type],['propertyType',specs.propertyType],['bedrooms',item.bedrooms],['bedroomsRange',item.bedroomsRange || verified.bedroomsRange],
+        ['bathrooms',item.bathrooms],['area',item.area],['builtAreaText',item.builtAreaText || verified.builtAreaText],
+        ['propertyAreaRange',item.propertyAreaRange || verified.propertyAreaRange],['usable_living_area',item.usable_living_area],
+        ['terrace',item.terrace],['terraceArea',specs.terraceArea],['plotArea',specs.plotArea],['solariumArea',specs.solariumArea],
+        ['gardenArea',specs.gardenArea],['pool',specs.pool],['parking',item.parking || specs.parking],['storage_room',item.storage_room],
+        ['garage_included',item.garage_included],['energyCertificate',item.energyCertificate || verified.energyCertificate || item.energy_certificate || specs.energyClass]
+      ].forEach(([k,v])=>addField(main,k,v));
+      if(main.length) sections.push({key:'main',title:sectionTitle('main'),items:main});
+
+      const price=[];
+      [
+        ['price',item.price || pricing.priceText],['priceFrom',pricing.priceFrom || item.priceFrom || verified.priceFrom],
+        ['priceTo',pricing.priceTo || item.priceTo || verified.priceTo],['pricePerM2FromText',item.pricePerM2FromText || verified.pricePerM2FromText],
+        ['currency',item.currency || pricing.currency],['priceStatus',pricing.priceStatus || item.priceStatus]
+      ].forEach(([k,v])=>addField(price,k,v));
+      if(price.length) sections.push({key:'pricing',title:sectionTitle('pricing'),items:price});
+
+      const location=[];
+      [
+        ['country',loc.country],['province',item.province || loc.province],['city',item.city || loc.city],['address',loc.address || item.meta],
+        ['distanceToSea',loc.distanceToSea],['distanceToBeach',loc.distanceToBeach || verified.distanceToBeach || item.distance_beach],
+        ['distanceToAirport',verified.distanceToAirport || item.distance_airport],['distance_golf',item.distance_golf],
+        ['orientation',item.orientation]
+      ].forEach(([k,v])=>addField(location,k,v));
+      if(location.length) sections.push({key:'location',title:sectionTitle('location'),items:location});
+
+      const build=[];
+      [
+        ['developer',construction.developer || item.developer],['deliveryYear',construction.deliveryYear || item.deliveryYear || verified.deliveryYear],
+        ['completion_date',item.completion_date],['completionPeriod',verified.completionPeriod],
+        ['constructionStatus',item.constructionStatus || verified.constructionStatus || construction.status || item.building_status],
+        ['buildingPermit',construction.buildingPermit || verified.buildingPermit],['kitchenEquipment',construction.kitchenEquipment || verified.kitchenEquipment || item.kitchen_furniture],
+        ['kitchen_type',item.kitchen_type],['heating_type',item.heating_type],
+        ['unitCount',specs.unitCount || verified.unitCount],['totalProperties',verified.totalProperties],
+        ['floors',item.floors || verified.floors],['propertyTypes',verified.propertyTypes]
+      ].forEach(([k,v])=>addField(build,k,v));
+      if(build.length) sections.push({key:'construction',title:sectionTitle('construction'),items:build});
+
+      const meta=[];
+      [
+        ['ref',verified.ref || item.id || item.objectCode || item.publicCode],['source',item.source || verified.source],
+        ['photosDeclaredCount',verified.photosDeclaredCount],['floorPlansDeclaredCount',verified.floorPlansDeclaredCount],
+        ['documentsSummary',verified.documentsSummary],['version',item.version]
+      ].forEach(([k,v])=>addField(meta,k,v));
+      if(meta.length) sections.push({key:'metainmo',title:sectionTitle('metainmo'),items:meta});
+
+      const contact=[];
+      [
+        ['agent_name',item.agent_name || item.contact?.name],['contact_phone',item.contact_phone || item.contact?.phone],
+        ['contact_email',item.contact_email || item.contact?.email],['whatsapp',item.contact?.whatsapp]
+      ].forEach(([k,v])=>addField(contact,k,v));
+      if(contact.length) sections.push({key:'developer',title:sectionTitle('developer'),items:contact});
+
+      return sections;
+    }
+
+    function renderFullSections(sections){
+      if(!sections || !sections.length) return '';
+      return `<section class="section-card"><h2>${currentLang==='ru'?'Все данные объекта':currentLang==='en'?'All property data':currentLang==='es'?'Todos los datos':'Wszystkie dane oferty'}</h2><div class="full-data-grid">${sections.map(section=>`
+        <div class="data-card">
+          <h3>${esc(section.title)}</h3>
+          <ul class="data-list">${section.items.map(item=>`<li><span class="data-label">${esc(item.label)}</span><span class="data-value">${esc(item.value)}</span></li>`).join('')}</ul>
+        </div>`).join('')}</div></section>`;
+    }
+
+    function renderBadges(badges){
+      if(!badges || !badges.length) return '';
+      return `<section class="section-card"><h2>${currentLang==='ru'?'Особенности и удобства':currentLang==='en'?'Features and amenities':currentLang==='es'?'Características y servicios':'Cechy i udogodnienia'}</h2><div class="badge-list">${badges.map(item=>`<span class="info-badge">${esc(item)}</span>`).join('')}</div></section>`;
+    }
+
+    function renderSourceLinks(links){
+      if(!links || !links.length) return '';
+      return `<section class="section-card"><h2>${currentLang==='ru'?'Источники и ссылки':currentLang==='en'?'Sources and links':currentLang==='es'?'Fuentes y enlaces':'Źródła i linki'}</h2><div class="source-links">${links.map(link=>`<a class="source-link" href="${esc(link.href)}" target="_blank" rel="noopener noreferrer">${esc(link.title)}</a>`).join('')}</div></section>`;
+    }
+
+    function getUnifiedParams(item, meta, price){
+      const specs = item.specs || {};
+      const verified = item.metainmoVerified || {};
+      return item.params || {
+        'Lokalizacja': meta,
+        'Typ': item.type || specs.propertyType || item.chip || '',
+        'Powierzchnia': item.propertyAreaRange || item.builtAreaText || item.area || specs.builtArea || verified.propertyAreaRange || verified.builtAreaText || '',
+        'Sypialnie': item.bedroomsRange || item.bedrooms || specs.bedrooms || verified.bedroomsRange || verified.bedrooms || '',
+        'Łazienki': item.bathrooms || specs.bathrooms || verified.bathrooms || '',
+        'Taras': item.terrace || item.terraceArea || specs.terraceArea || '',
+        'Cena': price
+      };
+    }
+
+
+    function curatedLabel(key){
+      const dict={
+        area:{pl:'Powierzchnia',en:'Area',es:'Superficie',ru:'Площадь'},
+        bedrooms:{pl:'Sypialnie',en:'Bedrooms',es:'Dormitorios',ru:'Спальни'},
+        bathrooms:{pl:'Łazienki',en:'Bathrooms',es:'Baños',ru:'Ванные'},
+        terrace:{pl:'Taras',en:'Terrace',es:'Terraza',ru:'Терраса'},
+        parking:{pl:'Parking',en:'Parking',es:'Parking',ru:'Паркинг'},
+        pool:{pl:'Basen',en:'Pool',es:'Piscina',ru:'Бассейн'},
+        status:{pl:'Status',en:'Status',es:'Estado',ru:'Статус'},
+        delivery:{pl:'Oddanie',en:'Delivery',es:'Entrega',ru:'Сдача'},
+        beach:{pl:'Plaża',en:'Beach',es:'Playa',ru:'Пляж'},
+        airport:{pl:'Lotnisko',en:'Airport',es:'Aeropuerto',ru:'Аэропорт'},
+        golf:{pl:'Golf',en:'Golf',es:'Golf',ru:'Гольф'},
+        priceM2:{pl:'Cena za m²',en:'Price per m²',es:'Precio por m²',ru:'Цена за м²'}
+      };
+      return (dict[key]&&dict[key][currentLang])||key;
+    }
+    function firstUseful(...values){
+      return values.find(v=>v!==undefined&&v!==null&&v!==''&&!(Array.isArray(v)&&!v.length)) || '';
+    }
+    function getCuratedArea(item){
+      return firstUseful(item.propertyAreaRange,item.builtAreaText,item.area,item.usable_living_area,item.specs?.builtArea,item.metainmoVerified?.propertyAreaRange,item.metainmoVerified?.builtAreaText);
+    }
+    function getCuratedHighlights(item){
+      const list=[];
+      const add=(key,value)=>{if(value)list.push({label:curatedLabel(key),value:localizeValue(String(value))});};
+      add('area',getCuratedArea(item));
+      add('bedrooms',firstUseful(item.bedroomsRange,item.bedrooms,item.specs?.bedrooms,item.metainmoVerified?.bedroomsRange));
+      add('bathrooms',firstUseful(item.bathrooms,item.specs?.bathrooms));
+      add('terrace',firstUseful(item.terrace,item.specs?.terraceArea,item.terraceArea));
+      add('parking',firstUseful(item.parking,item.specs?.parking,item.garage_included));
+      add('pool',firstUseful(item.pool,item.specs?.pool));
+      return list.filter((v,i,a)=>a.findIndex(x=>x.label===v.label&&x.value===v.value)===i).slice(0,8);
+    }
+    function getCuratedLocation(item){
+      const loc=typeof item.location==='object'?item.location:{};
+      const list=[];
+      const add=(key,value)=>{if(value)list.push({label:curatedLabel(key),value:localizeValue(String(value))});};
+      add('beach',firstUseful(loc.distanceToBeach,item.distance_beach,item.metainmoVerified?.distanceToBeach));
+      add('airport',firstUseful(item.distance_airport,item.metainmoVerified?.distanceToAirport));
+      add('golf',firstUseful(item.distance_golf));
+      return list;
+    }
+    function getCuratedInvestment(item){
+      const list=[];
+      const add=(key,value)=>{if(value)list.push({label:curatedLabel(key),value:localizeValue(String(value))});};
+      add('status',firstUseful(item.constructionStatus,item.building_status,item.construction?.status,item.metainmoVerified?.constructionStatus));
+      add('delivery',firstUseful(item.deliveryYear,item.construction?.deliveryYear,item.year_build,item.completion_date,item.metainmoVerified?.deliveryYear));
+      add('priceM2',firstUseful(item.pricePerM2FromText,item.metainmoVerified?.pricePerM2FromText));
+      return list;
+    }
+    function finalNormalizeImageKey(url){
+      return String(url || '')
+        .trim()
+        .replace(/^https?:\/\//i,'')
+        .replace(/\/conversions\//i,'/')
+        .replace(/-(preview|medium|large|small)(?=\.(jpg|jpeg|png|webp))/i,'')
+        .replace(/\?.*$/,'')
+        .toLowerCase();
+    }
+
+    function finalFirstUseful(...values){
+      return values.find(v => v !== undefined && v !== null && v !== '' && !(Array.isArray(v) && !v.length)) || '';
+    }
+
+    function finalLangText(obj, field){
+      if(!obj || typeof obj !== 'object') return '';
+      const order = [currentLang, 'pl', 'en', 'es', 'ru'];
+      for(const lang of order){
+        if(obj[lang] && obj[lang][field]) return obj[lang][field];
+      }
+      return '';
+    }
+
+    function finalLabel(key){
+      const dict = {
+        area:{pl:'Powierzchnia',en:'Area',es:'Superficie',ru:'Площадь'},
+        bedrooms:{pl:'Sypialnie',en:'Bedrooms',es:'Dormitorios',ru:'Спальни'},
+        bathrooms:{pl:'Łazienki',en:'Bathrooms',es:'Baños',ru:'Ванные'},
+        terrace:{pl:'Taras',en:'Terrace',es:'Terraza',ru:'Терраса'},
+        parking:{pl:'Parking',en:'Parking',es:'Parking',ru:'Паркинг'},
+        delivery:{pl:'Oddanie',en:'Delivery',es:'Entrega',ru:'Сдача'},
+        beach:{pl:'Plaża',en:'Beach',es:'Playa',ru:'Пляж'},
+        airport:{pl:'Lotnisko',en:'Airport',es:'Aeropuerto',ru:'Аэропорт'},
+        golf:{pl:'Golf',en:'Golf',es:'Golf',ru:'Гольф'},
+        priceM2:{pl:'Cena za m²',en:'Price per m²',es:'Precio por m²',ru:'Цена за м²'},
+        status:{pl:'Status',en:'Status',es:'Estado',ru:'Статус'}
+      };
+      return (dict[key] && dict[key][currentLang]) || key;
+    }
+
+    function finalArea(item){
+      return finalFirstUseful(
+        item.propertyAreaRange,
+        item.builtAreaText,
+        item.area,
+        item.usable_living_area,
+        item.specs?.builtArea,
+        item.metainmoVerified?.propertyAreaRange,
+        item.metainmoVerified?.builtAreaText
+      );
+    }
+
+    function finalSpecs(item){
+ const fields = [["builtArea", "Powierzchnia", "Superficie", "Area", "Площадь", "m²"], ["interiorArea", "Powierzchnia użytkowa", "Superficie útil", "Interior area", "Жилая площадь", "m²"], ["bedrooms", "Sypialnie", "Dormitorios", "Bedrooms", "Спальни", ""], ["bathrooms", "Łazienki", "Baños", "Bathrooms", "Санузлы", ""], ["plotArea", "Działka", "Parcela", "Plot", "Участок", "m²"], ["plotAreaApprox", "Działka (około)", "Parcela (aprox.)", "Plot (approx.)", "Участок (около)", "m²"], ["terraceArea", "Taras", "Terraza", "Terrace", "Терраса", "m²"], ["solariumArea", "Solarium", "Solárium", "Solarium", "Солярий", "m²"], ["extensionArea", "Dobudowa", "Ampliación", "Extension", "Пристройка", "m²"], ["terraceCount", "Liczba tarasów", "Número de terrazas", "Terraces", "Количество террас", ""], ["floor", "Piętro", "Planta", "Floor", "Этаж", ""], ["yearBuilt", "Rok budowy", "Año de construcción", "Year built", "Год постройки", ""], ["condition", "Stan", "Estado", "Condition", "Состояние", ""], ["orientation", "Orientacja", "Orientación", "Orientation", "Ориентация", ""], ["seaDistance", "Odległość od morza", "Distancia al mar", "Distance to sea", "До моря", "m"], ["ibiAnnual", "IBI rocznie", "IBI anual", "Annual IBI", "IBI в год", "€"], ["pool", "Basen", "Piscina", "Pool", "Бассейн", ""], ["parking", "Parking", "Aparcamiento", "Parking", "Парковка", ""], ["garage", "Garaż", "Garaje", "Garage", "Гараж", ""], ["lift", "Winda", "Ascensor", "Lift", "Лифт", ""], ["furnished", "Umeblowanie", "Amueblado", "Furnished", "Мебель", ""], ["airConditioning", "Klimatyzacja", "Aire acondicionado", "Air conditioning", "Кондиционер", ""], ["balcony", "Balkon", "Balcón", "Balcony", "Балкон", ""], ["terrace", "Taras", "Terraza", "Terrace", "Терраса", ""], ["solarium", "Solarium", "Solárium", "Solarium", "Солярий", ""], ["seaView", "Widok na morze", "Vistas al mar", "Sea view", "Вид на море", ""], ["solarPanels", "Panele słoneczne", "Paneles solares", "Solar panels", "Солнечные панели", ""], ["touristLicenceVerified", "Licencja turystyczna potwierdzona", "Licencia turística verificada", "Tourist licence verified", "Туристическая лицензия подтверждена", ""], ["propertyType", "Typ", "Tipo", "Type", "Тип", ""], ["availableUnits", "Dostępne lokale", "Unidades disponibles", "Available units", "Доступные квартиры", ""]];
+ const langIndex={pl:1,es:2,en:3,ru:4}[currentLang]||1;
+ const useful=v=>v!==null&&v!==undefined&&v!==''&&typeof v!=='object';
+ const values={...item,...item.specs};
+ values.seaDistance=values.seaDistance??item.location?.distanceToSea??item.location?.distanceToBeach;
+ const list=[];
+ for(const row of fields){const [key]=row;let v=values[key];
+ if(!useful(v))continue;
+ if(key==='touristLicenceVerified'&&v!==true)continue;
+ if((key==='terrace'||key==='solarium')&&useful(values[key+'Area']))continue;
+ if(key==='plotAreaApprox'&&useful(values.plotArea))continue;
+ if(key==='availableUnits'&&category==='resale')continue;
+ if(typeof v==='boolean')v=({pl:['Nie','Tak'],es:['No','Sí'],en:['No','Yes'],ru:['Нет','Да']}[currentLang])[Number(v)];
+ else if(typeof v==='number'&&row[5])v=`${v} ${row[5]}`;
+ list.push({label:row[langIndex],value:localizeValue(String(v))});}
+ return list;
+ }
+
+    function finalDescription(item, data){
+      const candidates = [item.translations?.[currentLang]?.pageDescription,
+        item.translations?.pl?.pageDescription, item.pageDescription, item.translations?.[currentLang]?.desc, item.desc];
+      return candidates.filter(v=>typeof v==='string').map(v=>v.trim()).find(Boolean)||'';
+    }
+
+    function finalAmenities(item){
+      const raw = [
+        ...arr(item.amenities, []),
+        ...arr(item.features, []),
+        ...arr(item.badges, []),
+        ...arr(item.metainmoVerified?.amenities, [])
+      ];
+
+      const seen = new Set();
+      return raw
+        .map(x => String(x).trim())
+        .filter(Boolean)
+        .filter(x => {
+          const key = normalize(x);
+          if(seen.has(key)) return false;
+          seen.add(key);
+          return true;
+        })
+        .slice(0, 16);
+    }
+
+    function finalList(items){
+      if(!items || !items.length) return '';
+      return `<ul class="curated-spec-list">${items.map(item => `
+        <li>
+          <span class="curated-label">${esc(item.label)}</span>
+          <span class="curated-value">${esc(item.value)}</span>
+        </li>`).join('')}</ul>`;
+    }
+
+    function finalFloorPlans(plans){
+      plans=(plans||[]).filter(p=>typeof p==='string'?p.trim():p&&(p.src||p.href||p.url));
+      if(!plans.length) return '';
+      const title = currentLang === 'ru' ? 'Планировки' : currentLang === 'en' ? 'Floor plans' : currentLang === 'es' ? 'Planos' : 'Plany mieszkań';
+      return `<section class="section-card">
+        <h2>${esc(title)}</h2>
+        <div class="floorplans-grid">${plans.map((plan, index) => {
+          const src = typeof plan === 'string' ? plan : (plan.src || plan.href || plan.url || '');
+          const label = typeof plan === 'object' ? (plan.title || plan.name || plan.label || `${title} ${index + 1}`) : `${title} ${index + 1}`;
+          if(!src) return `<div class="floorplan-item" style="padding:20px">${esc(label)}</div>`;
+          return `<a class="floorplan-item" href="${esc(abs(src))}" target="_blank" rel="noopener noreferrer">
+            <img src="${esc(abs(src))}" alt="${esc(label)}" loading="lazy" decoding="async">
+          </a>`;
+        }).join('')}</div>
+      </section>`;
+    }
+
+    function finalDocuments(docs){
+      docs=(docs||[]).filter(p=>typeof p==='string'?p.trim():p&&(p.href||p.url||p.src));
+      if(!docs.length) return '';
+      const title = currentLang === 'ru' ? 'Документы' : currentLang === 'en' ? 'Documents' : currentLang === 'es' ? 'Documentos' : 'Dokumenty';
+      return `<section class="section-card">
+        <h2>${esc(title)}</h2>
+        <div class="documents-list">${docs.map((doc, index) => {
+          const href = typeof doc === 'string' ? doc : (doc.href || doc.url || doc.src || '');
+          const label = typeof doc === 'object' ? (doc.title || doc.name || doc.label || `${title} ${index + 1}`) : `${title} ${index + 1}`;
+          if(!href) return `<div class="document-link"><span>${esc(label)}</span></div>`;
+          return `<a class="document-link" href="${esc(abs(href))}" target="_blank" rel="noopener noreferrer">
+            <span>${esc(label)}</span><span>PDF</span>
+          </a>`;
+        }).join('')}</div>
+      </section>`;
+    }
+
+    function propertyMapLink(item,data){
+      const loc=item.location||{};
+      const query=(loc.latitude!=null && loc.longitude!=null) ? `${loc.latitude},${loc.longitude}` : [loc.address||loc.city||data.meta,loc.country||'Spain'].filter(Boolean).join(', ');
+      if(!query || query==='Spain') return '';
+      const label={pl:'Zobacz na mapie',es:'Ver en el mapa',en:'View on map',ru:'Посмотреть на карте'}[currentLang];
+      return `<a class="map-link" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}" target="_blank" rel="noopener noreferrer">📍 ${esc(label)}</a>`;
+    }
+
+    function finalCuratedRender(item, data){
+      item = item || {};
+      data = data || {};
+      const desc = finalDescription(item, data);
+      const specs = finalSpecs(item);
+      const aboutTitle = currentLang === 'ru' ? 'Описание объекта' : currentLang === 'en' ? 'Property description' : currentLang === 'es' ? 'Descripción de la propiedad' : 'Opis nieruchomości';
+      const specsTitle = currentLang === 'ru' ? 'Ключевые параметры' : currentLang === 'en' ? 'Key details' : currentLang === 'es' ? 'Datos principales' : 'Kluczowe parametry';
+
+      const main = (desc || specs.length) ? `
+        <section class="curated-luxury-section">
+          <div class="curated-luxury-grid">
+            ${desc ? `<div class="curated-luxury-card">
+              <h2>${esc(aboutTitle)}</h2>
+              <div class="curated-description">${desc.split(/\n\s*\n/).map(p=>`<p>${esc(p.trim())}</p>`).join('')}</div>
+            </div>` : ''}
+            ${specs.length ? `<div class="curated-luxury-card">
+              <h3>${esc(specsTitle)}</h3>
+              ${finalList(specs)}
+              ${propertyMapLink(item,data)}
+            </div>` : ''}
+          </div>
+        </section>` : '';
+
+      return `${main}${finalFloorPlans(data.floorPlans)}${finalDocuments(data.documents)}`;
+    }
+
+
+    function cleanPropertyTitle(value){
+      return String(value || '')
+        .replace(/\s*(?:#|ref\.?|reference|код|cbi|id)[\s:-]*\d{2,10}\s*$/i, '')
+        .replace(/\s*[-–—]\s*\d{3,10}\s*$/i, '')
+        .replace(/\s+\d{4,10}\s*$/i, '')
+        .replace(/\s+/g, ' ')
+        .trim();
+    }
+
+    function getProductCode(item){
+      return (
+        item?.publicCode ||
+        item?.objectCode ||
+        item?.id ||
+        item?.source_id ||
+        item?.metainmoVerified?.ref ||
+        item?.ref ||
+        ''
+      );
+    }
+
+    function renderProductCode(item){
+      const code = getProductCode(item);
+      if(!code) return '';
+      const label =
+        currentLang === 'ru' ? 'код объекта' :
+        currentLang === 'en' ? 'property code' :
+        currentLang === 'es' ? 'código de propiedad' :
+        'kod oferty';
+
+      return `<div class="property-code-small">${esc(label)}: ${esc(code)}</div>`;
+    }
+
+    function buildData(item){
+      const x=getTranslation(item);
+      const ui=UI[currentLang]||UI.pl;
+      const beautiful=getBeautifulBlock(item);
+      const seoBlock=getSeoBlock(item);
+
+      const seoTitle = x.seoTitle || beautiful.seoTitle || seoBlock.title || seoBlock.seoTitle || x.seo?.title || item.seoTitle || item.seo?.title || item.seoEnhanced?.title || '';
+      const seoDescription = x.seoDescription || beautiful.seoDescription || seoBlock.description || seoBlock.seoDescription || x.seo?.description || item.seoDescription || item.seo?.description || item.seoEnhanced?.description || '';
+      const seoDescription2 = x.seoDescription2 || item.seoDescription2 || beautiful.investmentDescription || '';
+
+      const title=x.page_h1 || x.hero_title || x.title || item.h1 || item.title || item.slug || '';
+      const meta=localizeValue(x.subtitle || x.meta || item.meta || safeLocation(item.location) || [item.city||item.location?.city,item.district||item.location?.district].filter(Boolean).join(' · ') || item?.location?.address || item?.params?.Lokalizacja || '', 'Lokalizacja');
+      const price=localizeValue(x.price_range || x.price || item.price || item?.pricing?.priceText || '', 'Cena');
+      const rawDesc=x.shortIntro || item.shortIntro?.[currentLang] || x.hero_subtext || x.desc || item.contentEnhanced?.shortDescription || item.desc || x.meta_description || seoDescription || '';
+      const desc=rawDesc || fallbackDesc(item,title,meta,price);
+      const [p1,p2]=splitPrice(price);
+      const paramsObj=getUnifiedParams(item, meta, price);
+
+      const preferredParamOrder = ['location','type','area','rooms','bedrooms','bathrooms','terrace','price'];
+      const paramEntries = Object.entries(paramsObj)
+        .filter(([,v]) => v)
+        .sort(([a],[b]) => {
+          const ai = preferredParamOrder.indexOf(getParamKey(a));
+          const bi = preferredParamOrder.indexOf(getParamKey(b));
+          return (ai === -1 ? 99 : ai) - (bi === -1 ? 99 : bi);
+        })
+        .slice(0,6)
+        .map(([k,v]) => [translateParamLabel(k), localizeValue(v,k)]);
+
+      const translatedLeads = arr(x.lead,[]).filter(Boolean);
+      const fallbackLeads = arr(item.lead,[]).filter(Boolean);
+      const baseLeads = translatedLeads.length ? translatedLeads : fallbackLeads;
+      const leads = [];
+      [...baseLeads, desc].filter(Boolean).forEach(text => {
+        const cleanText = String(text || '').trim();
+        if (cleanText && !leads.includes(cleanText) && leads.length < 1) leads.push(cleanText);
+      });
+
+      const defaultWhy = [
+        {title: ui.params_title, text: meta || 'Costa Blanca'},
+        {title: ui.why_section_title, text: desc || seoDescription || ''},
+        {title: ui.contact_title, text: ui.contact_intro}
+      ];
+      const whyBeautiful = asCardItems(beautiful.whyThisProject, ui.why_section_title);
+      const why = (whyBeautiful.length ? whyBeautiful : arr(x.why, arr(item.why, defaultWhy))).slice(0,3);
+
+      const defaultSpecs = [
+        `${translateParamLabel('Cena')}: ${price}.`,
+        `${translateParamLabel('Lokalizacja')}: ${meta}.`,
+        ...paramEntries.map(([label,value]) => `${label}: ${value}.`),
+        seoDescription2 || desc,
+        ui.contact_intro,
+        'Costa Blanca Invest'
+      ].filter(Boolean);
+      const specs = defaultSpecs.filter((value, index, self) => self.indexOf(value) === index).slice(0,8);
+
+      const defaultAudience = [
+        {title:'Second home',text: currentLang==='ru'?'Для клиентов, которые ищут собственное место в Испании.':currentLang==='en'?'For buyers looking for their own place in Spain.':currentLang==='es'?'Para clientes que buscan su propio lugar en España.':'Dla klientów szukających własnego miejsca w Hiszpanii.'},
+        {title: currentLang==='ru'?'Инвесторы':currentLang==='en'?'Investors':currentLang==='es'?'Inversores':'Inwestorzy',text: currentLang==='ru'?'Для покупки под аренду, рост стоимости или диверсификацию капитала.':currentLang==='en'?'For rental potential, capital growth or portfolio diversification.':currentLang==='es'?'Para alquiler, revalorización o diversificación de capital.':'Dla kupujących analizujących wynajem i wzrost wartości.'},
+        {title: currentLang==='ru'?'Семья':currentLang==='en'?'Family':currentLang==='es'?'Familia':'Rodzina',text: currentLang==='ru'?'Для комфортной базы на Costa Blanca.':currentLang==='en'?'For a comfortable base on the Costa Blanca.':currentLang==='es'?'Para una base cómoda en la Costa Blanca.':'Dla osób szukających komfortowej nieruchomości na Costa Blanca.'}
+      ];
+      const audienceBeautiful = asCardItems(beautiful.idealFor, currentLang==='ru'?'Подходит для':currentLang==='en'?'Ideal for':currentLang==='es'?'Ideal para':'Idealne dla');
+      const audience = (audienceBeautiful.length ? audienceBeautiful : arr(x.audience, arr(item.audience, defaultAudience))).slice(0,5);
+
+      const roiText = beautiful.investmentDescription || x.investmentDescription || item.investmentDescription || x.roiText || item.roiText || (
+        currentLang==='ru' ? 'Объект можно рассматривать как второй дом, покупку для отдыха или инвестицию.' :
+        currentLang==='en' ? 'The offer can be considered as a second home, holiday purchase or investment.' :
+        currentLang==='es' ? 'La oferta puede analizarse como segunda residencia, compra vacacional o inversión.' :
+        'Oferta może być analizowana jako second home, zakup wakacyjny lub inwestycja.'
+      );
+
+      return {ui,title,seoTitle,meta,price,desc,seoDescription,seoDescription2,p1,p2,paramEntries,leads,why,specs,audience,roiText,features:buildFeatureBadges(item),fullSections:buildFullSections(item),sourceLinks:buildSourceLinks(item),shareImage:getShareImageUrl(item),image:getImage(item,0),images:getImages(item),floorPlans:getFloorPlans(item).filter(p=>p && !(typeof p==='object' && p.type==='metainmo_plan_placeholder') && !JSON.stringify(p).toLowerCase().includes('direct image url was not exposed') && !JSON.stringify(p).toLowerCase().includes('plan exists on metainmo page')).filter(p=>p && !(typeof p==='object' && p.type==='metainmo_plan_placeholder') && !JSON.stringify(p).toLowerCase().includes('direct image url was not exposed') && !JSON.stringify(p).toLowerCase().includes('plan exists on metainmo page')),documents:getDocuments(item),chip:x.chip||item.chip||'Costa Blanca',slug:item.slug||requestedSlug,shareSlug:resolveShareSlug(item),href:item.href||`/pl/${category}/xml-catalog/?slug=${encodeURIComponent(item.slug||requestedSlug)}`};
+    }
+
+    function applyMeta(data){
+  const canonical=getShareUrl(data);
+
+  // For social sharing, canonical/OG must point to the static share page, not to JS-rendered xml-catalog.
+  setAttr('#canonicalLink','href',canonical);
+
+  document.documentElement.lang=currentLang;
+
+  const titleText = [data.title, data.meta ? data.meta.split('·')[0].trim() : '', 'Costa Blanca Invest']
+    .filter(Boolean)
+    .join(' | ')
+    .slice(0, 68);
+
+  const cleanDesc = String(data.seoDescription || data.desc || getShareLine(data) || '')
+    .replace(/\s+/g,' ')
+    .trim()
+    .slice(0, 170);
+
+  document.title = titleText;
+
+  setAttr('meta[name="description"]','content',cleanDesc);
+  setAttr('#canonicalLink','href',canonical);
+  setAttr('#imageSrcLink','href',data.shareImage || data.image);
+
+  // OG
+  setAttr('meta[property="og:locale"]','content',currentLang==='pl'?'pl_PL':currentLang==='en'?'en_GB':currentLang==='es'?'es_ES':'ru_RU');
+  setAttr('meta[property="og:title"]','content',titleText);
+  setAttr('meta[property="og:description"]','content',cleanDesc);
+  setAttr('meta[property="og:url"]','content',canonical);
+  setAttr('meta[property="og:image"]','content',data.shareImage || data.image);
+  setAttr('meta[property="og:image:url"]','content',data.shareImage || data.image);
+  setAttr('meta[property="og:image:secure_url"]','content',data.shareImage || data.image);
+  setAttr('meta[property="og:image:alt"]','content',data.title);
+
+  // Twitter
+  setAttr('meta[name="twitter:title"]','content',titleText);
+  setAttr('meta[name="twitter:description"]','content',cleanDesc);
+  setAttr('meta[name="twitter:image"]','content',data.shareImage || data.image);
+  setAttr('meta[name="twitter:url"]','content',canonical);
+}
+
+    function getParamIcon(label){
+      const key = getParamKey(label);
+      if(key === 'location') return '📍';
+      if(key === 'area') return '📐';
+      if(key === 'rooms' || key === 'bedrooms') return '🛏️';
+      if(key === 'bathrooms') return '🛁';
+      if(key === 'price') return '€';
+      if(key === 'terrace') return '☀️';
+      if(key === 'type') return '🏡';
+      return '•';
+    }
+
+    function deliveryBlock(item){
+      const c=item.construction||{};
+      const status=String(c.status||item.constructionStatus||'').toLowerCase();
+      const ready=['completed','ready','finished'].includes(status);
+      const year=c.deliveryYear||item.deliveryYear||item.metainmoVerified?.deliveryYear;
+      const date=c.deliveryDate||item.completion_date;
+      const quarter=c.deliveryQuarter||item.deliveryQuarter;
+      const term=date||(year?(quarter?`${quarter} ${year}`:String(year)):'');
+      if(!ready&&!term)return '';
+      const labels={pl:['Planowany termin oddania','Budowa zakończona'],es:['Entrega prevista','Obra finalizada'],en:['Expected completion','Construction completed'],ru:['Планируемый срок сдачи','Строительство завершено']}[currentLang];
+      return `<div class="delivery-note"><span>📅 ${esc(ready?labels[1]:labels[0])}</span>${!ready?`<strong>${esc(term)}</strong>`:''}</div>`;
+    }
+    function renderProperty(item){
+      currentProperty=item;
+      if(item.status==='draft')document.querySelector('meta[name="robots"]').content='noindex,nofollow';
+      const data=buildData(item);
+      applyMeta(data);
+      // No limits: render every unique photo and every plan from galleryOrdered/images/floorPlans.
+      const previewImages=data.images.filter(src=>src!==data.image);
+      const gallery=previewImages.map((src,index)=>`<div class="gallery-item" data-media-src="${esc(src)}"><img src="${esc(src)}" alt="${esc(data.title)} ${index+1}" loading="lazy" decoding="async" fetchpriority="low" sizes="(max-width:480px) 100vw, (max-width:768px) 50vw, (max-width:1100px) 33vw, 25vw" onerror="window.handleBrokenImage&&window.handleBrokenImage(this)"></div>`).join('');
+      const floorPlansHtml=data.floorPlans.map((plan,index)=>plan.src?`<div class="gallery-item" data-media-src="${esc(plan.src)}"><img src="${esc(plan.src)}" alt="${esc(plan.title || data.title + ' plan ' + (index+1))}" loading="lazy" decoding="async" fetchpriority="low" sizes="(max-width:480px) 100vw, (max-width:768px) 50vw, (max-width:1100px) 33vw, 25vw" onerror="window.handleBrokenImage&&window.handleBrokenImage(this)"></div>`:`<div class="why-item floor-plan-card"><div><strong>${esc(plan.title || 'Plan')}</strong><p>${esc(plan.note || '')}</p></div></div>`).join('');
+      const documentsHtml=data.documents.map(doc=>`<li>${doc.href?`<a href="${esc(doc.href)}" target="_blank" rel="noopener noreferrer">${esc(doc.title)}</a>`:esc(doc.title)}</li>`).join('');
+      const curatedLuxuryHtml=finalCuratedRender(item,data);
+      const featuresHtml='';
+      const fullSectionsHtml='';
+      const sourceLinksHtml='';
+      const paramsHtml=data.paramEntries.map(([label,value],i)=>`
+        <span class="param-item" title="${esc(label)}">
+          <span class="param-icon">${esc(getParamIcon(label))}</span>
+          <span class="value">${esc(value)}</span>
+        </span>
+        ${i < data.paramEntries.length-1 ? '<span class="param-sep">•</span>' : ''}
+      `).join('');
+      const whyHtml=data.why.map(item=>`<div class="why-item"><strong>${esc(item.title)}</strong><p>${esc(item.text)}</p></div>`).join('');
+      const specHtml=data.specs.map(item=>`<li>${esc(item)}</li>`).join('');
+      const audienceHtml=data.audience.map(item=>`<div class="audience-card"><strong>${esc(item.title)}</strong><p>${esc(item.text)}</p></div>`).join('');
+      const relatedHtml=getRelatedCards(data.slug);
+      const shareUrl=getShareUrl(data);
+      const propertyUrl=getPropertyUrl(data);
+      const waText=encodeURIComponent([
+        `🏡 ${data.title}`,
+        `💰 ${data.price}`,
+        `🔗 ${shareUrl}`
+      ].filter(Boolean).join(String.fromCharCode(10)));
+      templateApp.className='';
+      templateApp.innerHTML=`
+        <section class="hero-card${gallery ? '' : ' single-media'}">
+          <div class="hero-media" data-media-src="${esc(data.image)}">
+            <img id="heroImage" src="${esc(data.image)}" alt="${esc(data.title)}" fetchpriority="high" loading="eager" decoding="async" onerror="window.handleBrokenImage&&window.handleBrokenImage(this)">
+            <div class="hero-badge">${esc(data.chip)}</div>
+            <div class="hero-overlay" hidden>
+              <div class="hero-copy">
+                <div class="hero-kicker">Costa Blanca Invest</div>
+                <div class="hero-display">${esc(data.title)}</div>
+                <p class="hero-sub">${esc(data.desc)}</p>
+                
+              </div>
+              <div class="hero-price-box luxury-price-card">
+                <small>${esc(data.ui.price_box_title)}</small>
+                <div class="hero-price-range luxury-price-range">
+                  <span class="luxury-price-pill"><span class="luxury-price-label">${esc(getFromLabel())}</span><span class="luxury-price-value">${esc(data.p1||data.price)}</span></span>
+                  ${data.p2?`<span class="luxury-price-arrow">→</span><span class="luxury-price-pill"><span class="luxury-price-label">${esc(getToLabel())}</span><span class="luxury-price-value">${esc(data.p2)}</span></span>`:''}
+                </div>
+                <span class="hero-price-note luxury-price-note">${esc(data.price)}</span>
+                <span class="hero-price-meta">${esc(data.meta)}</span>
+              </div>
+            </div>
+          </div>
+          
+          ${gallery ? `<div class="gallery-grid preview-gallery">${gallery}</div>` : ''}
+          ${previewImages.length>4?`<button class="btn gallery-toggle" type="button" aria-expanded="false">${esc(({pl:'Wszystkie zdjęcia',es:'Todas las fotos',en:'All photos',ru:'Все фотографии'})[currentLang])} (${data.images.length})</button>`:''}
+        </section>
+        <div class="content property-summary">
+          <div class="summary-title">
+          <h1 class="hero-title">${esc(data.title)}</h1>${renderProductCode(item)}
+          <div class="subtitle">${esc(data.meta)}</div>
+          <button class="btn summary-share" type="button" id="sharePropertyBtn" aria-label="${esc(data.ui.share_plain)}">↗ ${esc(data.ui.share_plain)}</button>
+          </div>
+          <div class="summary-price"><small>${esc(data.ui.price_box_title)}</small><div class="price">${esc(data.price)}</div><a class="btn btn-light" href="https://wa.me/${CONTACT.whatsapp}?text=${waText}" target="_blank" rel="noopener noreferrer">WhatsApp</a><a class="btn btn-main" href="#contact">${esc(data.ui.form_submit)}</a></div>
+        </div>
+        <div class="share-block">
+          <div class="share-actions">
+            
+          </div>
+          <div class="share-preview" id="sharePreviewBox" aria-hidden="true">
+            <img src="${esc(data.shareImage || data.image)}" alt="${esc(data.title)}" loading="lazy" decoding="async" fetchpriority="low" onerror="window.handleBrokenImage&&window.handleBrokenImage(this)">
+            <div>
+              <div class="share-preview-title">${esc(data.title)}</div>
+              <div class="share-preview-price">${esc(getShareLine(data))}</div>
+              
+              <div class="share-preview-actions">
+                <button class="share-mini-btn" type="button" id="copyPreviewLink">${esc(data.ui.copy_plain)}</button>
+                <button class="share-mini-btn light" type="button" id="nativeSharePreview">${esc(data.ui.share_plain)}</button>
+                <a class="share-mini-btn whatsapp" href="https://wa.me/?text=${waText}" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+                <button class="share-mini-btn facebook" type="button" id="facebookSharePreview" aria-label="Share on Facebook">Facebook</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        ${category==='new-developments'?deliveryBlock(item):''}
+        ${curatedLuxuryHtml}
+        ${featuresHtml}
+        ${fullSectionsHtml}
+        ${sourceLinksHtml}
+        ${relatedHtml?`<section class="section-card"><h2>${esc(data.ui.related)}</h2><div class="related-grid">${relatedHtml}</div></section>`:''}
+
+`;
+      renderPersistentContact(data);
+      bindDynamicEvents(data);
+      document.querySelector('.gallery-toggle')?.addEventListener('click',event=>{
+        const expanded=document.querySelector('.preview-gallery').classList.toggle('expanded');
+        event.currentTarget.setAttribute('aria-expanded',String(expanded));
+        event.currentTarget.textContent=expanded?({pl:'Zwiń zdjęcia',es:'Ocultar fotos',en:'Show fewer photos',ru:'Свернуть фото'})[currentLang]:({pl:'Wszystkie zdjęcia',es:'Todas las fotos',en:'All photos',ru:'Все фотографии'})[currentLang]+` (${data.images.length})`;
+      });
+      document.getElementById('sharePropertyBtn')?.addEventListener('click',()=>{
+        // Main share icon always opens the beautiful share panel.
+        // This avoids silent failures in Facebook/desktop browsers.
+        toggleSharePreview();
+      });
+      document.getElementById('copyPreviewLink')?.addEventListener('click',async(event)=>{
+        const btn=event.currentTarget;
+        const original=btn.textContent;
+        const copied=await copyText(shareUrl);
+        if(!copied) return;
+        btn.textContent=data.ui.copied;
+        setTimeout(()=>{btn.textContent=original;},1400);
+      });
+      document.getElementById('nativeSharePreview')?.addEventListener('click',async()=>{
+        // Smart share:
+        // mobile: native system share first; desktop/Facebook browser: Facebook popup fallback.
+        if(shouldUseNativeShareFirst()){
+          const shared = await shareProperty(data);
+          if(shared) return;
+        }
+        openFacebookShare(shareUrl);
+      });
+      document.getElementById('facebookSharePreview')?.addEventListener('click',()=>{
+        openFacebookShare(shareUrl);
+      });
+      renderSchema(data);
+    }
+
+    function getRelatedCards(currentSlug){
+      return allProjects.filter(p=>p && p.slug && p.slug!==currentSlug && !p.isComingSoon).slice(0,3).map(project=>{
+        const tr=project?.translations?.[currentLang]||project?.translations?.pl||{};
+        const title=tr.title||project.title||project.slug;
+        const meta=tr.meta||tr.subtitle||project.meta||safeLocation(project.location)||'';
+        const image=getImage(project,0);
+        const href=project.href||`/pl/${category}/xml-catalog/?slug=${encodeURIComponent(project.slug)}`;
+        return `<a class="related-card" href="${esc(href)}"><img src="${esc(image)}" alt="${esc(title)}" loading="lazy" decoding="async" fetchpriority="low" onerror="window.handleBrokenImage&&window.handleBrokenImage(this)"><div class="related-body"><span class="related-chip">Costa Blanca</span><div class="related-title">${esc(title)}</div><p class="related-meta">${esc(meta)}</p></div></a>`;
+      }).join('');
+    }
+
+    function renderPersistentContact(data=null){
+      const ui=UI[currentLang]||UI.pl;
+      const old=document.getElementById('contact-form');
+      const saved=old?Object.fromEntries(new FormData(old)):{};
+      const waText=encodeURIComponent(data?[data.title,data.price,getShareUrl(data)].filter(Boolean).join('\n'):'Costa Blanca Invest');
+      document.getElementById('persistentContact').innerHTML=`        <section class="cta-box contact-box" id="contact">
+          <div class="urgency-note">${esc(ui.urgency_note)}</div><h2>${esc(ui.contact_title)}</h2><p>${esc(ui.contact_intro)}</p>
+          <div class="representative-card"><div><div class="representative-name">Olga Chernyshenko</div><div class="representative-role">${esc(ui.representative_role)}</div><p class="representative-meta">${esc(ui.representative_meta)}</p></div><img class="representative-avatar" src="${abs(AGENT_AVATAR)}" alt="Olga Chernyshenko" loading="lazy" decoding="async" fetchpriority="low" onerror="window.handleBrokenImage&&window.handleBrokenImage(this)"></div>
+          <div class="cta-actions"><a class="btn btn-main" href="tel:${CONTACT.phone}">${esc(ui.call_btn)}</a><a class="btn btn-light" href="https://wa.me/${CONTACT.whatsapp}?text=${waText}" target="_blank" rel="noopener noreferrer">${esc(ui.wa_btn)}</a></div>
+          <form class="contact-form" id="contact-form"><div class="contact-form-grid"><input name="name" placeholder="${esc(ui.form_name)}" required><input name="phone" placeholder="${esc(ui.form_phone)}" required></div><input name="email" placeholder="${esc(ui.form_email)}"><textarea name="message" placeholder="${esc(ui.form_message)}">${esc(data?.title || "")}</textarea><button class="btn btn-main" type="submit">${esc(ui.form_submit)}</button></form>
+        </section>`;
+      const form=document.getElementById('contact-form');
+      for(const key of ['name','phone','email','message']) if(saved[key]) form.elements.namedItem(key).value=saved[key];
+      form.addEventListener('submit',event=>{
+        event.preventDefault(); const f=new FormData(form);
+        const text=[data?.title,data?.price,f.get('name'),f.get('phone'),f.get('email'),f.get('message'),data?getShareUrl(data):SITE_ORIGIN].filter(Boolean).join('\n');
+        window.open(`https://wa.me/${CONTACT.whatsapp}?text=${encodeURIComponent(text)}`,'_blank','noopener,noreferrer');
+      });
+      const labels={pl:['Nowe inwestycje','Rynek wtórny'],es:['Obra nueva','Segunda mano'],en:['New developments','Resale'],ru:['Новостройки','Вторичка']}[currentLang];
+      const links=document.querySelectorAll('#persistentFooter a'); links[1].textContent=labels[0];links[2].textContent=labels[1];
+    }
+    function bindDynamicEvents(data){
+      document.querySelectorAll('[data-media-src]').forEach(item=>item.addEventListener('click',()=>openMediaLightbox(item.dataset.mediaSrc)));
+
+    }
+
+    function renderSchema(data){
+      const schema={'@context':'https://schema.org','@graph':[{'@type':'Organization',name:'Costa Blanca Invest',url:SITE_ORIGIN,email:CONTACT.email,telephone:CONTACT.phone},{'@type':'WebPage',name:data.title,url:getPropertyUrl(data),description:data.desc,inLanguage:currentLang,primaryImageOfPage:{'@type':'ImageObject',url:data.image}},{'@type':'Product',name:data.title,description:data.desc,image:data.images,brand:{'@type':'Brand',name:'Costa Blanca Invest'},offers:{'@type':'Offer',priceCurrency:'EUR',price:moneyNumber(data.price)||undefined,availability:'https://schema.org/InStock',url:getPropertyUrl(data)}}]};
+      document.getElementById('schemaJson').textContent=JSON.stringify(schema,null,2);
+    }
+
+    function renderNotFound(projects){const ui=UI[currentLang]||UI.pl;const known=projects.map(p=>p.slug).filter(Boolean).slice(0,10).join('<br>');templateApp.className='not-found';templateApp.innerHTML=`<h1>${esc(ui.not_found)}</h1><p>slug: ${esc(requestedSlug)}</p><p style="font-size:14px;line-height:1.7">${known}</p><p><a class="btn btn-main" href="${LIVE_CATEGORY_PATH}">${esc(ui.back_link)}</a></p>`;}
+    async function fetchJsonFrom(url){const response=await fetch(url,{cache:'no-store'});if(!response.ok)throw new Error(`${url} HTTP ${response.status}`);const data=await response.json();if(!Array.isArray(data))throw new Error(`${url} is not array`);return data;}
+    async function loadProjects(){
+      try {
+        allProjects=await fetchJsonFrom(PROJECTS_URLS[0]);
+        const item=allProjects.find(p=>p.slug===requestedSlug || p.canonicalSlug===requestedSlug);
+        if(item?.status==='draft' && params.get('preview')!=='1'){renderNotFound([]);return;}
+        allProjects=allProjects.filter(p=>p.status!=='draft'||params.get('preview')==='1');
+        if(!item){renderNotFound(allProjects);return;}
+        await prepareProjectTranslations(item);
+        renderProperty(item);
+      } catch(error){
+        console.warn(error);
+        const msg={pl:'Nie udało się wczytać oferty. Odśwież stronę.',es:'No se pudo cargar la oferta. Recarga la página.',en:'Could not load the property. Refresh the page.',ru:'Не удалось загрузить объект. Обновите страницу.'};
+        templateApp.textContent=msg[currentLang]||msg.pl;
+      }
+    }
+
+    window.handleBrokenImage=function(img){if(img.dataset.fallbackApplied==='true')return;img.dataset.fallbackApplied='true';if(img.classList.contains('representative-avatar')){img.src=abs(AGENT_AVATAR);return;}img.src=abs(FALLBACK_IMAGE);};
+    function openMediaLightbox(src){const box=document.getElementById('mediaLightbox');const content=document.getElementById('mediaLightboxContent');if(!box||!content||!src)return;content.innerHTML=`<img src="${esc(src)}" alt="Preview">`;box.classList.add('open');box.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';}
+    function closeMediaLightbox(){const box=document.getElementById('mediaLightbox');const content=document.getElementById('mediaLightboxContent');if(!box||!content)return;box.classList.remove('open');box.setAttribute('aria-hidden','true');content.innerHTML='';document.body.style.overflow='';}
+    document.getElementById('mediaLightboxClose')?.addEventListener('click',closeMediaLightbox);
+    document.getElementById('mediaLightbox')?.addEventListener('click',event=>{if(event.target===event.currentTarget)closeMediaLightbox();});
+    document.addEventListener('keydown',event=>{if(event.key==='Escape')closeMediaLightbox();});
+    document.querySelectorAll('.lang-btn').forEach(btn=>btn.addEventListener('click',async()=>{
+      currentLang=SUPPORTED_LANGS.includes(btn.dataset.lang)?btn.dataset.lang:'pl';
+      syncLanguageUI();
+      if(!currentProperty) renderPersistentContact();
+      const url=new URL(window.location.href);
+      if(currentLang==='pl')url.searchParams.delete('lang');else url.searchParams.set('lang',currentLang);
+      window.history.replaceState({},'',`${url.pathname}${url.search}${url.hash}`);
+      if(currentProperty){
+        templateApp.className='loading';
+        templateApp.textContent=currentLang==='pl'?'Ładowanie oferty...':currentLang==='es'?'Cargando la oferta...':currentLang==='en'?'Loading offer...':'Загрузка объекта...';
+        await prepareProjectTranslations(currentProperty);
+        renderProperty(currentProperty);
+      }
+    }));
+   document.getElementById('backLink')?.addEventListener('click', (event) => {
+  event.preventDefault();
+
+  try {
+    const ref = document.referrer;
+
+    // если пришли с сайта и НЕ со share страницы
+    if (
+      ref &&
+      ref.includes(window.location.origin) &&
+      !ref.includes('/share/')
+    ) {
+      history.back();
+      return;
+    }
+  } catch (e) {}
+
+  // fallback — всегда в каталог
+  window.location.href = LIVE_CATEGORY_PATH;
+});
+    syncLanguageUI();
+    renderPersistentContact();
+    loadProjects();
+  </script>
+</body>
+</html>
