@@ -1128,7 +1128,7 @@
 </div>
 </div>
 </div>
-</section><section class="section-card" id="featured"><h2 id="featured-title">Polecane nieruchomości w Torrevieja</h2><div class="directions-grid" id="featured-grid"><a href="/pl/new-developments/xml-catalog/?slug=penthouse-torrevieja">Dorotea 9</a><a href="/pl/new-developments/xml-catalog/?slug=monteagudo">Monteagudo 17</a></div></section>
+</section><section class="section-card" id="featured"><h2 id="featured-title">Polecane nieruchomości w Torrevieja</h2><div class="directions-grid" id="featured-grid"><a href="/pl/property/?category=new-developments&amp;slug=penthouse-torrevieja">Dorotea 9</a><a href="/pl/property/?category=new-developments&amp;slug=monteagudo">Monteagudo 17</a></div></section>
 <section class="section-card fade-up" id="directions">
 <h2>Nieruchomości w Hiszpanii na Costa Blanca – Torrevieja i Alicante</h2>
 <p class="center-text">Nowe inwestycje i mieszkania na sprzedaż w Torrevieja i Alicante. Pomagamy znaleźć właściwą nieruchomość w Hiszpanii.</p>
@@ -1721,7 +1721,7 @@
         grid.replaceChildren();
         for(const slug of ['penthouse-torrevieja','monteagudo']){
           const item=featuredData.find(x=>x.slug===slug);const a=document.createElement('a');a.className='direction-card card-investments';
-          const url=new URL('/pl/new-developments/xml-catalog/',location.origin);url.searchParams.set('slug',slug);if(state.currentLang!=='pl')url.searchParams.set('lang',state.currentLang);a.href=url.href;
+          const url=new URL('/pl/property/',location.origin);url.searchParams.set('category','new-developments');url.searchParams.set('slug',slug);if(state.currentLang!=='pl')url.searchParams.set('lang',state.currentLang);a.href=url.href;
           const title=slug==='penthouse-torrevieja'?'Dorotea 9':'Monteagudo 17';
           const promos={pl:['Ostatni penthouse! Gotowość 99%','Zainwestuj, póki obowiązują stare ceny!'],es:['¡Último ático! Obra al 99%','¡Invierte antes de que suban los precios!'],en:['Last penthouse! 99% complete','Invest while the old prices still apply!'],ru:['Последний пентхаус! Готовность 99%','Успейте инвестировать по старой цене!']};
           const promo=(promos[state.currentLang]||promos.pl)[slug==='penthouse-torrevieja'?0:1];
