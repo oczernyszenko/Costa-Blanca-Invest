@@ -1535,7 +1535,7 @@ function sectionTitle(key){
         ${featuresHtml}
         ${fullSectionsHtml}
         ${sourceLinksHtml}
-        ${relatedHtml?`<section class="section-card"><h2>${esc(data.ui.related)}</h2><div class="related-grid">${relatedHtml}</div></section>`:''}
+        ${relatedHtml?`<section class="section-card"><h2>${esc(category==='resale'?({pl:'Podobne nieruchomości',es:'Propiedades similares',en:'Similar properties',ru:'Похожие объекты'}[currentLang]||'Podobne nieruchomości'):data.ui.related)}</h2><div class="related-grid">${relatedHtml}</div></section>`:''}
 
 `;
       renderPersistentContact(data);
@@ -1579,7 +1579,10 @@ function sectionTitle(key){
         const title=tr.title||project.title||project.slug;
         const meta=tr.meta||tr.subtitle||project.meta||safeLocation(project.location)||'';
         const image=getImage(project,0);
-        const href=project.href||`/pl/${category}/xml-catalog/?slug=${encodeURIComponent(project.slug)}`;
+        const query=new URLSearchParams({category,slug:project.slug});
+        if(currentLang!=='pl') query.set('lang',currentLang);
+        if(params.get('preview')==='1') query.set('preview','1');
+        const href=`/pl/property/?${query.toString()}`;
         return `<a class="related-card" href="${esc(href)}"><img src="${esc(image)}" alt="${esc(title)}" loading="lazy" decoding="async" fetchpriority="low" onerror="window.handleBrokenImage&&window.handleBrokenImage(this)"><div class="related-body"><span class="related-chip">Costa Blanca</span><div class="related-title">${esc(title)}</div><p class="related-meta">${esc(meta)}</p></div></a>`;
       }).join('');
     }
