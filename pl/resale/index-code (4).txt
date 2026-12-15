@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <!-- FAVICON PRO FIX -->
+  <link rel="icon" href="/favicon.ico?v=8" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png?v=8">
+  <link rel="apple-touch-icon" sizes="180x180" href="/favicon.png?v=8">
+  <meta name="msapplication-TileImage" content="/favicon.png?v=8">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Nieruchomości z rynku wtórnego na Costa Blanca – Torrevieja i Alicante | Costa Blanca Invest</title>
+  <meta name="description" content="Apartamenty, domy i wille na sprzedaż. Wybierz lokalizację, budżet i parametry nieruchomości.">
+  <link rel="canonical" href="https://costa-blanca-invest.com/pl/resale/">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="author" content="Olga Chernyshenko">
+  <meta name="theme-color" content="#5ec6e8">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:site_name" content="Costa Blanca Invest">
+  <meta property="og:title" content="Nieruchomości z rynku wtórnego na Costa Blanca – Torrevieja i Alicante">
+  <meta property="og:description" content="Apartamenty, domy i wille na sprzedaż. Wybierz lokalizację, budżet i parametry nieruchomości.">
+  <meta property="og:image" content="https://costa-blanca-invest.com/images/resale-properties-costa-blanca.jpg">
+  <meta property="og:url" content="https://costa-blanca-invest.com/pl/resale/">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --primary:#5ec6e8;
+      --primary-dark:#1f6f85;
+      --primary-pale:#f3fbfe;
+      --accent:#d07a34;
+      --accent-dark:#c06b2a;
+      --text:#1f2933;
+      --text-soft:#5f6b76;
+      --muted:#97a3ad;
+      --shadow-soft:0 8px 24px rgba(15,23,42,.05);
+      --shadow-lux:0 30px 80px rgba(15,23,42,.12);
+      --radius:20px;
+      --container:1280px;
+      --surface:rgba(255,255,255,.88);
+      --body-font:Inter,Arial,sans-serif;
+      --h1-size:clamp(34px,5vw,54px);
+      --h2-size:clamp(30px,4vw,42px);
+      --header-height:82px;
+    }
+
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+    body{
+      margin:0;
+      font-family:var(--body-font);
+      color:var(--text);
+      background:
+        radial-gradient(circle at 10% 10%,rgba(94,198,232,.12),transparent 40%),
+        radial-gradient(circle at 90% 0%,rgba(31,111,133,.08),transparent 40%),
+        linear-gradient(180deg,#fff 0%,#eef9fd 50%,#fff 100%);
+      line-height:1.72;
+      overflow-x:hidden;
+    }
+    img{display:block;max-width:100%;height:auto}
+    a{color:inherit;text-decoration:none}
+    h1,h2,h3{margin:0 0 14px;line-height:1.08;text-wrap:balance}
+    h1{font-size:var(--h1-size)}
+    h2{font-size:var(--h2-size)}
+    h3{font-size:22px}
+    p{margin:0 0 14px;color:var(--text-soft);overflow-wrap:anywhere}
+    .container{width:100%;max-width:var(--container);margin:0 auto;padding:0 24px}
+
+    .topbar{
+      position:sticky;top:0;z-index:9999;
+      background:rgba(255,255,255,.14);
+      backdrop-filter:blur(10px);
+      -webkit-backdrop-filter:blur(10px);
+      border-bottom:1px solid rgba(255,255,255,.25);
+      transition:transform .4s ease,background .4s ease,box-shadow .4s ease;
+    }
+    .topbar.scrolled{background:rgba(255,255,255,.78);box-shadow:0 6px 24px rgba(15,23,42,.08)}
+    .topbar.hide{transform:translateY(-100%)}
+    .topbar-inner{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:16px;min-height:var(--header-height)}
+    .brand{display:inline-flex;align-items:center;gap:12px;font-size:18px;font-weight:900;letter-spacing:-.03em;color:var(--primary-dark)}
+    .brand::before{content:"";width:18px;height:18px;border-radius:50%;background:var(--primary);box-shadow:0 0 0 6px rgba(94,198,232,.15)}
+    .nav{display:flex;align-items:center;justify-content:center;gap:24px;min-width:0;flex-wrap:nowrap}
+    .nav a{position:relative;font-size:15px;font-weight:700;color:var(--text-soft);white-space:nowrap;transition:color .22s ease}
+    .nav a::after{content:"";position:absolute;left:0;bottom:-8px;width:100%;height:2px;background:linear-gradient(90deg,var(--accent),transparent);transform:scaleX(0);transform-origin:left;transition:transform .22s ease}
+    .nav a:hover,.nav a[aria-current="page"]{color:var(--primary-dark)}
+    .nav a:hover::after,.nav a[aria-current="page"]::after{transform:scaleX(1)}
+
+    .lang-switcher{display:flex;gap:4px;align-items:center;justify-content:flex-end;padding:6px;background:#fff;border:1px solid rgba(31,111,133,.10);border-radius:999px;box-shadow:0 8px 20px rgba(15,23,42,.10)}
+    .lang-btn{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;border:0;font-size:13px;font-weight:800;cursor:pointer;color:#fff;background:linear-gradient(135deg,#e5c07b,#c79a3a);box-shadow:0 6px 14px rgba(199,154,58,.35);transition:transform .25s ease,box-shadow .25s ease,background .25s ease}
+    .lang-btn.active{background:var(--primary);box-shadow:0 8px 20px rgba(94,198,232,.45);transform:scale(1.05)}
+
+    .page{padding:22px 0 84px}
+    .breadcrumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;margin:0 0 18px;color:var(--muted);font-size:14px;font-weight:700}
+    .breadcrumbs a{color:var(--primary-dark);padding:8px 12px;border-radius:999px;background:rgba(255,255,255,.78);border:1px solid rgba(255,255,255,.32);box-shadow:0 6px 18px rgba(15,23,42,.05)}
+
+    .hero-card,.section-card,.cta-box,.footer-card{border:1px solid rgba(255,255,255,.5);border-radius:var(--radius);background:var(--surface);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:var(--shadow-lux);overflow:hidden}
+    .hero-card{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(320px,.95fr);align-items:stretch;min-height:560px}
+    .hero-copy{padding:42px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
+    .eyebrow{display:inline-flex;align-items:center;gap:10px;padding:8px 14px;border-radius:999px;background:rgba(94,198,232,.08);color:var(--primary-dark);font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;border:1px solid rgba(15,23,42,.05);margin-bottom:16px}
+    h1,.section-card h2,.cta-box h2{color:var(--primary-dark);letter-spacing:-.03em;text-align:center}
+    .subtitle,.lead,.center-text{display:block;text-align:center!important;max-width:920px;margin:0 auto;padding:0 24px;font-size:17px;line-height:1.7;text-wrap:pretty}
+    .hero-image{position:relative;min-height:100%;background:var(--primary-pale)}
+    .hero-image::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,23,42,.02) 0%,rgba(15,23,42,.18) 100%);z-index:1;pointer-events:none}
+    .hero-image img{width:100%;height:100%;min-height:100%;object-fit:cover}
+
+    .contact-inline-wrap,.cta-actions,.footer-links,.inline-list,.share-actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;align-items:center}
+    .contact-inline-wrap{margin:12px 0 18px;gap:14px}
+    .contact-inline,.btn,.share-btn,.submit-btn,.sticky-btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 20px;border-radius:999px;font-size:15px;font-weight:800;line-height:1;white-space:nowrap;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.92);color:var(--primary-dark);box-shadow:0 10px 22px rgba(15,23,42,.08);cursor:pointer;transition:transform .25s ease,box-shadow .25s ease,filter .25s ease}
+    .contact-inline:first-child,.btn-main,.submit-btn{background:linear-gradient(135deg,rgba(208,122,52,.92),rgba(192,107,42,1));color:#fff;border-color:rgba(255,255,255,.24)}
+    .contact-inline:last-child,.btn-light,.sticky-wa{background:linear-gradient(135deg,rgba(37,211,102,.96),rgba(20,158,72,1));color:#fff;border-color:rgba(255,255,255,.18)}
+    .contact-inline:hover,.btn:hover,.share-btn:hover,.submit-btn:hover,.sticky-btn:hover{transform:translateY(-3px) scale(1.02);box-shadow:0 20px 44px rgba(15,23,42,.12);filter:saturate(1.04)}
+
+    .section-card,.cta-box{margin-top:28px;padding:36px}
+    .section-card h2,.cta-box h2{position:relative;padding-bottom:12px;margin-left:auto;margin-right:auto}
+    .section-card h2::after,.cta-box h2::after{content:"";position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:70px;height:3px;border-radius:999px;background:linear-gradient(90deg,var(--accent),transparent)}
+
+    .why-grid,.steps-grid,.locations-grid,.faq-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+    .categories-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+    .why-item,.project-card,.category-card,.step-card,.location-card,.faq-card{border-radius:var(--radius);border:1px solid rgba(255,255,255,.38);background:rgba(255,255,255,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:var(--shadow-soft);overflow:hidden;min-width:0}
+    .why-item,.step-card,.location-card,.faq-card{padding:28px;text-align:left}
+    .project-card h3,.category-card h3,.why-item h3,.step-card h3,.location-card h3,.faq-card h3{margin:0 0 10px;font-size:22px;color:var(--primary-dark);letter-spacing:-.02em}
+
+    /* ===== PRO HARD GRID FIX: без ограничений по количеству объектов ===== */
+    .projects-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+      gap:22px;
+      align-items:stretch;
+      width:100%;
+      min-height:0!important;
+      max-height:none!important;
+      height:auto!important;
+      overflow:visible!important;
+      contain:none!important;
+    }
+    .project-card{display:flex!important;flex-direction:column;height:auto!important;min-height:0!important;max-height:none!important;overflow:hidden;color:inherit;position:relative;transition:transform .25s ease,box-shadow .25s ease}
+    .project-card img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .6s ease,filter .35s ease;background:#eef9fd}
+    .project-card:hover{transform:translateY(-8px) scale(1.01);box-shadow:0 34px 80px rgba(15,23,42,.16)}
+    .project-card:hover img{transform:scale(1.03);filter:saturate(1.03)}
+    .project-card .card-body{padding:24px 26px;text-align:left;display:flex;flex-direction:column;gap:10px;height:100%}
+    .project-card .card-body p{margin-bottom:0;min-height:auto;text-align:justify;text-justify:inter-word;hyphens:auto;color:var(--text-soft)}
+    .project-card .card-meta{font-size:14px;font-weight:700;color:var(--muted)}
+    .project-card .card-price{font-size:17px;font-weight:800;color:#c8742f}
+    .project-card .card-link{margin-top:auto;font-size:14px;font-weight:800;color:var(--primary-dark)}
+    .chip{display:inline-flex;align-items:center;justify-content:center;width:fit-content;margin-bottom:10px;padding:7px 12px;border-radius:999px;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;background:rgba(94,198,232,.08);color:var(--primary-dark);border:1px solid rgba(94,198,232,.16)}
+    .project-card.is-hidden{display:none!important}
+    .empty-filter{grid-column:1/-1;padding:26px;border-radius:20px;background:rgba(255,255,255,.86);border:1px solid rgba(94,198,232,.14);text-align:center;color:var(--text-soft);font-weight:700}
+
+    /* ===== PREMIUM FILTER FIX ===== */
+    .catalog-filters{
+      margin:24px auto 26px;
+      padding:12px;
+      border-radius:32px;
+      background:linear-gradient(180deg,rgba(255,255,255,.92),rgba(243,251,254,.78));
+      border:1px solid rgba(94,198,232,.20);
+      box-shadow:0 22px 55px rgba(15,23,42,.08),inset 0 1px 0 rgba(255,255,255,.95);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      gap:12px;
+      flex-wrap:wrap;
+      max-width:880px;
+      width:100%;
+      backdrop-filter:blur(16px);
+      -webkit-backdrop-filter:blur(16px);
+    }
+    .filter-field{min-width:0;flex:1 1 220px}
+    .filter-field label{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+    .filter-field select{
+      width:100%;
+      height:58px;
+      padding:0 48px 0 22px;
+      border-radius:22px;
+      border:1px solid rgba(31,111,133,.18);
+      background-color:rgba(255,255,255,.96);
+      color:var(--text);
+      font-family:inherit;
+      font-size:17px;
+      font-weight:800;
+      outline:none;
+      box-shadow:0 10px 22px rgba(15,23,42,.04),inset 0 1px 0 rgba(255,255,255,.96);
+      appearance:none;
+      -webkit-appearance:none;
+      cursor:pointer;
+      transition:border-color .25s ease,box-shadow .25s ease,transform .25s ease;
+      background-image:linear-gradient(45deg,transparent 50%,#1f2933 50%),linear-gradient(135deg,#1f2933 50%,transparent 50%);
+      background-position:calc(100% - 24px) 26px,calc(100% - 16px) 26px;
+      background-size:8px 8px,8px 8px;
+      background-repeat:no-repeat;
+    }
+    .filter-field select:hover,.filter-field select:focus{
+      border-color:rgba(94,198,232,.55);
+      box-shadow:0 16px 32px rgba(15,23,42,.08),0 0 0 4px rgba(94,198,232,.12);
+      transform:translateY(-1px);
+    }
+    .filter-reset{
+      flex:0 0 auto;
+      height:58px;
+      min-width:116px;
+      padding:0 24px;
+      border-radius:22px;
+      border:1px solid rgba(255,255,255,.35);
+      background:linear-gradient(135deg,#d88947,#c8742f);
+      color:#fff;
+      font-family:inherit;
+      font-size:18px;
+      font-weight:900;
+      cursor:pointer;
+      box-shadow:0 16px 30px rgba(192,107,42,.28),inset 0 1px 0 rgba(255,255,255,.28);
+      white-space:nowrap;
+      transition:transform .25s ease,box-shadow .25s ease,filter .25s ease;
+    }
+    .filter-reset:hover,.filter-reset:focus{
+      transform:translateY(-2px);
+      box-shadow:0 22px 44px rgba(192,107,42,.34),inset 0 1px 0 rgba(255,255,255,.3);
+      filter:saturate(1.05);
+    }
+    .filter-summary{flex:0 0 100%;margin:-2px 2px 0;color:var(--text-soft);font-size:14px;font-weight:800;text-align:center}
+
+    .inline-list span{display:inline-flex;align-items:center;padding:10px 14px;border-radius:999px;background:rgba(94,198,232,.07);color:var(--primary-dark);font-weight:700;font-size:14px}
+    .seo-article{margin:42px auto 0;max-width:1200px;padding:0;background:transparent;border:0;box-shadow:none}
+    .seo-article h2,.seo-article h3{color:var(--primary-dark);text-align:center}
+    .seo-article h3{margin-top:22px;font-size:clamp(22px,3vw,30px)}
+    .seo-article p{text-align:justify;color:var(--text-soft)}
+
+    .contact-box{margin-top:28px;padding:42px 32px 38px;text-align:center;background:linear-gradient(180deg,rgba(255,255,255,.96),rgba(247,249,250,.98));border:1px solid rgba(15,23,42,.06);box-shadow:0 18px 48px rgba(15,23,42,.06)}
+    .contact-title{font-size:clamp(34px,5vw,48px);margin-bottom:10px;color:var(--primary-dark);text-align:center;letter-spacing:-.03em}
+    .contact-note{margin:10px 0 20px;display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:rgba(94,198,232,.08);color:var(--primary-dark);font-weight:800;font-size:13px}
+    .contact-avatar{margin:20px auto 16px;text-align:center}
+    .contact-avatar img{width:110px;height:110px;border-radius:50%;margin:0 auto 12px;object-fit:cover;box-shadow:0 14px 36px rgba(0,0,0,.16);border:4px solid rgba(255,255,255,.82)}
+    .contact-avatar-name{font-weight:900;font-size:22px;color:var(--primary-dark)}
+    .contact-avatar-role{font-size:14px;color:var(--text-soft)}
+    .contact-links{display:grid;gap:12px;margin:20px 0 18px}
+    .contact-links a{font-weight:700;color:#6b7280;font-size:18px}
+    .contact-form{display:grid;gap:16px;text-align:left;margin-top:26px;max-width:860px;margin-left:auto;margin-right:auto;width:100%}
+    .contact-form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    .contact-form input,.contact-form textarea{width:100%;padding:18px;border-radius:18px;border:1px solid rgba(94,198,232,.2);background:rgba(255,255,255,.92);color:var(--text);outline:none;font-family:inherit;font-size:16px;line-height:1.5}
+    .contact-form textarea{min-height:150px;resize:vertical}
+
+    .footer{padding:8px 0 54px;margin-top:34px;font-size:14px;color:var(--text-soft)}
+    .footer-card{padding:34px 34px 28px;text-align:center;background:radial-gradient(circle at top left,rgba(94,198,232,.08),transparent 28%),linear-gradient(180deg,rgba(255,255,255,.98),rgba(247,250,251,.98));border-radius:24px}
+    .footer-brand{margin-bottom:12px;font-size:24px;font-weight:900;letter-spacing:-.03em;color:var(--primary-dark);text-align:center}
+    .footer-copy{max-width:980px;margin:0 auto 10px;font-size:14px;line-height:1.8;color:var(--text-soft);text-align:center}
+    .footer-links{margin-top:22px;gap:14px 20px}
+    .footer-links a{font-size:14px;font-weight:700;color:var(--primary-dark)}
+    .footer-bottom{margin-top:18px;padding-top:14px;border-top:1px solid rgba(15,23,42,.06);font-size:12px;color:var(--muted);text-align:center}
+
+    .sticky-contact{position:fixed;right:14px;bottom:14px;z-index:1200;display:none;pointer-events:none}
+    .sticky-contact a{pointer-events:auto}
+    .sticky-wa{min-width:132px;min-height:52px;padding:0 18px;border-radius:999px}
+    .fade-up{opacity:0;transform:translateY(30px);transition:opacity .8s cubic-bezier(.2,.6,.2,1),transform .8s cubic-bezier(.2,.6,.2,1)}
+    .fade-up.show,#projects{opacity:1!important;transform:none!important}
+
+    @media (max-width:1100px){
+      .hero-card{grid-template-columns:1fr;min-height:auto}
+      .hero-image,.hero-image img{min-height:420px}
+      .why-grid,.steps-grid,.locations-grid,.faq-grid{grid-template-columns:1fr}
+    }
+    @media (max-width:768px){
+      .topbar-inner{grid-template-columns:1fr;gap:6px;padding:8px 0;min-height:auto;justify-items:center}
+      .brand{font-size:15px}
+      .nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;width:100%}
+      .nav a{display:flex;align-items:center;justify-content:center;min-height:36px;padding:6px 8px;text-align:center;font-size:13px;line-height:1.15;white-space:normal;border-radius:8px;background:rgba(255,255,255,.55)}
+      .container{padding:0 14px}
+      .page{padding:14px 0 56px}
+      .hero-copy,.section-card,.cta-box,.footer-card,.contact-box{padding:22px}
+      .hero-image,.hero-image img{min-height:300px}
+      .projects-grid,.contact-form-grid,.categories-grid{grid-template-columns:1fr!important}
+      .catalog-filters{max-width:100%;gap:8px;padding:10px;margin:20px 0 22px;border-radius:26px;flex-wrap:wrap}
+      .filter-field{flex:1 1 calc(50% - 4px);min-width:0}
+      .filter-field select{height:52px;border-radius:18px;padding-left:14px;padding-right:38px;font-size:15px;background-position:calc(100% - 20px) 23px,calc(100% - 13px) 23px;background-size:7px 7px,7px 7px}
+      .filter-reset{flex:1 1 100%;height:52px;min-width:92px;padding:0 16px;border-radius:18px;font-size:16px}
+      .contact-inline-wrap,.cta-actions,.share-actions{flex-direction:column}
+      .btn,.contact-inline,.share-btn,.submit-btn{width:100%;min-height:52px}
+      .sticky-contact{display:block;right:12px;bottom:12px}
+      body{padding-bottom:74px}
+    }
+    @media (max-width:560px){
+      .lang-btn{width:36px;height:36px;font-size:11px}
+      h1{font-size:clamp(28px,8.5vw,36px)}
+      h2{font-size:clamp(24px,7vw,32px)}
+      .subtitle,.lead,.center-text,p{font-size:15px;line-height:1.6}
+      .hero-image,.hero-image img{min-height:220px}
+    }
+
+    @media (max-width:430px){
+      .catalog-filters{gap:7px;padding:8px;border-radius:24px;flex-wrap:wrap}
+      .filter-field select{height:50px;font-size:14px;padding-left:12px;padding-right:34px}
+      .filter-reset{height:50px;min-width:82px;font-size:15px;padding:0 12px}
+    }
+   .catalog-filters{max-width:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-radius:20px}.filter-field label{position:static!important;width:auto;height:auto;clip:auto;display:block;margin:0 0 4px;font-size:13px;font-weight:600}.filter-field input,.filter-field select{width:100%;height:46px;border:1px solid #d5e4e9;border-radius:12px;padding:8px 12px;font:inherit;font-weight:500;background:white}.filter-field select{appearance:auto;background-image:none}.filter-summary{grid-column:1/-1}.projects-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.project-card .card-price{font-weight:600}.old-price{text-decoration:line-through;color:#777;font-size:14px}.reduction{color:#b42318;font-weight:600}.project-card .card-body p{text-align:left}.preview-note{padding:10px;background:#fff3d8;border-radius:10px;text-align:center}.hero-card{min-height:300px}.hero-image,.hero-image img{min-height:250px}.hero-copy{padding:30px}.hero-copy h1{font-size:clamp(28px,4vw,42px)}@media(max-width:900px){.catalog-filters,.projects-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.projects-grid{grid-template-columns:1fr!important}.catalog-filters{grid-template-columns:repeat(2,minmax(0,1fr))}.filter-reset{grid-column:1/-1}}</style></head><body><header class="topbar"><div class="container topbar-inner"><a class="brand" href="/">Costa Blanca Invest</a><nav class="nav"><a href="/" data-t="3"></a><a href="/pl/new-developments/" data-t="4"></a><a href="/pl/resale/" aria-current="page" data-t="0"></a><a href="#contact" data-t="5"></a></nav><div class="lang-switcher"><button type="button" class="lang-btn" data-lang="pl">PL</button><button type="button" class="lang-btn" data-lang="es">ES</button><button type="button" class="lang-btn" data-lang="en">EN</button><button type="button" class="lang-btn" data-lang="ru">RU</button></div></div></header><main class="page"><div class="container"><nav class="breadcrumbs"><a href="/" data-t="3"></a> › <span data-t="0"></span></nav><section class="hero-card"><div class="hero-copy"><div class="eyebrow" data-t="0"></div><h1 data-t="1">Nieruchomości z rynku wtórnego na Costa Blanca – Torrevieja i Alicante</h1><p class="subtitle" data-t="2"></p><div class="contact-inline-wrap"><a class="btn btn-light" href="https://wa.me/34604158859">WhatsApp</a></div></div><div class="hero-image"><img src="/images/resale-properties-costa-blanca.jpg" alt="Costa Blanca" onerror="this.closest('.hero-image').hidden=true"></div></section><section class="section-card" id="projects"><h2 data-t="0"></h2><p id="previewNote" class="preview-note" data-t="31" hidden></p><div class="catalog-filters"><div class="filter-field"><label for="city" data-t="6"></label><select id="city"></select></div><div class="filter-field"><label for="district" data-t="7"></label><select id="district"></select></div><div class="filter-field"><label for="propertyType" data-t="8"></label><select id="propertyType"></select></div><div class="filter-field"><label for="minPrice" data-t="9"></label><input id="minPrice" type="number" min="0" step="any" inputmode="decimal"></div><div class="filter-field"><label for="maxPrice" data-t="10"></label><input id="maxPrice" type="number" min="0" step="any" inputmode="decimal"></div><div class="filter-field"><label for="builtArea" data-t="11"></label><input id="builtArea" type="number" min="0" step="any" inputmode="decimal"></div><div class="filter-field"><label for="bedrooms" data-t="12"></label><input id="bedrooms" type="number" min="0" step="any" inputmode="decimal"></div><div class="filter-field"><label for="bathrooms" data-t="13"></label><input id="bathrooms" type="number" min="0" step="any" inputmode="decimal"></div><button class="filter-reset" id="reset" data-t="14"></button><div id="summary" class="filter-summary" aria-live="polite"></div></div><div class="projects-grid" id="grid"></div><div class="share-actions"><a class="share-btn" id="fb" target="_blank" rel="noopener" data-t="32"></a><button class="share-btn" id="copy" data-t="33"></button></div></section><section class="cta-box contact-box" id="contact"><h2 data-t="21"></h2><div class="contact-avatar"><img src="/avatar.png" alt="Olga Chernyshenko" loading="lazy"><div class="contact-avatar-name">Olga Chernyshenko</div></div><div class="contact-links"><a href="tel:+34604158859">+34 604 15 88 59</a><a href="mailto:o.czernyszenko@gmail.com">o.czernyszenko@gmail.com</a></div><a class="btn btn-light" href="https://wa.me/34604158859">WhatsApp</a><form class="contact-form" id="contact-form"><div class="contact-form-grid"><input name="name" required><input name="phone" type="tel" required></div><input name="email" type="email"><textarea name="message"></textarea><button class="submit-btn" type="submit"></button></form></section></div></main><footer class="footer"><div class="container footer-card"><div class="footer-brand">Costa Blanca Invest</div><div class="footer-links"><a href="/pl/new-developments/" data-t="4"></a><a href="/pl/plots/" data-t="22"></a><a href="/pl/build-house/" data-t="23"></a><a href="#contact" data-t="5"></a></div></div></footer><div class="sticky-contact"><a class="sticky-btn sticky-wa" href="https://wa.me/34604158859">WhatsApp</a></div><script>const UI={"pl": ["Rynek wtórny", "Nieruchomości z rynku wtórnego na Costa Blanca – Torrevieja i Alicante", "Apartamenty, domy i wille na sprzedaż. Wybierz lokalizację, budżet i parametry nieruchomości.", "Strona główna", "Nowe inwestycje", "Kontakt", "Miasto", "Dzielnica / osiedle", "Typ nieruchomości", "Cena od €", "Cena do €", "Powierzchnia od m²", "Sypialnie od", "Łazienki od", "Wyczyść", "Wszystkie", "Zobacz ofertę", "Obniżka ceny", "Brak ofert", "Nie udało się wczytać katalogu", "Oferty", "Zapytaj o nieruchomość", "Działki", "Budowa domu", "Apartament", "Studio", "Willa", "Bungalow", "Szeregowiec", "Dom", "Finca", "Podgląd roboczy – oferty wymagają weryfikacji", "Udostępnij katalog", "Kopiuj link", "Skopiowano", "Cena na zapytanie"], "es": ["Segunda mano", "Viviendas de segunda mano en Costa Blanca – Torrevieja y Alicante", "Apartamentos, casas y villas en venta. Elige ubicación, presupuesto y características.", "Inicio", "Obra nueva", "Contacto", "Ciudad", "Zona / residencial", "Tipo de vivienda", "Precio desde €", "Precio hasta €", "Superficie desde m²", "Dormitorios desde", "Baños desde", "Limpiar", "Todos", "Ver vivienda", "Precio reducido", "Sin ofertas", "No se pudo cargar el catálogo", "Ofertas", "Consulta sobre una vivienda", "Parcelas", "Construcción", "Apartamento", "Estudio", "Villa", "Bungalow", "Adosado", "Casa", "Finca", "Vista previa – ofertas pendientes de verificación", "Compartir catálogo", "Copiar enlace", "Copiado", "Consultar precio"], "en": ["Resale", "Resale properties on the Costa Blanca – Torrevieja and Alicante", "Apartments, houses and villas for sale. Choose your location, budget and property features.", "Home", "New developments", "Contact", "City", "District / complex", "Property type", "Price from €", "Price to €", "Area from m²", "Bedrooms from", "Bathrooms from", "Clear", "All", "View property", "Price reduced", "No offers", "Could not load catalogue", "Offers", "Ask about a property", "Plots", "House construction", "Apartment", "Studio", "Villa", "Bungalow", "Townhouse", "House", "Finca", "Draft preview – listings require verification", "Share catalogue", "Copy link", "Copied", "Price on request"], "ru": ["Вторичная недвижимость", "Вторичная недвижимость Costa Blanca — Торревьеха и Аликанте", "Квартиры, дома и виллы на продажу. Выберите район, бюджет и характеристики.", "Главная", "Новостройки", "Контакт", "Город", "Район / ЖК", "Тип недвижимости", "Цена от €", "Цена до €", "Площадь от м²", "Спальни от", "Санузлы от", "Сбросить", "Все", "Смотреть объект", "Снижение цены", "Нет предложений", "Не удалось загрузить каталог", "Объекты", "Запросить информацию", "Участки", "Строительство дома", "Квартира", "Студия", "Вилла", "Бунгало", "Таунхаус", "Дом", "Финка", "Предпросмотр — объявления требуют проверки", "Поделиться каталогом", "Копировать ссылку", "Скопировано", "Цена по запросу"]};const $=id=>document.getElementById(id);const params=new URLSearchParams(location.search);let lang=UI[params.get('lang')]?params.get('lang'):'pl';const preview=params.get('preview')==='1';let all=[],failed=false;const keys=['city','district','propertyType','minPrice','maxPrice','builtArea','bedrooms','bathrooms'];const types=['apartment','studio','villa','bungalow','townhouse','house','finca'];const t=i=>UI[lang][i];const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const num=v=>v===null||v===undefined||v===''?null:Number.isFinite(Number(v))?Number(v):null;const money=v=>new Intl.NumberFormat(lang==='en'?'en-IE':lang,{style:'currency',currency:'EUR',maximumFractionDigits:0}).format(v);const field=(p,k)=>p[k]??p.location?.[k]??p.specs?.[k];const date=p=>Date.parse(p.publishedAt)||0;const eligible=()=>all.filter(p=>preview?p.status==='draft'||['active','available','published'].includes(p.status):['active','available','published'].includes(p.status)&&p.dataQuality?.availabilityVerified===true&&p.dataQuality?.photoRightsVerified===true);function options(){for(const k of keys.slice(0,3)){const e=$(k),old=e.value;const vals=[...new Set(eligible().map(p=>field(p,k)).filter(v=>typeof v==='string'&&v))].sort();e.replaceChildren(new Option(t(15),''),...vals.map(v=>new Option(k==='propertyType'&&types.includes(v)?t(24+types.indexOf(v)):v,v)));e.value=vals.includes(old)?old:'';}}function render(){const list=eligible().filter(p=>keys.every(k=>{const v=$(k).value;if(v==='')return true;if(keys.indexOf(k)<3)return field(p,k)===v;const n=num(k==='minPrice'||k==='maxPrice'?p.priceValue:field(p,k));return n!==null&&(k==='maxPrice'?n<=Number(v):n>=Number(v));})).sort((a,b)=>date(b)-date(a)||String(b.id).localeCompare(String(a.id)));$('summary').textContent=failed?t(19):t(20)+': '+list.length+' / '+eligible().length;$('grid').innerHTML=list.length?list.map(p=>{const tr=p.translations?.[lang]||p.translations?.pl||{};const price=num(p.priceValue),old=num(p.previousPrice);const reduced=price!==null&&old!==null&&old>price;const title=tr.title||p.title||p.id;const href='/pl/property/?category=resale&slug='+encodeURIComponent(p.slug||p.id)+(lang==='pl'?'':'&lang='+lang)+(preview?'&preview=1':'');const facts=[num(field(p,'builtArea'))!==null?field(p,'builtArea')+' m²':'',num(field(p,'bedrooms'))!==null?'🛏 '+field(p,'bedrooms'):'',num(field(p,'bathrooms'))!==null?'🛁 '+field(p,'bathrooms'):''].filter(Boolean).join(' · ');const image=String(p.image||'');return `<a class="project-card" href="${esc(href)}"><img src="${esc(image.startsWith('/pl/resale/images/')?image:'/images/resale-properties-costa-blanca.jpg')}" alt="${esc(title)}" loading="lazy" decoding="async" onerror="this.style.visibility='hidden'"><div class="card-body"><div class="card-meta">${esc(p.id)} · ${esc([field(p,'city'),field(p,'district')].filter(Boolean).join(' · '))}</div><h3>${esc(title)}</h3>${reduced?`<div class="reduction">${esc(t(17))} −${esc(((old-price)/old*100).toFixed(1))}%</div><div class="old-price">${esc(money(old))}</div>`:''}<div class="card-price">${esc(price===null?t(35):money(price))}</div><div>${esc(facts)}</div><p>${esc(tr.shortIntro||tr.desc||p.desc||'')}</p><div class="card-link">${esc(t(16))} →</div></div></a>`;}).join(''):`<div class="empty-filter">${esc(failed?t(19):t(18))}</div>`;}const formLabels={pl:["Twoje imię","Telefon / WhatsApp","Email","Wiadomość","Wyślij zapytanie"],es:["Tu nombre","Teléfono / WhatsApp","Email","Mensaje","Enviar consulta"],en:["Your name","Phone / WhatsApp","Email","Message","Send request"],ru:["Ваше имя","Телефон / WhatsApp","Email","Сообщение","Отправить запрос"]};const form=$("contact-form");form.addEventListener("submit",e=>{e.preventDefault();const f=new FormData(form);const msg=formLabels[lang].slice(0,4).map((label,i)=>label+": "+(f.get(["name","phone","email","message"][i])||"")).join("\n");location.href="https://wa.me/34604158859?text="+encodeURIComponent(msg);});function apply(){["name","phone","email","message"].forEach((k,i)=>{form.elements[k].placeholder=formLabels[lang][i];form.elements[k].setAttribute("aria-label",formLabels[lang][i]);});form.querySelector("button").textContent=formLabels[lang][4];document.documentElement.lang=lang;document.querySelectorAll('[data-t]').forEach(e=>e.textContent=t(Number(e.dataset.t)));document.querySelectorAll('[data-lang]').forEach(e=>e.classList.toggle('active',e.dataset.lang===lang));document.title=t(1)+' | Costa Blanca Invest';$('previewNote').hidden=!preview;options();render();}document.querySelectorAll('[data-lang]').forEach(e=>e.onclick=()=>{lang=e.dataset.lang;const u=new URL(location.href);u.searchParams.set('lang',lang);history.replaceState(null,'',u);apply();});keys.forEach(k=>$(k).addEventListener('input',render));$('reset').onclick=()=>{keys.forEach(k=>$(k).value='');render();};const publicUrl='https://costa-blanca-invest.com/pl/resale/';$('fb').href='https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(publicUrl);$('copy').onclick=async()=>{try{await navigator.clipboard.writeText(publicUrl);$('copy').textContent=t(34);}catch{prompt(t(33),publicUrl);}};if(preview){$('fb').hidden=true;$('copy').hidden=true;const m=document.querySelector('meta[name=robots]');if(m)m.content='noindex, nofollow';}apply();fetch('/pl/resale/projects.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error(r.status);return r.json();}).then(data=>{if(!Array.isArray(data))throw Error('Invalid catalogue');all=data;options();render();}).catch(()=>{failed=true;render();});</script></body></html>
