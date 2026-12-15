@@ -5,7 +5,7 @@
     "publicCode": "6-12-007",
     "slug": "6-12-007",
     "category": "resale",
-    "status": "draft",
+    "status": "active",
     "title": "Willa – Ciudad Quesada",
     "price": "329 000 €",
     "priceValue": 329000,
@@ -103,8 +103,8 @@
       "orientation": "southwest"
     },
     "dataQuality": {
-      "availabilityVerified": false,
-      "photoRightsVerified": false
+      "availabilityVerified": true,
+      "photoRightsVerified": true
     },
     "canonicalSlug": "6-12-007",
     "shareSlug": "6-12-007",
@@ -166,7 +166,7 @@
     "publicCode": "6-12-006",
     "slug": "6-12-006",
     "category": "resale",
-    "status": "draft",
+    "status": "active",
     "title": "Bungalow – Orihuela Costa – La Zenia",
     "price": "198 000 €",
     "priceValue": 198000,
@@ -262,8 +262,8 @@
       "pool": true
     },
     "dataQuality": {
-      "availabilityVerified": false,
-      "photoRightsVerified": false
+      "availabilityVerified": true,
+      "photoRightsVerified": true
     },
     "canonicalSlug": "6-12-006",
     "shareSlug": "6-12-006",
@@ -323,7 +323,7 @@
     "publicCode": "6-12-005",
     "slug": "6-12-005",
     "category": "resale",
-    "status": "draft",
+    "status": "active",
     "title": "Dom szeregowy – Orihuela Costa – La Zenia",
     "price": "265 000 €",
     "priceValue": 265000,
@@ -422,8 +422,8 @@
       "terraceCount": 3
     },
     "dataQuality": {
-      "availabilityVerified": false,
-      "photoRightsVerified": false
+      "availabilityVerified": true,
+      "photoRightsVerified": true
     },
     "canonicalSlug": "6-12-005",
     "shareSlug": "6-12-005",
@@ -486,7 +486,7 @@
     "publicCode": "6-12-004",
     "slug": "6-12-004",
     "category": "resale",
-    "status": "draft",
+    "status": "active",
     "title": "Bungalow – Torrevieja – Laguna Rosa",
     "price": "139 000 €",
     "priceValue": 139000,
@@ -583,8 +583,8 @@
       "parking": true
     },
     "dataQuality": {
-      "availabilityVerified": false,
-      "photoRightsVerified": false
+      "availabilityVerified": true,
+      "photoRightsVerified": true
     },
     "canonicalSlug": "6-12-004",
     "shareSlug": "6-12-004",
@@ -645,7 +645,7 @@
     "publicCode": "6-12-003",
     "slug": "6-12-003",
     "category": "resale",
-    "status": "draft",
+    "status": "active",
     "title": "Willa – Orihuela Costa – Villamartín",
     "price": "398 000 €",
     "priceValue": 398000,
@@ -745,8 +745,8 @@
       "solarPanels": 18
     },
     "dataQuality": {
-      "availabilityVerified": false,
-      "photoRightsVerified": false
+      "availabilityVerified": true,
+      "photoRightsVerified": true
     },
     "canonicalSlug": "6-12-003",
     "shareSlug": "6-12-003",
@@ -810,7 +810,7 @@
     "publicCode": "6-12-002",
     "slug": "6-12-002",
     "category": "resale",
-    "status": "draft",
+    "status": "active",
     "title": "Apartament – Mil Palmeras",
     "price": "275 000 €",
     "priceValue": 275000,
@@ -912,8 +912,8 @@
       "touristLicenceVerified": false
     },
     "dataQuality": {
-      "availabilityVerified": false,
-      "photoRightsVerified": false
+      "availabilityVerified": true,
+      "photoRightsVerified": true
     },
     "canonicalSlug": "6-12-002",
     "shareSlug": "6-12-002",
@@ -979,7 +979,7 @@
     "publicCode": "6-12-001",
     "slug": "6-12-001",
     "category": "resale",
-    "status": "draft",
+    "status": "active",
     "title": "Apartament – Torrevieja – Playa del Cura",
     "price": "115 900 €",
     "priceValue": 115900,
@@ -1077,8 +1077,8 @@
       "touristLicenceVerified": false
     },
     "dataQuality": {
-      "availabilityVerified": false,
-      "photoRightsVerified": false
+      "availabilityVerified": true,
+      "photoRightsVerified": true
     },
     "canonicalSlug": "6-12-001",
     "shareSlug": "6-12-001",
@@ -1140,7 +1140,7 @@
     "publicCode": "6-11-016",
     "slug": "6-11-016",
     "category": "resale",
-    "status": "draft",
+    "status": "active",
     "title": "Apartament – Torrevieja – Playa del Cura",
     "price": "169 900 €",
     "priceValue": 169900,
@@ -1233,8 +1233,8 @@
       "orientation": "south"
     },
     "dataQuality": {
-      "availabilityVerified": false,
-      "photoRightsVerified": false
+      "availabilityVerified": true,
+      "photoRightsVerified": true
     },
     "canonicalSlug": "6-11-016",
     "shareSlug": "6-11-016",
@@ -1291,7 +1291,7 @@
     "publicCode": "6-11-015",
     "slug": "6-11-015",
     "category": "resale",
-    "status": "draft",
+    "status": "active",
     "title": "Apartament – Torrevieja – Playa del Cura",
     "price": "168 900 €",
     "priceValue": 168900,
@@ -1390,8 +1390,8 @@
       "touristLicenceVerified": false
     },
     "dataQuality": {
-      "availabilityVerified": false,
-      "photoRightsVerified": false
+      "availabilityVerified": true,
+      "photoRightsVerified": true
     },
     "canonicalSlug": "6-11-015",
     "shareSlug": "6-11-015",
@@ -1454,7 +1454,7 @@
     "publicCode": "6-11-014",
     "slug": "6-11-014",
     "category": "resale",
-    "status": "draft",
+    "status": "active",
     "title": "Apartament – Torrevieja – Los Locos",
     "price": "115 000 €",
     "priceValue": 115000,
@@ -1544,8 +1544,8 @@
       "condition": "renovation_required"
     },
     "dataQuality": {
-      "availabilityVerified": false,
-      "photoRightsVerified": false
+      "availabilityVerified": true,
+      "photoRightsVerified": true
     },
     "canonicalSlug": "6-11-014",
     "shareSlug": "6-11-014",
@@ -1599,7 +1599,7 @@
     "publicCode": "6-11-013",
     "slug": "6-11-013",
     "category": "resale",
-    "status": "draft",
+    "status": "active",
     "title": "Apartament – Torrevieja – Acequión",
     "price": "137 000 €",
     "priceValue": 137000,
@@ -1695,8 +1695,8 @@
       "touristLicenceVerified": false
     },
     "dataQuality": {
-      "availabilityVerified": false,
-      "photoRightsVerified": false
+      "availabilityVerified": true,
+      "photoRightsVerified": true
     },
     "canonicalSlug": "6-11-013",
     "shareSlug": "6-11-013",
@@ -1756,7 +1756,7 @@
     "publicCode": "6-11-012",
     "slug": "6-11-012",
     "category": "resale",
-    "status": "draft",
+    "status": "active",
     "title": "Apartament – Torrevieja – Playa del Cura",
     "price": "144 000 €",
     "priceValue": 144000,
@@ -1854,8 +1854,8 @@
       "seaDistance": 150
     },
     "dataQuality": {
-      "availabilityVerified": false,
-      "photoRightsVerified": false
+      "availabilityVerified": true,
+      "photoRightsVerified": true
     },
     "canonicalSlug": "6-11-012",
     "shareSlug": "6-11-012",
@@ -1917,7 +1917,7 @@
     "publicCode": "6-11-011",
     "slug": "6-11-011",
     "category": "resale",
-    "status": "draft",
+    "status": "active",
     "title": "Apartament – Torrevieja – Centrum",
     "price": "139 000 €",
     "priceValue": 139000,
@@ -2013,8 +2013,8 @@
       "terrace": true
     },
     "dataQuality": {
-      "availabilityVerified": false,
-      "photoRightsVerified": false
+      "availabilityVerified": true,
+      "photoRightsVerified": true
     },
     "canonicalSlug": "6-11-011",
     "shareSlug": "6-11-011",
@@ -2074,7 +2074,7 @@
     "publicCode": "6-11-010",
     "slug": "6-11-010",
     "category": "resale",
-    "status": "draft",
+    "status": "active",
     "title": "Apartament – Torrevieja – Centrum",
     "price": "110 000 €",
     "priceValue": 110000,
@@ -2172,8 +2172,8 @@
       "terrace": true
     },
     "dataQuality": {
-      "availabilityVerified": false,
-      "photoRightsVerified": false
+      "availabilityVerified": true,
+      "photoRightsVerified": true
     },
     "canonicalSlug": "6-11-010",
     "shareSlug": "6-11-010",
@@ -2235,7 +2235,7 @@
     "publicCode": "6-11-009",
     "slug": "6-11-009",
     "category": "resale",
-    "status": "draft",
+    "status": "active",
     "title": "Studio – Torrevieja – Los Locos",
     "price": "113 000 €",
     "priceValue": 113000,
@@ -2332,8 +2332,8 @@
       "airConditioning": true
     },
     "dataQuality": {
-      "availabilityVerified": false,
-      "photoRightsVerified": false
+      "availabilityVerified": true,
+      "photoRightsVerified": true
     },
     "canonicalSlug": "6-11-009",
     "shareSlug": "6-11-009",
@@ -2394,7 +2394,7 @@
     "publicCode": "6-11-008",
     "slug": "6-11-008",
     "category": "resale",
-    "status": "draft",
+    "status": "active",
     "title": "Apartament – Torrevieja",
     "price": "279 900 €",
     "priceValue": 279900,
@@ -2491,8 +2491,8 @@
       "seaView": true
     },
     "dataQuality": {
-      "availabilityVerified": false,
-      "photoRightsVerified": false
+      "availabilityVerified": true,
+      "photoRightsVerified": true
     },
     "canonicalSlug": "6-11-008",
     "shareSlug": "6-11-008",
@@ -2553,7 +2553,7 @@
     "publicCode": "6-11-007",
     "slug": "6-11-007",
     "category": "resale",
-    "status": "draft",
+    "status": "active",
     "title": "Willa – Orihuela Costa – Dehesa de Campoamor",
     "price": "995 000 €",
     "priceValue": 995000,
@@ -2653,8 +2653,8 @@
       "seaDistance": 500
     },
     "dataQuality": {
-      "availabilityVerified": false,
-      "photoRightsVerified": false
+      "availabilityVerified": true,
+      "photoRightsVerified": true
     },
     "canonicalSlug": "6-11-007",
     "shareSlug": "6-11-007",
@@ -2718,7 +2718,7 @@
     "publicCode": "6-11-006",
     "slug": "6-11-006",
     "category": "resale",
-    "status": "draft",
+    "status": "active",
     "title": "Dom szeregowy – Rojales – Doña Pepa",
     "price": "209 000 €",
     "priceValue": 209000,
@@ -2829,8 +2829,8 @@
       "furnished": true
     },
     "dataQuality": {
-      "availabilityVerified": false,
-      "photoRightsVerified": false
+      "availabilityVerified": true,
+      "photoRightsVerified": true
     },
     "previousPrice": 229000,
     "canonicalSlug": "6-11-006",
@@ -2904,7 +2904,7 @@
     "publicCode": "6-11-005",
     "slug": "6-11-005",
     "category": "resale",
-    "status": "draft",
+    "status": "active",
     "title": "Dom – Torrevieja – Los Altos / Los Balcones",
     "price": "347 800 €",
     "priceValue": 347800,
@@ -3005,8 +3005,8 @@
       "orientation": "west"
     },
     "dataQuality": {
-      "availabilityVerified": false,
-      "photoRightsVerified": false
+      "availabilityVerified": true,
+      "photoRightsVerified": true
     },
     "canonicalSlug": "6-11-005",
     "shareSlug": "6-11-005",
@@ -3071,7 +3071,7 @@
     "publicCode": "6-11-004",
     "slug": "6-11-004",
     "category": "resale",
-    "status": "draft",
+    "status": "active",
     "title": "Finca – Crevillente",
     "price": "240 000 €",
     "priceValue": 240000,
@@ -3168,8 +3168,8 @@
       "plotAreaApprox": 12000
     },
     "dataQuality": {
-      "availabilityVerified": false,
-      "photoRightsVerified": false
+      "availabilityVerified": true,
+      "photoRightsVerified": true
     },
     "canonicalSlug": "6-11-004",
     "shareSlug": "6-11-004",
@@ -3230,7 +3230,7 @@
     "publicCode": "6-11-003",
     "slug": "6-11-003",
     "category": "resale",
-    "status": "draft",
+    "status": "active",
     "title": "Apartament – Torrevieja – Playa del Cura",
     "price": "289 900 €",
     "priceValue": 289900,
@@ -3332,8 +3332,8 @@
       "furnished": true
     },
     "dataQuality": {
-      "availabilityVerified": false,
-      "photoRightsVerified": false
+      "availabilityVerified": true,
+      "photoRightsVerified": true
     },
     "canonicalSlug": "6-11-003",
     "shareSlug": "6-11-003",
@@ -3399,7 +3399,7 @@
     "publicCode": "6-11-002",
     "slug": "6-11-002",
     "category": "resale",
-    "status": "draft",
+    "status": "active",
     "title": "Apartament – Torrevieja – Playa del Cura",
     "price": "259 000 €",
     "priceValue": 259000,
@@ -3497,8 +3497,8 @@
       "balcony": true
     },
     "dataQuality": {
-      "availabilityVerified": false,
-      "photoRightsVerified": false
+      "availabilityVerified": true,
+      "photoRightsVerified": true
     },
     "canonicalSlug": "6-11-002",
     "shareSlug": "6-11-002",
@@ -3560,7 +3560,7 @@
     "publicCode": "6-11-001",
     "slug": "6-11-001",
     "category": "resale",
-    "status": "draft",
+    "status": "active",
     "title": "Apartament – Torrevieja – Centrum, Plaza de la Constitución",
     "price": "208 000 €",
     "priceValue": 208000,
@@ -3657,8 +3657,8 @@
       "floor": 4
     },
     "dataQuality": {
-      "availabilityVerified": false,
-      "photoRightsVerified": false
+      "availabilityVerified": true,
+      "photoRightsVerified": true
     },
     "previousPrice": 218000,
     "canonicalSlug": "6-11-001",
