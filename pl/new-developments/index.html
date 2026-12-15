@@ -303,8 +303,7 @@
         <a href="https://costa-blanca-invest.com/#directions">Kategorie</a>
         <a href="#contact">Kontakt</a>
         <a href="/pl/new-developments/" aria-current="page">Nowe inwestycje</a>
-        <a href="/pl/plots/">Działki</a>
-        <a href="/pl/build-house/">Budowa domu</a>
+        <a href="/pl/resale/">Rynek wtórny</a>
       </nav>
       <div class="lang-switcher" aria-label="Language switcher">
         <button class="lang-btn active" type="button" data-lang="pl">PL</button>
@@ -363,19 +362,7 @@
           <div class="filter-summary" id="filterSummary" aria-live="polite"></div>
         </div>
 
-        <div class="projects-grid" id="projectsGrid" data-seo-preloaded="true">
-          <a href="/pl/new-developments/xml-catalog/?slug=bonalba-golf-hills" class="project-card" data-location="alicante" data-price="280800" aria-label="Bonalba Golf Hills">
-            <img src="/pl/new-developments/bonalba-golf-hills/images/bonalba-golf-hills-main.jpg" alt="Bonalba Golf Hills" loading="lazy" decoding="async" width="1200" height="750" onerror="window.handleBrokenImage && window.handleBrokenImage(this)">
-            <div class="card-body">
-              <div class="chip">Premium · Golf & Lifestyle</div>
-              <h3>Bonalba Golf Hills</h3>
-              <div class="card-meta">Mutxamel · Alicante</div>
-              <div class="card-price">280 800 € – 405 600 €</div>
-              <p>Elegancka inwestycja premium przy polu golfowym — prywatność, natura i styl życia Costa Blanca.</p>
-              <div class="card-link">Zobacz inwestycję →</div>
-            </div>
-          </a>
-        </div>
+        <div class="projects-grid" id="projectsGrid" aria-live="polite"></div>
       </section>
 
       <section class="section-card fade-up">
@@ -435,6 +422,7 @@
           <a href="/pl/plots/">Działki</a>
           <a href="/pl/build-house/">Budowa domu</a>
           <a href="#contact">Kontakt</a>
+          <a href="/pl/resale/" id="footerResale">Rynek wtórny</a>
         </div>
         <div class="footer-bottom">© 2026 | Strona stworzona osobiście przez Olgę Chernyshenko.</div>
       </div>
@@ -596,20 +584,9 @@
         animated: Array.from(d.querySelectorAll(".fade-up")),
       };
 
-      const FALLBACK_PROJECTS = [{"slug":"bonalba-golf-hills","title":"Bonalba Golf Hills","image":"/pl/new-developments/bonalba-golf-hills/images/bonalba-golf-hills-main.jpg","images":["/pl/new-developments/bonalba-golf-hills/images/bonalba-golf-hills-main.jpg","https://costa-blanca-invest.com/pl/new-developments/bonalba-golf-hills/images/bonalba-golf-hills-main.jpg","/pl/new-developments/bonalba-golf-hills/images/bonalba-golf-hills-exterior-1.jpg","/pl/new-developments/bonalba-golf-hills/images/bonalba-golf-hills-interior-1.jpg","/pl/new-developments/bonalba-golf-hills/images/bonalba-golf-hills-lifestyle-1.jpg"],"href":"/pl/new-developments/xml-catalog/?slug=bonalba-golf-hills","price":"280 800 € – 405 600 €","priceValue":280800,"filterLocation":"alicante","meta":"Mutxamel · Alicante","desc":"Elegancka inwestycja premium przy polu golfowym — prywatność, natura i styl życia Costa Blanca.","chip":"Premium · Golf & Lifestyle"},{"slug":"penthouse-torrevieja","title":"Penthouse Torrevieja","image":"/pl/new-developments/penthouse-torrevieja/1.jpg","images":["/pl/new-developments/penthouse-torrevieja/1.jpg","https://costa-blanca-invest.com/pl/new-developments/penthouse-torrevieja/1.jpg","/pl/new-developments/penthouse-torrevieja/2.jpg","/pl/new-developments/penthouse-torrevieja/3.jpg","/pl/new-developments/penthouse-torrevieja/4.jpg"],"href":"/pl/new-developments/xml-catalog/?slug=penthouse-torrevieja","price":"305 000 €","priceValue":305000,"filterLocation":"torrevieja","meta":"Torrevieja · centrum","desc":"Ostatni penthouse z prywatnym solarium — przestrzeń, światło i lokalizacja 15 min od plaży.","chip":"Ostatnia jednostka"},{"slug":"maranon","title":"Maranon","image":"/pl/new-developments/maranon/1.jpg","images":["/pl/new-developments/maranon/1.jpg","https://costa-blanca-invest.com/pl/new-developments/maranon/1.jpg","/pl/new-developments/maranon/2.jpg","/pl/new-developments/maranon/3.jpg","/pl/new-developments/maranon/4.jpg"],"href":"/pl/new-developments/xml-catalog/?slug=maranon","price":"133 000 € – 310 000 €","priceValue":133000,"filterLocation":"torrevieja","meta":"Torrevieja · 180 m do morza","desc":"Nowoczesna inwestycja blisko plaży — idealna pod wynajem, wakacje i wzrost wartości.","chip":"180 m do morza"},{"slug":"monteagudo","title":"Monteagudo","image":"/pl/new-developments/monteagudo/1.jpg","images":["/pl/new-developments/monteagudo/1.jpg","https://costa-blanca-invest.com/pl/new-developments/monteagudo/1.jpg","/pl/new-developments/monteagudo/2.jpg","/pl/new-developments/monteagudo/3.jpg","/pl/new-developments/monteagudo/4.jpg"],"href":"/pl/new-developments/xml-catalog/?slug=monteagudo","price":"od 104 000 €","priceValue":104000,"filterLocation":"torrevieja","meta":"Torrevieja · elastyczna płatność","desc":"Inwestycja z planem ratalnym — niski próg wejścia i pełne wykończenie w cenie.","chip":"Plan ratalny"},{"slug":"calpe-balcones","title":"Balcones de Calpe","image":"https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/04/2692621/conversions/01JRNKQ3C1K1N7EZYKGAZ55QNQ-medium.jpg","images":["https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/04/2692621/conversions/01JRNKQ3C1K1N7EZYKGAZ55QNQ-medium.jpg","https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/04/2692622/conversions/01JRNKQ4037MD6VE92SJ4A7R7R-medium.jpg","https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/04/2692623/conversions/01JRNKQ4P7PRGWE407Q35D6R8H-medium.jpg","https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/04/2692625/conversions/01JRNKQ5F4XMSD0YV6YY9V3Y78-medium.jpg"],"href":"/pl/new-developments/xml-catalog/?slug=calpe-balcones","price":"599 106 €","priceValue":599106,"filterLocation":"calpe","meta":"Calpe · 400 m do plaży","desc":"Ekskluzywne apartamenty z widokiem na morze — design, lokalizacja i premium lifestyle.","chip":"Calpe · Sea View"},{"slug":"royal-star","title":"Royal Star","image":"https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2024/08/899794/conversions/01J4VVEGD9YYW78CY3XBWXKB02-medium.jpg","images":["https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2024/08/899794/conversions/01J4VVEGD9YYW78CY3XBWXKB02-medium.jpg","https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2024/08/899789/conversions/01J4VVEFKR9SDK02BB3JE5472W-medium.jpg","https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2024/08/899790/conversions/01J4VVEFRZJFX1KTQDGPK5B0CN-medium.jpg"],"href":"/pl/new-developments/xml-catalog/?slug=royal-star","price":"299 500 €","priceValue":299500,"filterLocation":"guardamar","meta":"Guardamar · centrum","desc":"Nowoczesne apartamenty kilka minut od plaży — idealne połączenie lokalizacji i ceny.","chip":"Guardamar · Centrum"},{"slug":"residencial-los-balcones-de-calpe","title":"Residencial Los Balcones De Calpe","image":"https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/04/2692621/conversions/01JRNKQ3C1K1N7EZYKGAZ55QNQ-preview.jpg","images":["https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/04/2692621/conversions/01JRNKQ3C1K1N7EZYKGAZ55QNQ-preview.jpg","https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/04/2692622/conversions/01JRNKQ4037MD6VE92SJ4A7R7R-preview.jpg"],"href":"/pl/new-developments/xml-catalog/?slug=residencial-los-balcones-de-calpe","price":"269 000 €","priceValue":269000,"filterLocation":"calpe","meta":"Alicante, Kalpe, Calpe Pueblo, Avenida de Madrid, 1","desc":"Residencial Los Balcones De Calpe — wybrana nowa inwestycja na Costa Blanca z potencjałem do życia, wypoczynku i inwestycji.","chip":"Nowa inwestycja · Costa Blanca"},{"slug":"16-villas-polop","title":"16 Villas Polop","image":"https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2026/04/4297897/01KQ0CZFGF5SR87X7C60HT5P44.jpeg","images":["https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2026/04/4297897/01KQ0CZFGF5SR87X7C60HT5P44.jpeg"],"href":"/pl/new-developments/xml-catalog/?slug=16-villas-polop","price":"Cena na zapytanie","priceValue":0,"filterLocation":"polop","meta":"Polop · Costa Blanca","desc":"16 Villas Polop — nowa inwestycja na Costa Blanca z potencjałem do życia, wypoczynku i inwestycji.","chip":"Nowa inwestycja · Costa Blanca"},{"slug":"nature-views","title":"Nature Views","image":"https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2026/04/4299866/01KQ68AKXJ6WYZEFWNW70Z47GZ.jpg","images":["https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2026/04/4299866/01KQ68AKXJ6WYZEFWNW70Z47GZ.jpg"],"href":"/pl/new-developments/xml-catalog/?slug=nature-views","price":"Cena na zapytanie","priceValue":0,"filterLocation":"alicante","meta":"Costa Blanca","desc":"Nature Views — nowa inwestycja na Costa Blanca z potencjałem do życia, wypoczynku i inwestycji.","chip":"Nowa inwestycja · Costa Blanca"},{"slug":"nalia-resort","title":"Nalia Resort","image":"https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2026/04/4299797/01KQ5NYV1N8T6H1V80FZSTG48F.jpg","images":["https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2026/04/4299797/01KQ5NYV1N8T6H1V80FZSTG48F.jpg"],"href":"/pl/new-developments/xml-catalog/?slug=nalia-resort","price":"Cena na zapytanie","priceValue":0,"filterLocation":"torrevieja","meta":"Torrevieja · Costa Blanca","desc":"Nalia Resort — nowa inwestycja na Costa Blanca z potencjałem do życia, wypoczynku i inwestycji.","chip":"Nowa inwestycja · Costa Blanca"},{"slug":"alonis-villas","title":"Alonis Villas","image":"https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2026/04/4299616/01KQ4WE6MZX1H6F4QQB75457GG.jpg","images":["https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2026/04/4299616/01KQ4WE6MZX1H6F4QQB75457GG.jpg"],"href":"/pl/new-developments/xml-catalog/?slug=alonis-villas","price":"Cena na zapytanie","priceValue":0,"filterLocation":"alicante","meta":"Costa Blanca","desc":"Alonis Villas — nowa inwestycja na Costa Blanca z potencjałem do życia, wypoczynku i inwestycji.","chip":"Nowa inwestycja · Costa Blanca"},{"slug":"malaga","title":"Malaga","image":"https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2026/04/4299611/01KQ4WC6FZS0TZQN6BK41KBNNG.jpg","images":["https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2026/04/4299611/01KQ4WC6FZS0TZQN6BK41KBNNG.jpg"],"href":"/pl/new-developments/xml-catalog/?slug=malaga","price":"Cena na zapytanie","priceValue":0,"filterLocation":"alicante","meta":"Costa Blanca","desc":"Malaga — nowa inwestycja na Costa Blanca z potencjałem do życia, wypoczynku i inwestycji.","chip":"Nowa inwestycja · Costa Blanca"}];
 
-      let projects = Array.from(d.querySelectorAll("#projectsGrid .project-card")).map((card,index) => ({
-        slug: card.href ? new URL(card.href, window.location.origin).searchParams.get("slug") || "preloaded-" + index : "preloaded-" + index,
-        title: card.querySelector("h3")?.textContent?.trim() || "Costa Blanca Invest",
-        image: card.querySelector("img")?.getAttribute("src") || fallbackImage,
-        href: card.getAttribute("href") || "#",
-        price: card.querySelector(".card-price")?.textContent?.trim() || "Cena na zapytanie",
-        priceValue: Number(card.dataset.price || 0) || 0,
-        filterLocation: card.dataset.location || "",
-        meta: card.querySelector(".card-meta")?.textContent?.trim() || "Costa Blanca",
-        desc: card.querySelector("p")?.textContent?.trim() || "Wybrana nowa inwestycja na Costa Blanca.",
-        chip: card.querySelector(".chip")?.textContent?.trim() || "Nowa inwestycja"
-      }));
+      let projects = [];
+      let loadState = "loading";
 
       const safe = value => String(value || "")
         .split("&").join("&amp;")
@@ -640,8 +617,7 @@
         if (navLinks[1]) navLinks[1].textContent = t.navCategories;
         if (navLinks[2]) navLinks[2].textContent = t.navContact;
         if (navLinks[3]) navLinks[3].textContent = t.navDevelopments;
-        if (navLinks[4]) navLinks[4].textContent = t.navPlots;
-        if (navLinks[5]) navLinks[5].textContent = t.navBuild;
+        if (navLinks[4]) navLinks[4].textContent = ({pl:"Rynek wtórny",es:"Segunda mano",en:"Resale",ru:"Вторичная недвижимость"})[state.lang];
 
         const crumbs = d.querySelectorAll(".breadcrumbs a, .breadcrumbs span");
         if (crumbs[0]) crumbs[0].textContent = t.breadcrumbHome;
@@ -709,11 +685,12 @@
         if (footerLinks[1]) footerLinks[1].textContent = t.navPlots;
         if (footerLinks[2]) footerLinks[2].textContent = t.navBuild;
         if (footerLinks[3]) footerLinks[3].textContent = t.navContact;
+        setText("#footerResale", ({pl:"Rynek wtórny",es:"Segunda mano",en:"Resale",ru:"Вторичная недвижимость"})[state.lang]);
       };
       const getText = project => {
         const tr = getTranslation(project);
         const title = tr.title || project.title || project.name || project.shareTitle || project.slug || "Costa Blanca Invest";
-        const meta = tr.meta || project.meta || project.location || project.city || project.filterLocation || "Costa Blanca";
+        const meta = tr.meta || project.meta || project.location?.city || project.city || project.filterLocation || "Costa Blanca";
         const price = tr.price || project.price || project.sharePrice || "Cena na zapytanie";
         const desc = tr.desc || project.desc || project.seoDescription || project.shareDescription || "Wybrana nowa inwestycja na Costa Blanca.";
         const chip = tr.chip || project.chip || "Nowa inwestycja";
@@ -721,12 +698,11 @@
         return {title,meta,price,desc,chip,alt};
       };
 
-      const getImage = project => project ? (project.shareImage || project.image || project.mainImage || project.cover || (Array.isArray(project.images) && project.images.length ? project.images[0] : "") || fallbackImage) : fallbackImage;
+      const getImage = project => project ? (project.image || project.media?.mainImage || project.mainImage || project.shareImage || project.cover || (Array.isArray(project.images) && project.images.length ? project.images[0] : "") || fallbackImage) : fallbackImage;
       const getHref = project => {
-        if (!project) return "/pl/new-developments/";
-        if (project.href && project.href !== "#") return project.href;
-        const projectSlug = project.slug || slug(project.title || project.name || project.shareTitle || "");
-        return "/pl/new-developments/xml-catalog/?slug=" + encodeURIComponent(projectSlug);
+        const q = new URLSearchParams({category:"new-developments",slug:project.slug});
+        if(state.lang !== "pl") q.set("lang",state.lang);
+        return "/pl/property/?" + q.toString();
       };
 
       const detectLocationFromText = value => {
@@ -788,7 +764,7 @@
             slug: itemSlug,
             image,
             images: Array.isArray(item.images) ? item.images : (image ? [image] : []),
-            href: item.href && item.href !== "#" ? item.href : "/pl/new-developments/xml-catalog/?slug=" + encodeURIComponent(itemSlug),
+            href: "/pl/property/?category=new-developments&slug=" + encodeURIComponent(itemSlug),
             filterLocation: item.filterLocation || getLocationKey(item),
             priceValue: getPrice(item) || 0
           };
@@ -834,6 +810,11 @@
         const visible = filteredProjects();
         const uiText = UI[state.lang] || UI.pl;
         if (el.summary) el.summary.textContent = visible.length + " / " + projects.length + " " + uiText.offers;
+        if(loadState !== "ready") {
+          const messages = {pl:["Ładowanie ofert…","Nie udało się wczytać ofert. Odśwież stronę."],en:["Loading offers…","Could not load offers. Refresh the page."],es:["Cargando ofertas…","No se pudieron cargar las ofertas. Actualiza la página."],ru:["Загрузка объектов…","Не удалось загрузить объекты. Обновите страницу."]};
+          el.grid.innerHTML = '<div class="empty-filter">' + safe(messages[state.lang][loadState === "loading" ? 0 : 1]) + '</div>';
+          return;
+        }
         if (!visible.length) {
           const uiText = UI[state.lang] || UI.pl;
           el.grid.innerHTML = '<div class="empty-filter"><strong>' + safe(uiText.noOffers) + '</strong><br>' + safe(uiText.tryChange) + '</div>';
@@ -875,35 +856,23 @@
       };
 
       const loadProjects = async () => {
-        projects = normalize(FALLBACK_PROJECTS);
-        render();
-
-        const urls = [
-          "/pl/new-developments/projects.json",
-          "./projects.json",
-          "projects.json"
-        ];
-
-        for (const baseUrl of urls) {
-          try {
-            const response = await fetch(baseUrl + "?v=" + Date.now(), {cache:"no-store"});
-            if (!response.ok) continue;
-
-            const data = await response.json();
-            const loaded = normalize(data);
-
-            if (loaded.length) {
-              projects = loaded;
-              render();
-              console.log("Costa Blanca Invest: loaded " + loaded.length + " projects from " + baseUrl, loaded);
-              return;
-            }
-          } catch (error) {
-            console.warn("Costa Blanca Invest: cannot load " + baseUrl, error);
-          }
+        try {
+          const response = await fetch("/pl/new-developments/projects.json", {cache:"no-cache"});
+          if (!response.ok) throw new Error("HTTP " + response.status);
+          const data = await response.json();
+          if (!Array.isArray(data)) throw new Error("Invalid catalog");
+          const seen = new Set();
+          const priority = p => p.slug === "penthouse-torrevieja" ? 0 : p.slug === "monteagudo" ? 1 : 2;
+          projects = normalize(data.filter(p => p && !["draft","inactive","archived"].includes(p.status))).filter(p => {
+            if(seen.has(p.slug)) return false;
+            seen.add(p.slug); return true;
+          }).sort((a,b) => priority(a)-priority(b) || (Number(a.sortOrder)||9999)-(Number(b.sortOrder)||9999));
+          loadState = "ready";
+        } catch(error) {
+          loadState = "error";
+          console.warn("Catalog load failed",error);
         }
-
-        console.warn("Costa Blanca Invest: projects.json not loaded, using embedded fallback projects.");
+        render();
       };
 
       const updateFilters = () => {
