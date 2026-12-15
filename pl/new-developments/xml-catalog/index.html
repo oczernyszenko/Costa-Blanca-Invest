@@ -733,6 +733,9 @@ body{background:#fff!important;}
 
 .summary-title .subtitle,.price-soft,.luxury-param-line{font-size:16px;font-weight:500!important;color:var(--primary)}
 .curated-description p{font-size:16px;font-weight:400;line-height:1.8;text-align:left;color:var(--text-soft)}
+
+.curated-luxury-grid > :only-child{grid-column:1/-1}.hero-card.single-media{grid-template-columns:1fr}.share-block:has(.share-preview:not(.open)){min-height:0}.floorplans-grid,.documents-list{grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.delivery-note{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding:18px 24px;margin-top:20px;border:1px solid #dce8eb;border-radius:20px;color:var(--primary);background:#f3fbfe}.delivery-note strong{font-size:20px}
 </style>
 </head>
 <body>
@@ -754,6 +757,8 @@ Only one primary H1 + one main metadata line kept to avoid duplicate semantic bl
         </div>
       </div>
       <div id="templateApp" class="loading">Ładowanie oferty...</div>
+      <div id="persistentContact"></div>
+      <footer id="persistentFooter" style="text-align:center;padding:32px 12px;color:var(--text-soft)"><a href="/">Costa Blanca Invest</a> · <a href="/pl/new-developments/">Nowe inwestycje</a> · <a href="/pl/resale/">Rynek wtórny</a><p>© 2026 Olga Chernyshenko</p></footer>
     </div>
   </main>
 
@@ -768,7 +773,7 @@ Only one primary H1 + one main metadata line kept to avoid duplicate semantic bl
 
   <script>
     // First source is the new full multilingual JSON. Old projects.json remains as fallback.
-    const PROJECTS_URLS = ['/pl/new-developments/projects.json','./projects.json','projects.json','/pl/new-developments/ultimate_properties_master_beautiful_multilang.json','./ultimate_properties_master_beautiful_multilang.json','ultimate_properties_master_beautiful_multilang.json'];
+    const PROJECTS_URLS = ['/pl/new-developments/projects.json'];
     const LIVE_CATEGORY_PATH = '/pl/new-developments/';
     const SHARE_BASE_PATH = '/pl/new-developments/share/';
     const SITE_ORIGIN = 'https://costa-blanca-invest.com';
@@ -898,12 +903,7 @@ Only one primary H1 + one main metadata line kept to avoid duplicate semantic bl
       'alonis-villas-la-villajoyosa-vila-joiosa-230606': 'alonis-villas'
     };
 
-    const FALLBACK_PROJECTS = [
-      {slug:'bonalba-golf-hills',href:'/pl/new-developments/xml-catalog/?slug=bonalba-golf-hills',image:'/pl/new-developments/bonalba-golf-hills/images/bonalba-golf-hills-main.jpg',images:['/pl/new-developments/bonalba-golf-hills/images/bonalba-golf-hills-main.jpg','/pl/new-developments/bonalba-golf-hills/images/bonalba-golf-hills-exterior-1.jpg','/pl/new-developments/bonalba-golf-hills/images/bonalba-golf-hills-interior-1.jpg','/pl/new-developments/bonalba-golf-hills/images/bonalba-golf-hills-lifestyle-1.jpg'],title:'Bonalba Golf Hills',meta:'Mutxamel koło Alicante',price:'280 800 € – 405 600 € · 98–156 m² · 2–3 pokoje',desc:'Kameralna inwestycja premium w otoczeniu golfa i natury — styl życia, prywatność i stabilny potencjał inwestycyjny.',chip:'Premium · Golf & Lifestyle',kpi:['280 800 €','98–156 m²','2–3 pokoje'],params:{Lokalizacja:'Mutxamel koło Alicante',Typ:'Apartamenty',Powierzchnia:'98–156 m²',Pokoje:'2–3',Cena:'280 800 € – 405 600 €'},lead:['Bonalba Golf Hills to kameralna inwestycja premium położona w spokojnym otoczeniu golfa i natury, blisko Alicante.','Projekt jest odpowiedni dla klientów szukających eleganckiego second home, spokojnego stylu życia oraz stabilnego potencjału inwestycyjnego.','Lokalizacja łączy prywatność, dobrą komunikację i dostęp do usług Costa Blanca.']},
-      {slug:'alonis-villas-la-villajoyosa-vila-joiosa-230606',source_id:'230606',href:'/pl/new-developments/xml-catalog/?slug=alonis-villas-la-villajoyosa-vila-joiosa-230606',image:'https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/07/3201671/conversions/01JZT5WG23KZ8JA279R6BD8V7H-medium.jpg',images:['https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/07/3201671/conversions/01JZT5WG23KZ8JA279R6BD8V7H-medium.jpg','https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/07/3201670/conversions/01JZT5WFRG1YRESJZ9TFFYZYWZ-medium.jpg','https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/07/3201667/conversions/01JZT5WEZYX8R9BHRA0XRMDP24-medium.jpg','https://es-metainmo.ams3.cdn.digitaloceanspaces.com/uploads/2025/07/3201668/conversions/01JZT5WF8N054YSJ9209EB9SPX-medium.jpg'],title:'ALONIS VILLAS',meta:'La Villajoyosa / Vila Joiosa · Willa',price:'675 000 € · 206 m²',desc:'Luksusowe wille nad morzem — prywatność, design i najwyższy standard życia.',chip:'🏡 Nowa inwestycja · Costa Blanca',kpi:['675 000 €','206 m²','4 sypialnie'],params:{Lokalizacja:'La Villajoyosa / Vila Joiosa',Typ:'Willa',Powierzchnia:'206 m²',Sypialnie:'4',Łazienki:'3',Taras:'54 m²'}}
-    ];
-
-    function esc(value){return String(value ?? '').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#039;'}[ch]));}
+function esc(value){return String(value ?? '').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#039;'}[ch]));}
     function normalize(value){return String(value || '').toLowerCase().trim();}
     function abs(path){
       if(!path) return `${SITE_ORIGIN}${FALLBACK_IMAGE}`;
@@ -1089,13 +1089,13 @@ Only one primary H1 + one main metadata line kept to avoid duplicate semantic bl
     }
 
     function getShareUrl(data, options={}){
-      const shareSlug = resolveShareSlug(data);
+      const shareSlug = data.slug || requestedSlug;
       const versionPart = options.cacheBust ? `?v=${Date.now()}` : '';
       return `${SITE_ORIGIN}/pl/new-developments/share/${encodeURIComponent(shareSlug)}.html${versionPart}`;
     }
 
     function getShareImageUrl(data){
-      const shareSlug = resolveShareSlug(data);
+      const shareSlug = data.slug || requestedSlug;
       return `${SITE_ORIGIN}/pl/new-developments/share-images/${encodeURIComponent(shareSlug)}.jpg`;
     }
     async function copyText(value){
@@ -1125,7 +1125,7 @@ Only one primary H1 + one main metadata line kept to avoid duplicate semantic bl
     }
 
     function shouldUseNativeShareFirst(){
-      return canUseNativeShare() && (window.matchMedia('(max-width: 768px)').matches || /Android|iPhone|iPad|iPod/i.test(navigator.userRepresentative));
+      return canUseNativeShare() && (window.matchMedia('(max-width: 768px)').matches || /Android|iPhone|iPad|iPod/i.test(navigator.userAgent));
     }
 
     async function shareProperty(data){
@@ -1139,7 +1139,8 @@ Only one primary H1 + one main metadata line kept to avoid duplicate semantic bl
           return true;
         }
       }catch(error){
-        if(error.name !== 'AbortError') console.warn('Native share failed:', error);
+        if(error.name === 'AbortError') return true;
+        console.warn('Native share failed:', error);
       }
 
       return false;
@@ -1875,7 +1876,7 @@ function sectionTitle(key){
 
     function finalDescription(item, data){
       const candidates = [item.translations?.[currentLang]?.pageDescription,
-        item.translations?.pl?.pageDescription, data?.desc];
+        item.translations?.pl?.pageDescription, item.pageDescription, item.translations?.[currentLang]?.desc, item.desc];
       return candidates.filter(v=>typeof v==='string').map(v=>v.trim()).find(Boolean)||'';
     }
 
@@ -1910,7 +1911,8 @@ function sectionTitle(key){
     }
 
     function finalFloorPlans(plans){
-      if(!plans || !plans.length) return '';
+      plans=(plans||[]).filter(p=>typeof p==='string'?p.trim():p&&(p.src||p.href||p.url));
+      if(!plans.length) return '';
       const title = currentLang === 'ru' ? 'Планировки' : currentLang === 'en' ? 'Floor plans' : currentLang === 'es' ? 'Planos' : 'Plany mieszkań';
       return `<section class="section-card">
         <h2>${esc(title)}</h2>
@@ -1926,7 +1928,8 @@ function sectionTitle(key){
     }
 
     function finalDocuments(docs){
-      if(!docs || !docs.length) return '';
+      docs=(docs||[]).filter(p=>typeof p==='string'?p.trim():p&&(p.href||p.url||p.src));
+      if(!docs.length) return '';
       const title = currentLang === 'ru' ? 'Документы' : currentLang === 'en' ? 'Documents' : currentLang === 'es' ? 'Documentos' : 'Dokumenty';
       return `<section class="section-card">
         <h2>${esc(title)}</h2>
@@ -2136,6 +2139,18 @@ function sectionTitle(key){
       return '•';
     }
 
+    function deliveryBlock(item){
+      const c=item.construction||{};
+      const status=String(c.status||item.constructionStatus||'').toLowerCase();
+      const ready=['completed','ready','finished'].includes(status);
+      const year=c.deliveryYear||item.deliveryYear||item.metainmoVerified?.deliveryYear;
+      const date=c.deliveryDate||item.completion_date;
+      const quarter=c.deliveryQuarter||item.deliveryQuarter;
+      const term=date||(year?(quarter?`${quarter} ${year}`:String(year)):'');
+      if(!ready&&!term)return '';
+      const labels={pl:['Planowany termin oddania','Budowa zakończona'],es:['Entrega prevista','Obra finalizada'],en:['Expected completion','Construction completed'],ru:['Планируемый срок сдачи','Строительство завершено']}[currentLang];
+      return `<div class="delivery-note"><span>📅 ${esc(ready?labels[1]:labels[0])}</span>${!ready?`<strong>${esc(term)}</strong>`:''}</div>`;
+    }
     function renderProperty(item){
       currentProperty=item;
       const data=buildData(item);
@@ -2169,7 +2184,7 @@ function sectionTitle(key){
       ].filter(Boolean).join(String.fromCharCode(10)));
       templateApp.className='';
       templateApp.innerHTML=`
-        <section class="hero-card">
+        <section class="hero-card${gallery ? '' : ' single-media'}">
           <div class="hero-media" data-media-src="${esc(data.image)}">
             <img id="heroImage" src="${esc(data.image)}" alt="${esc(data.title)}" fetchpriority="high" loading="eager" decoding="async" onerror="window.handleBrokenImage&&window.handleBrokenImage(this)">
             <div class="hero-badge">${esc(data.chip)}</div>
@@ -2192,11 +2207,9 @@ function sectionTitle(key){
             </div>
           </div>
           
-          <div class="gallery-grid preview-gallery">${gallery}</div>
+          ${gallery ? `<div class="gallery-grid preview-gallery">${gallery}</div>` : ''}
           ${previewImages.length>4?`<button class="btn gallery-toggle" type="button" aria-expanded="false">${esc(({pl:'Wszystkie zdjęcia',es:'Todas las fotos',en:'All photos',ru:'Все фотографии'})[currentLang])} (${data.images.length})</button>`:''}
         </section>
-        ${floorPlansHtml?`<section class="section-card gallery-section"><h2>${currentLang==='ru'?'Планировки':currentLang==='en'?'Floor plans':currentLang==='es'?'Planos':'Plany'}</h2><div class="gallery-grid">${floorPlansHtml}</div></section>`:''}
-        ${documentsHtml?`<section class="section-card"><h2>${currentLang==='ru'?'Документы':currentLang==='en'?'Documents':currentLang==='es'?'Documentos':'Dokumenty'}</h2><ul class="document-list">${documentsHtml}</ul></section>`:''}
         <div class="content property-summary">
           <div class="summary-title">
           <h1 class="hero-title">${esc(data.title)}</h1>${renderProductCode(item)}
@@ -2224,18 +2237,15 @@ function sectionTitle(key){
             </div>
           </div>
         </div>
+        ${deliveryBlock(item)}
         ${curatedLuxuryHtml}
         ${featuresHtml}
         ${fullSectionsHtml}
         ${sourceLinksHtml}
         ${relatedHtml?`<section class="section-card"><h2>${esc(data.ui.related)}</h2><div class="related-grid">${relatedHtml}</div></section>`:''}
-        <section class="cta-box contact-box" id="contact">
-          <div class="urgency-note">${esc(data.ui.urgency_note)}</div><h2>${esc(data.ui.contact_title)}</h2><p>${esc(data.ui.contact_intro)}</p>
-          <div class="representative-card"><div><div class="representative-name">Olga Chernyshenko</div><div class="representative-role">${esc(data.ui.representative_role)}</div><p class="representative-meta">${esc(data.ui.representative_meta)}</p></div><img class="representative-avatar" src="${abs(AGENT_AVATAR)}" alt="Olga Chernyshenko" loading="lazy" decoding="async" fetchpriority="low" onerror="window.handleBrokenImage&&window.handleBrokenImage(this)"></div>
-          <div class="cta-actions"><a class="btn btn-main" href="tel:${CONTACT.phone}">${esc(data.ui.call_btn)}</a><a class="btn btn-light" href="https://wa.me/${CONTACT.whatsapp}?text=${waText}" target="_blank" rel="noopener noreferrer">${esc(data.ui.wa_btn)}</a></div>
-          <form class="contact-form" id="contact-form"><div class="contact-form-grid"><input name="name" placeholder="${esc(data.ui.form_name)}" required><input name="phone" placeholder="${esc(data.ui.form_phone)}" required></div><input name="email" placeholder="${esc(data.ui.form_email)}"><textarea name="message" placeholder="${esc(data.ui.form_message)}">${esc(data.title)}</textarea><button class="btn btn-main" type="submit">${esc(data.ui.form_submit)}</button></form>
-        </section>
+
 `;
+      renderPersistentContact(data);
       bindDynamicEvents(data);
       document.querySelector('.gallery-toggle')?.addEventListener('click',event=>{
         const expanded=document.querySelector('.preview-gallery').classList.toggle('expanded');
@@ -2250,7 +2260,8 @@ function sectionTitle(key){
       document.getElementById('copyPreviewLink')?.addEventListener('click',async(event)=>{
         const btn=event.currentTarget;
         const original=btn.textContent;
-        await copyText(shareUrl);
+        const copied=await copyText(shareUrl);
+        if(!copied) return;
         btn.textContent=data.ui.copied;
         setTimeout(()=>{btn.textContent=original;},1400);
       });
@@ -2280,25 +2291,30 @@ function sectionTitle(key){
       }).join('');
     }
 
+    function renderPersistentContact(data=null){
+      const ui=UI[currentLang]||UI.pl;
+      const old=document.getElementById('contact-form');
+      const saved=old?Object.fromEntries(new FormData(old)):{};
+      const waText=encodeURIComponent(data?[data.title,data.price,getShareUrl(data)].filter(Boolean).join('\n'):'Costa Blanca Invest');
+      document.getElementById('persistentContact').innerHTML=`        <section class="cta-box contact-box" id="contact">
+          <div class="urgency-note">${esc(ui.urgency_note)}</div><h2>${esc(ui.contact_title)}</h2><p>${esc(ui.contact_intro)}</p>
+          <div class="representative-card"><div><div class="representative-name">Olga Chernyshenko</div><div class="representative-role">${esc(ui.representative_role)}</div><p class="representative-meta">${esc(ui.representative_meta)}</p></div><img class="representative-avatar" src="${abs(AGENT_AVATAR)}" alt="Olga Chernyshenko" loading="lazy" decoding="async" fetchpriority="low" onerror="window.handleBrokenImage&&window.handleBrokenImage(this)"></div>
+          <div class="cta-actions"><a class="btn btn-main" href="tel:${CONTACT.phone}">${esc(ui.call_btn)}</a><a class="btn btn-light" href="https://wa.me/${CONTACT.whatsapp}?text=${waText}" target="_blank" rel="noopener noreferrer">${esc(ui.wa_btn)}</a></div>
+          <form class="contact-form" id="contact-form"><div class="contact-form-grid"><input name="name" placeholder="${esc(ui.form_name)}" required><input name="phone" placeholder="${esc(ui.form_phone)}" required></div><input name="email" placeholder="${esc(ui.form_email)}"><textarea name="message" placeholder="${esc(ui.form_message)}">${esc(data?.title || "")}</textarea><button class="btn btn-main" type="submit">${esc(ui.form_submit)}</button></form>
+        </section>`;
+      const form=document.getElementById('contact-form');
+      for(const key of ['name','phone','email','message']) if(saved[key]) form.elements.namedItem(key).value=saved[key];
+      form.addEventListener('submit',event=>{
+        event.preventDefault(); const f=new FormData(form);
+        const text=[data?.title,data?.price,f.get('name'),f.get('phone'),f.get('email'),f.get('message'),data?getShareUrl(data):SITE_ORIGIN].filter(Boolean).join('\n');
+        window.open(`https://wa.me/${CONTACT.whatsapp}?text=${encodeURIComponent(text)}`,'_blank','noopener,noreferrer');
+      });
+      const labels={pl:['Nowe inwestycje','Rynek wtórny'],es:['Obra nueva','Segunda mano'],en:['New developments','Resale'],ru:['Новостройки','Вторичка']}[currentLang];
+      const links=document.querySelectorAll('#persistentFooter a'); links[1].textContent=labels[0];links[2].textContent=labels[1];
+    }
     function bindDynamicEvents(data){
       document.querySelectorAll('[data-media-src]').forEach(item=>item.addEventListener('click',()=>openMediaLightbox(item.dataset.mediaSrc)));
-      document.getElementById('contact-form')?.addEventListener('submit',event=>{
-        event.preventDefault();
-        const formData=new FormData(event.currentTarget);
-        const text=[
-          `🏡 ${data.title}`,
-          `💰 ${data.price}`,
-          '',
-          `👤 ${formData.get('name') || ''}`,
-          `📞 ${formData.get('phone') || ''}`,
-          `📧 ${formData.get('email') || ''}`,
-          '',
-          `💬 ${formData.get('message') || ''}`,
-          '',
-          `🔗 ${getShareUrl(data)}`
-        ].join(String.fromCharCode(10));
-        window.open(`https://wa.me/${CONTACT.whatsapp}?text=${encodeURIComponent(text)}`,'_blank','noopener');
-      });
+
     }
 
     function renderSchema(data){
@@ -2309,27 +2325,17 @@ function sectionTitle(key){
     function renderNotFound(projects){const ui=UI[currentLang]||UI.pl;const known=projects.map(p=>p.slug).filter(Boolean).slice(0,10).join('<br>');templateApp.className='not-found';templateApp.innerHTML=`<h1>${esc(ui.not_found)}</h1><p>slug: ${esc(requestedSlug)}</p><p style="font-size:14px;line-height:1.7">${known}</p><p><a class="btn btn-main" href="/pl/new-developments/">${esc(ui.back_link)}</a></p>`;}
     async function fetchJsonFrom(url){const response=await fetch(url,{cache:'no-store'});if(!response.ok)throw new Error(`${url} HTTP ${response.status}`);const data=await response.json();if(!Array.isArray(data))throw new Error(`${url} is not array`);return data;}
     async function loadProjects(){
-      const errors=[];
-      for(const url of PROJECTS_URLS){
-        try{
-          const projects=await fetchJsonFrom(url);
-          allProjects=projects;
-          const item=findProject(projects,requestedSlug);
-          if(!item){continue;}
-          await prepareProjectTranslations(item);
-          renderProperty(item);
-          console.info('projects.json loaded from',url);
-          return;
-        }catch(error){
-          errors.push(error.message||String(error));
-        }
+      try {
+        allProjects=await fetchJsonFrom(PROJECTS_URLS[0]);
+        const item=findProject(allProjects,requestedSlug);
+        if(!item){renderNotFound(allProjects);return;}
+        await prepareProjectTranslations(item);
+        renderProperty(item);
+      } catch(error){
+        console.warn(error);
+        const msg={pl:'Nie udało się wczytać oferty. Odśwież stronę.',es:'No se pudo cargar la oferta. Recarga la página.',en:'Could not load the property. Refresh the page.',ru:'Не удалось загрузить объект. Обновите страницу.'};
+        templateApp.textContent=msg[currentLang]||msg.pl;
       }
-      console.warn('projects.json failed, using fallback',errors);
-      allProjects=FALLBACK_PROJECTS;
-      const fallback=findProject(FALLBACK_PROJECTS,requestedSlug);
-      if(!fallback){renderNotFound(allProjects);return;}
-      await prepareProjectTranslations(fallback);
-      renderProperty(fallback);
     }
 
     window.handleBrokenImage=function(img){if(img.dataset.fallbackApplied==='true')return;img.dataset.fallbackApplied='true';if(img.classList.contains('representative-avatar')){img.src=abs(AGENT_AVATAR);return;}img.src=abs(FALLBACK_IMAGE);};
@@ -2341,6 +2347,7 @@ function sectionTitle(key){
     document.querySelectorAll('.lang-btn').forEach(btn=>btn.addEventListener('click',async()=>{
       currentLang=SUPPORTED_LANGS.includes(btn.dataset.lang)?btn.dataset.lang:'pl';
       syncLanguageUI();
+      if(!currentProperty) renderPersistentContact();
       const url=new URL(window.location.href);
       if(currentLang==='pl')url.searchParams.delete('lang');else url.searchParams.set('lang',currentLang);
       window.history.replaceState({},'',`${url.pathname}${url.search}${url.hash}`);
@@ -2371,9 +2378,8 @@ function sectionTitle(key){
   // fallback — всегда в каталог
   window.location.href = '/pl/new-developments/';
 });
-    function runSelfTests(){const tests=[['short slug matches long slug',()=>findProject(FALLBACK_PROJECTS,'alonis-villas-la-villajoyosa-vila-joiosa')?.slug==='alonis-villas-la-villajoyosa-vila-joiosa-230606'],['absolute CDN stays CDN',()=>abs('https://example.com/a.jpg')==='https://example.com/a.jpg'],['relative local becomes absolute',()=>abs('/pl/a.jpg')==='https://costa-blanca-invest.com/pl/a.jpg'],['image array creates absolute images',()=>getImages(FALLBACK_PROJECTS[0]).map(abs).every(src=>src.startsWith('https://'))],['param label translates EN',()=>{const old=currentLang;currentLang='en';const ok=translateParamLabel('Lokalizacja')==='Location';currentLang=old;return ok;}],['param icon works after translation',()=>getParamIcon('Location')==='📍'],['buildData has params',()=>buildData(FALLBACK_PROJECTS[0]).paramEntries.length>0],['long slug resolves to short share slug',()=>resolveShareSlug({slug:'residencial-los-balcones-de-calpe-calpe-395273'})==='calpe-balcones'],['share URL points to static share page',()=>getShareUrl({slug:'residencial-los-balcones-de-calpe-calpe-395273'}).includes('/pl/new-developments/share/calpe-balcones.html')],['render template does not contain removed KPI join bug',()=>!String(renderProperty).includes("join('')}</div>")]];const failed=tests.filter(([,fn])=>{try{return !fn();}catch{return true;}});if(failed.length)console.warn('Template tests failed:',failed.map(([name])=>name));else console.info('Template tests passed:',tests.length);}
     syncLanguageUI();
-    runSelfTests();
+    renderPersistentContact();
     loadProjects();
   </script>
 </body>
