@@ -1088,7 +1088,7 @@
 
 
 <a href="/pl/new-developments/">Nowe inwestycje</a>
-<a href="#resale">Rynek wtórny</a></nav>
+<a href="/pl/resale/">Rynek wtórny</a></nav>
 <div aria-label="Language switcher" class="lang-switcher">
 <button class="lang-btn active" data-lang="pl" type="button">PL</button>
 <button class="lang-btn" data-lang="es" type="button">ES</button>
@@ -1141,7 +1141,7 @@
 <p>Apartamenty, penthouse’y i wille od sprawdzonych deweloperów w Hiszpanii.</p>
 </div>
 </a>
-<a class="direction-card card-plots" href="#contact" id="resale">
+<a class="direction-card card-plots" href="/pl/resale/" id="resale">
 <img src="/images/resale-properties-costa-blanca.jpg" alt="Domy i mieszkania z rynku wtórnego na Costa Blanca" width="1264" height="842" loading="lazy" decoding="async">
 
 <div class="card-body">
@@ -1247,7 +1247,7 @@
 
 <a href="#process">Proces</a>
 <a href="#contact">Kontakt</a>
-<a href="#resale" id="footer-resale">Rynek wtórny</a></div>
+<a href="/pl/resale/" id="footer-resale">Rynek wtórny</a></div>
 
 <div class="footer-bottom">© 2026 | Strona stworzona osobiście przez Olgę Chernyshenko. Projekt, koncepcja oraz realizacja stanowią autorską własność intelektualną.</div>
 </div>
@@ -1761,7 +1761,7 @@
         if (subtitle) subtitle.textContent = t.subtitle;
         if (lead) lead.textContent = t.lead;
 
-        navLinks.forEach(a => { const path = a.getAttribute('href').split('?')[0]; const key = {'/':'nav_home','https://costa-blanca-invest.com/':'nav_home','#contact':'nav_contact','#directions':'nav_categories','/pl/new-developments/':'nav_new','#resale':'nav_resale'}[path]; if(key) a.textContent=t[key]; if(path.startsWith('/')) a.href=buildLangUrl(path,state.currentLang); });
+        navLinks.forEach(a => { const path = a.getAttribute('href').split('?')[0]; const key = {'/':'nav_home','https://costa-blanca-invest.com/':'nav_home','#contact':'nav_contact','#directions':'nav_categories','/pl/new-developments/':'nav_new','/pl/resale/':'nav_resale'}[path]; if(key) a.textContent=t[key]; if(path.startsWith('/')) a.href=buildLangUrl(path,state.currentLang); });
 
         if (heroBtns.length >= 3) {
           heroBtns[0].textContent = t.hero_cta_1;
@@ -1783,7 +1783,7 @@
           directionsSection.querySelector('.center-text').textContent = t.directions_intro;
         }
 
-        if (directionCards.length >= 2) { [0,1].forEach(i=>{directionCards[i].querySelector('.chip').textContent=t['chip_'+(i+1)];directionCards[i].querySelector('h3').textContent=t['card_'+(i+1)+'_h'];directionCards[i].querySelector('p').textContent=t['card_'+(i+1)+'_p'];}); directionCards[0].href=buildLangUrl('/pl/new-developments/',state.currentLang); }
+        if (directionCards.length >= 2) { [0,1].forEach(i=>{directionCards[i].querySelector('.chip').textContent=t['chip_'+(i+1)];directionCards[i].querySelector('h3').textContent=t['card_'+(i+1)+'_h'];directionCards[i].querySelector('p').textContent=t['card_'+(i+1)+'_p'];}); directionCards[0].href=buildLangUrl('/pl/new-developments/',state.currentLang); directionCards[1].href=buildLangUrl('/pl/resale/',state.currentLang); }
 
         if (benefitCards.length >= 3) {
           document.querySelector('#why-us h2').textContent = t.why_title;
@@ -1845,7 +1845,7 @@
           const footerCopy = footer.querySelector('.footer-copy');
           if (footerCopy) footerCopy.textContent = t.footer_copy;
           const footerLinks = footer.querySelectorAll('.footer-links a');
-          footerLinks.forEach(a=>{const path=a.getAttribute('href').split('?')[0];const key={'/':'footer_home','https://costa-blanca-invest.com/':'footer_home','/pl/new-developments/':'footer_new','#process':'footer_process','#contact':'footer_contact','#resale':'nav_resale'}[path];if(key)a.textContent=t[key];if(path.startsWith('/'))a.href=buildLangUrl(path,state.currentLang);});
+          footerLinks.forEach(a=>{const path=a.getAttribute('href').split('?')[0];const key={'/':'footer_home','https://costa-blanca-invest.com/':'footer_home','/pl/new-developments/':'footer_new','#process':'footer_process','#contact':'footer_contact','/pl/resale/':'nav_resale'}[path];if(key)a.textContent=t[key];if(path.startsWith('/'))a.href=buildLangUrl(path,state.currentLang);});
           const footerBottom = footer.querySelector('.footer-bottom');
           if (footerBottom) footerBottom.textContent = t.footer_bottom;
         }
