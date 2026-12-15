@@ -39,6 +39,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="/assets/css/property.css">
+<style>#relatedProperties[hidden],#relatedProperties .related-card[hidden]{display:none!important}#relatedProperties .related-card:not([hidden]) ~ .related-card:not([hidden]) ~ .related-card:not([hidden]) ~ .related-card:not([hidden]){display:none!important}</style>
 </head>
 <body>
 
@@ -101,9 +102,9 @@ Only one primary H1 + one main metadata line kept to avoid duplicate semantic bl
     const templateApp = document.getElementById('templateApp');
 
     const UI = {
-      pl:{back_link:'← Wróć do katalogu', price_box_title:'Cena i parametry', params_title:'Parametry oferty', why_section_title:'Dlaczego ta oferta', spec_title:'Co wyróżnia projekt', roi_title:'Dla inwestora', audience_title:'Dla kogo jest ta oferta', urgency_note:'💡 Szybka odpowiedź', contact_title:'Zapytaj o tę ofertę', contact_intro:'Skontaktuj się, aby otrzymać szczegóły, aktualną dostępność i podobne propozycje.', representative_role:'Costa Blanca Invest', representative_meta:'Bez prowizji dla kupującego · bezpośrednie warunki dewelopera.', call_btn:'Zadzwoń', wa_btn:'WhatsApp', form_name:'Imię', form_phone:'Telefon / WhatsApp', form_email:'Email', form_message:'Wiadomość', form_submit:'Wyślij zapytanie', copy_link:'🔗 Kopiuj link', copy_plain:'Kopiuj link', share_plain:'Udostępnij', copied:'✓ Skopiowano', not_found:'Nie znaleziono oferty', error:'Błąd ładowania oferty', related:'Podobne inwestycje'},
-      es:{back_link:'← Volver al catálogo', price_box_title:'Precio y parámetros', params_title:'Parámetros de la oferta', why_section_title:'Por qué esta oferta', spec_title:'Qué destaca el proyecto', roi_title:'Para inversores', audience_title:'Para quién es esta oferta', urgency_note:'💡 Respuesta rápida', contact_title:'Solicitar información', contact_intro:'Contacta para recibir detalles, disponibilidad actual y ofertas similares.', representative_role:'Costa Blanca Invest', representative_meta:'Sin comisión para el comprador · condiciones directas del promotor.', call_btn:'Llamar', wa_btn:'WhatsApp', form_name:'Nombre', form_phone:'Teléfono / WhatsApp', form_email:'Email', form_message:'Mensaje', form_submit:'Enviar solicitud', copy_link:'🔗 Copiar enlace', copy_plain:'Copiar enlace', share_plain:'Compartir', copied:'✓ Copiado', not_found:'Oferta no encontrada', error:'Error al cargar la oferta', related:'Promociones similares'},
-      en:{back_link:'← Back to catalog', price_box_title:'Price and details', params_title:'Property details', why_section_title:'Why this offer', spec_title:'Project highlights', roi_title:'For investors', audience_title:'Who this offer is for', urgency_note:'💡 Quick response', contact_title:'Ask about this offer', contact_intro:'Contact us to receive details, current availability and similar options.', representative_role:'Costa Blanca Invest', representative_meta:'No buyer commission · direct developer conditions.', call_btn:'Call', wa_btn:'WhatsApp', form_name:'Name', form_phone:'Phone / WhatsApp', form_email:'Email', form_message:'Message', form_submit:'Send request', copy_link:'🔗 Copy link', copy_plain:'Copy link', share_plain:'Share', copied:'✓ Copied', not_found:'Offer not found', error:'Error loading offer', related:'Similar projects'},
+      pl:{back_link:'← Wróć do katalogu', price_box_title:'Cena i parametry', params_title:'Parametry oferty', why_section_title:'Dlaczego ta oferta', spec_title:'Co wyróżnia projekt', roi_title:'Dla inwestora', audience_title:'Dla kogo jest ta oferta', urgency_note:'💡 Szybka odpowiedź', contact_title:'Zapytaj o tę ofertę', contact_intro:'Skontaktuj się, aby otrzymać szczegóły, aktualną dostępność i podobne propozycje.', representative_role:'Costa Blanca Invest', representative_meta:'Bez prowizji dla kupującego · bezpośrednie warunki dewelopera.', call_btn:'Zadzwoń', wa_btn:'WhatsApp', form_name:'Imię', form_phone:'Telefon / WhatsApp', form_email:'Email', form_message:'Wiadomość', form_submit:'Wyślij zapytanie', copy_link:'🔗 Kopiuj link', copy_plain:'Kopiuj link', share_plain:'Udostępnij', copied:'✓ Skopiowano', not_found:'Nie znaleziono oferty', error:'Błąd ładowania oferty', related:'Podobne nieruchomości'},
+      es:{back_link:'← Volver al catálogo', price_box_title:'Precio y parámetros', params_title:'Parámetros de la oferta', why_section_title:'Por qué esta oferta', spec_title:'Qué destaca el proyecto', roi_title:'Para inversores', audience_title:'Para quién es esta oferta', urgency_note:'💡 Respuesta rápida', contact_title:'Solicitar información', contact_intro:'Contacta para recibir detalles, disponibilidad actual y ofertas similares.', representative_role:'Costa Blanca Invest', representative_meta:'Sin comisión para el comprador · condiciones directas del promotor.', call_btn:'Llamar', wa_btn:'WhatsApp', form_name:'Nombre', form_phone:'Teléfono / WhatsApp', form_email:'Email', form_message:'Mensaje', form_submit:'Enviar solicitud', copy_link:'🔗 Copiar enlace', copy_plain:'Copiar enlace', share_plain:'Compartir', copied:'✓ Copiado', not_found:'Oferta no encontrada', error:'Error al cargar la oferta', related:'Inmuebles similares'},
+      en:{back_link:'← Back to catalog', price_box_title:'Price and details', params_title:'Property details', why_section_title:'Why this offer', spec_title:'Project highlights', roi_title:'For investors', audience_title:'Who this offer is for', urgency_note:'💡 Quick response', contact_title:'Ask about this offer', contact_intro:'Contact us to receive details, current availability and similar options.', representative_role:'Costa Blanca Invest', representative_meta:'No buyer commission · direct developer conditions.', call_btn:'Call', wa_btn:'WhatsApp', form_name:'Name', form_phone:'Phone / WhatsApp', form_email:'Email', form_message:'Message', form_submit:'Send request', copy_link:'🔗 Copy link', copy_plain:'Copy link', share_plain:'Share', copied:'✓ Copied', not_found:'Offer not found', error:'Error loading offer', related:'Similar properties'},
       ru:{back_link:'← Вернуться в каталог', price_box_title:'Цена и параметры', params_title:'Параметры объекта', why_section_title:'Почему этот объект', spec_title:'Что выделяет проект', roi_title:'Для инвестора', audience_title:'Для кого этот объект', urgency_note:'💡 Быстрый ответ', contact_title:'Запросить информацию', contact_intro:'Свяжитесь, чтобы получить детали, актуальную доступность и похожие предложения.', representative_role:'Costa Blanca Invest', representative_meta:'Без комиссии для покупателя · прямые условия девелопера.', call_btn:'Позвонить', wa_btn:'WhatsApp', form_name:'Имя', form_phone:'Телефон / WhatsApp', form_email:'Email', form_message:'Сообщение', form_submit:'Отправить запрос', copy_link:'🔗 Скопировать ссылку', copy_plain:'Скопировать ссылку', share_plain:'Поделиться', copied:'✓ Скопировано', not_found:'Объект не найден', error:'Ошибка загрузки объекта', related:'Похожие объекты'}
     };
 
@@ -1535,7 +1536,7 @@ function sectionTitle(key){
         ${featuresHtml}
         ${fullSectionsHtml}
         ${sourceLinksHtml}
-        ${relatedHtml?`<section class="section-card"><h2>${esc(data.ui.related)}</h2><div class="related-grid">${relatedHtml}</div></section>`:''}
+        ${relatedHtml?`<section class="section-card" id="relatedProperties" hidden><h2>${esc(data.ui.related)}</h2><div class="related-grid">${relatedHtml}</div></section>`:''}
 
 `;
       renderPersistentContact(data);
@@ -1570,18 +1571,43 @@ function sectionTitle(key){
       document.getElementById('facebookSharePreview')?.addEventListener('click',()=>{
         openFacebookShare(shareUrl);
       });
+      const relatedSection=document.getElementById('relatedProperties');
+      if(relatedSection){
+        const queue=[...relatedSection.querySelectorAll('img[data-related-src]')];
+        let shown=0;
+        const next=()=>{
+          if(shown>=3||!queue.length||!relatedSection.isConnected)return;
+          const img=queue.shift();
+          img.onload=()=>{img.closest('.related-card').hidden=false;relatedSection.hidden=false;shown++;next();};
+          img.onerror=()=>{img.closest('.related-card').remove();next();};
+          img.src=img.dataset.relatedSrc;
+        };
+        next();
+      }
       renderSchema(data);
     }
 
     function getRelatedCards(currentSlug){
-      return allProjects.filter(p=>p && p.slug && p.slug!==currentSlug && !p.isComingSoon).slice(0,3).map(project=>{
-        const tr=project?.translations?.[currentLang]||project?.translations?.pl||{};
+      const current=allProjects.find(p=>p.slug===currentSlug)||{};
+      const preview=params.get('preview')==='1';
+      const city=p=>normalize(p.location?.city||p.city||p.filterLocation);
+      const type=p=>normalize(p.propertyType||p.specs?.propertyType||p.chip);
+      const price=p=>Number(p.priceValue||p.pricing?.priceFrom||p.pricing?.price)||0;
+      const score=p=> (city(current)&&city(p)===city(current)?4:0)+(type(current)&&type(p)===type(current)?2:0)+(price(current)&&price(p)?1/(1+Math.abs(price(p)-price(current))/price(current)):0);
+      const ids=new Set([currentSlug,current.id,current.publicCode,current.objectCode].filter(Boolean).map(String));
+      const photos=new Set(getImages(current).map(finalNormalizeImageKey));
+      return allProjects.filter(p=>p&&p.slug&&p.slug!==currentSlug&&!p.isComingSoon&& (p.status==='active'||(preview&&p.status==='draft'))).sort((a,b)=>score(b)-score(a)).map(project=>{
+        const keys=[project.slug,project.id,project.publicCode,project.objectCode].filter(Boolean).map(String);
+        if(keys.some(k=>ids.has(k)))return '';
+        const image=getImages(project).find(src=>finalNormalizeImageKey(src)!==finalNormalizeImageKey(abs(FALLBACK_IMAGE))&&!photos.has(finalNormalizeImageKey(src)));
+        if(!image)return '';
+        keys.forEach(k=>ids.add(k)); photos.add(finalNormalizeImageKey(image));
+        const tr=project.translations?.[currentLang]||project.translations?.pl||{};
         const title=tr.title||project.title||project.slug;
-        const meta=tr.meta||tr.subtitle||project.meta||safeLocation(project.location)||'';
-        const image=getImage(project,0);
-        const href=project.href||`/pl/${category}/xml-catalog/?slug=${encodeURIComponent(project.slug)}`;
-        return `<a class="related-card" href="${esc(href)}"><img src="${esc(image)}" alt="${esc(title)}" loading="lazy" decoding="async" fetchpriority="low" onerror="window.handleBrokenImage&&window.handleBrokenImage(this)"><div class="related-body"><span class="related-chip">Costa Blanca</span><div class="related-title">${esc(title)}</div><p class="related-meta">${esc(meta)}</p></div></a>`;
-      }).join('');
+        const meta=tr.meta||project.meta||[project.location?.city||project.city,project.location?.district||project.district].filter(Boolean).join(' · ');
+        const href=`/pl/property/?category=${category}&slug=${encodeURIComponent(project.slug)}${preview?'&preview=1':''}`;
+        return `<a class="related-card" href="${esc(href)}" hidden><img data-related-src="${esc(image)}" alt="${esc(title)}" decoding="async" fetchpriority="low"><div class="related-body"><span class="related-chip">${esc(tr.price||project.price||'')}</span><div class="related-title">${esc(title)}</div><p class="related-meta">${esc(meta)}</p></div></a>`;
+      }).filter(Boolean).join('');
     }
 
     function renderPersistentContact(data=null){
