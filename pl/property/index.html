@@ -392,15 +392,23 @@ function esc(value){return String(value ?? '').replace(/[&<>"']/g,ch=>({'&':'&am
       return slugifyShareValue(item.slug || requestedSlug || item.title || 'property');
     }
 
+    function isResalePreview(data){
+      return category === 'resale' && (
+        params.get('preview') === '1' ||
+        ['draft','inactive','archived'].includes(String(data.status || '').trim().toLowerCase())
+      );
+    }
+
     function getShareUrl(data, options={}){
-      const shareSlug = data.shareSlug || data.canonicalSlug || data.slug || requestedSlug;
+      const shareSlug = category === 'resale' ? data.slug : (data.shareSlug || data.canonicalSlug || data.slug || requestedSlug);
       const versionPart = options.cacheBust ? `?v=${Date.now()}` : '';
-      return category==='resale' ? `${SITE_ORIGIN}/pl/property/?category=resale&slug=${encodeURIComponent(data.slug)}${params.get('preview')==='1'?'&preview=1':''}` : `${SITE_ORIGIN}/pl/${category}/share/${encodeURIComponent(shareSlug)}.html${versionPart}`;
+      if(isResalePreview(data)) return `${SITE_ORIGIN}/pl/property/?category=resale&slug=${encodeURIComponent(data.slug)}&preview=1${currentLang==='pl'?'':`&lang=${encodeURIComponent(currentLang)}`}`;
+      return `${SITE_ORIGIN}/pl/${category}/share/${encodeURIComponent(shareSlug)}.html${versionPart}`;
     }
 
     function getShareImageUrl(data){
-      const shareSlug = data.shareSlug || data.canonicalSlug || data.slug || requestedSlug;
-      return category==='resale'?getImage(data):`${SITE_ORIGIN}/pl/${category}/share-images/${encodeURIComponent(shareSlug)}.jpg`;
+      const shareSlug = category === 'resale' ? data.slug : (data.shareSlug || data.canonicalSlug || data.slug || requestedSlug);
+      return isResalePreview(data) ? getImage(data) : `${SITE_ORIGIN}/pl/${category}/share-images/${encodeURIComponent(shareSlug)}.jpg`;
     }
     async function copyText(value){
       try{
@@ -1375,7 +1383,7 @@ function sectionTitle(key){
         'Oferta może być analizowana jako second home, zakup wakacyjny lub inwestycja.'
       );
 
-      return {ui,title,seoTitle,meta,price,desc,seoDescription,seoDescription2,p1,p2,paramEntries,leads,why,specs,audience,roiText,features:buildFeatureBadges(item),fullSections:buildFullSections(item),sourceLinks:buildSourceLinks(item),shareImage:getShareImageUrl(item),image:getImage(item,0),images:getImages(item),floorPlans:getFloorPlans(item).filter(p=>p && !(typeof p==='object' && p.type==='metainmo_plan_placeholder') && !JSON.stringify(p).toLowerCase().includes('direct image url was not exposed') && !JSON.stringify(p).toLowerCase().includes('plan exists on metainmo page')).filter(p=>p && !(typeof p==='object' && p.type==='metainmo_plan_placeholder') && !JSON.stringify(p).toLowerCase().includes('direct image url was not exposed') && !JSON.stringify(p).toLowerCase().includes('plan exists on metainmo page')),documents:getDocuments(item),chip:x.chip||item.chip||'Costa Blanca',slug:item.slug||requestedSlug,shareSlug:resolveShareSlug(item),href:item.href||`/pl/${category}/xml-catalog/?slug=${encodeURIComponent(item.slug||requestedSlug)}`};
+      return {status:item.status,ui,title,seoTitle,meta,price,desc,seoDescription,seoDescription2,p1,p2,paramEntries,leads,why,specs,audience,roiText,features:buildFeatureBadges(item),fullSections:buildFullSections(item),sourceLinks:buildSourceLinks(item),shareImage:getShareImageUrl(item),image:getImage(item,0),images:getImages(item),floorPlans:getFloorPlans(item).filter(p=>p && !(typeof p==='object' && p.type==='metainmo_plan_placeholder') && !JSON.stringify(p).toLowerCase().includes('direct image url was not exposed') && !JSON.stringify(p).toLowerCase().includes('plan exists on metainmo page')).filter(p=>p && !(typeof p==='object' && p.type==='metainmo_plan_placeholder') && !JSON.stringify(p).toLowerCase().includes('direct image url was not exposed') && !JSON.stringify(p).toLowerCase().includes('plan exists on metainmo page')),documents:getDocuments(item),chip:x.chip||item.chip||'Costa Blanca',slug:item.slug||requestedSlug,shareSlug:resolveShareSlug(item),href:item.href||`/pl/${category}/xml-catalog/?slug=${encodeURIComponent(item.slug||requestedSlug)}`};
     }
 
     function applyMeta(data){
