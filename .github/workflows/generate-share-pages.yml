@@ -1,3 +1,4 @@
+
 name: Generate property share pages
 
 on:
@@ -7,11 +8,18 @@ on:
       - main
     paths:
       - 'pl/new-developments/projects.json'
+      - 'pl/resale/projects.json'
+      - 'pl/new-developments/images/**'
+      - 'pl/resale/images/**'
       - 'pl/new-developments/scripts/generate-share-pages.js'
       - '.github/workflows/generate-share-pages.yml'
 
 permissions:
   contents: write
+
+concurrency:
+  group: property-share-pages
+  cancel-in-progress: false
 
 jobs:
   generate:
@@ -34,8 +42,16 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add pl/new-developments/share/
-          git add pl/new-developments/share-images/
+
+          for category in new-developments resale; do
+            for folder in share share-images; do
+              directory="pl/$category/$folder"
+              if [ -d "$directory" ]; then
+                git add -- "$directory"
+              fi
+            done
+          done
+
           if ! git diff --cached --quiet; then
             git commit -m "Update property previews"
             git push
