@@ -63,6 +63,11 @@ function locationOf(p) {
   return 'Costa Blanca';
 }
 
+function formatPrice(value) {
+  return new Intl.NumberFormat('pl-PL')
+    .format(value) + ' €';
+}
+
 function priceOf(p) {
   if (typeof p.price === 'string' && p.price.trim()) {
     return p.price;
@@ -71,7 +76,7 @@ function priceOf(p) {
   const value = p.priceValue ?? p.pricing?.price ?? p.price;
 
   if (typeof value === 'number' && value > 0) {
-    return new Intl.NumberFormat('pl-PL').format(value) + ' €';
+    return formatPrice(value);
   }
 
   return typeof value === 'string' ? value : '';
@@ -127,6 +132,36 @@ async function generateOne(p, category) {
   const location = locationOf(p);
   const image = imageOf(p);
 
+  const hot = p.hotOffer === true;
+  const negotiable = p.priceNegotiable === true;
+
+  const currentPrice = Number(
+    p.priceValue ?? p.pricing?.price
+  );
+
+  const previousPrice = Number(p.previousPrice);
+
+  const reduced =
+    hot &&
+    Number.isFinite(currentPrice) &&
+    Number.isFinite(previousPrice) &&
+    currentPrice > 0 &&
+    previousPrice > currentPrice;
+
+  const oldPrice = reduced
+    ? formatPrice(previousPrice)
+    : '';
+
+  const savings = reduced
+    ? previousPrice - currentPrice
+    : 0;
+
+  const discount = reduced
+    ? new Intl.NumberFormat('pl-PL', {
+        maximumFractionDigits: 1
+      }).format(savings / previousPrice * 100)
+    : '';
+
   const buffer = await downloadImage(image);
 
   const svg = `<svg xmlns="http://www.w3.org/2000/svg"
@@ -143,20 +178,74 @@ async function generateOne(p, category) {
     <rect width="1200" height="630" fill="url(#g)"/>
 
     <g font-family="DejaVu Sans, sans-serif">
-      <text x="60" y="75" font-size="26" fill="white">
-        COSTA BLANCA INVEST
-      </text>
 
-      <text x="60" y="440"
+      ${hot ? `
+        <rect x="40" y="35"
+          width="345" height="66"
+          rx="12" fill="#dc2626"/>
+
+        <path
+          d="M75 48 C80 62 68 64 77 73
+             C83 67 85 61 85 57
+             C101 72 96 88 82 90
+             C66 92 59 81 63 69
+             C66 61 72 57 75 48 Z"
+          fill="#ffffff"/>
+
+        <text x="110" y="78"
+          font-size="29"
+          font-weight="700"
+          fill="white">GORĄCA OFERTA</text>
+      ` : ''}
+
+      <text
+        x="${hot ? 1140 : 60}"
+        y="75"
+        text-anchor="${hot ? 'end' : 'start'}"
+        font-size="26"
+        fill="white">COSTA BLANCA INVEST</text>
+
+      <text
+        x="60"
+        y="${reduced ? 385 : 440}"
         font-size="${fontSize(title,56,22)}"
-        fill="white" font-weight="700">${esc(title)}</text>
+        fill="white"
+        font-weight="700">${esc(title)}</text>
+
+      ${reduced ? `
+        <text x="60" y="440"
+          font-size="32"
+          fill="#ffffff"
+          text-decoration="line-through">${esc(oldPrice)}</text>
+
+        <rect x="850" y="402"
+          width="290" height="54"
+          rx="10" fill="#dc2626"/>
+
+        <text x="995" y="438"
+          text-anchor="middle"
+          font-size="25"
+          font-weight="700"
+          fill="white">−${esc(discount)}%</text>
+      ` : ''}
 
       <text x="60" y="510"
         font-size="${fontSize(price,48,22)}"
-        fill="#D9B56D" font-weight="700">${esc(price)}</text>
+        fill="#D9B56D"
+        font-weight="700">${esc(price)}</text>
 
-      <text x="60" y="565"
-        font-size="28" fill="white">${esc(location)}</text>
+      ${negotiable ? `
+        <text x="60" y="550"
+          font-size="23"
+          fill="white">Cena do uzgodnienia przy szybkiej transakcji</text>
+      ` : ''}
+
+      <text
+        x="60"
+        y="${negotiable ? 590 : 565}"
+        font-size="28"
+        fill="white">${esc(location)}</text>
+
     </g>
   </svg>`;
 
@@ -185,8 +274,14 @@ async function generateOne(p, category) {
   const targetUrl =
     `${SITE}/pl/property/?category=${category}&slug=${encodeURIComponent(slug)}`;
 
+  const shareTitle = hot
+    ? `🔥 Gorąca oferta — ${title}`
+    : title;
+
   const description = [
-    price,
+    hot ? 'Gorąca oferta' : '',
+    negotiable ? `Cena do uzgodnienia: ${price}` : price,
+    reduced ? `Cena początkowa: ${oldPrice}` : '',
     location,
     p.translations?.pl?.seoDescription ||
     p.seoDescription ||
@@ -203,7 +298,7 @@ async function generateOne(p, category) {
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<title>${esc(title)}</title>
+<title>${esc(shareTitle)}</title>
 
 <meta name="description" content="${esc(description)}">
 
@@ -214,17 +309,17 @@ async function generateOne(p, category) {
 <meta property="og:locale" content="pl_PL">
 <meta property="og:site_name" content="Costa Blanca Invest">
 <meta property="og:url" content="${esc(shareUrl)}">
-<meta property="og:title" content="${esc(title)}">
+<meta property="og:title" content="${esc(shareTitle)}">
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:image" content="${esc(ogImage)}">
 <meta property="og:image:secure_url" content="${esc(ogImage)}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:type" content="image/jpeg">
-<meta property="og:image:alt" content="${esc(title)}">
+<meta property="og:image:alt" content="${esc(shareTitle)}">
 
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="${esc(title)}">
+<meta name="twitter:title" content="${esc(shareTitle)}">
 <meta name="twitter:description" content="${esc(description)}">
 <meta name="twitter:image" content="${esc(ogImage)}">
 
@@ -260,14 +355,40 @@ a{
   text-decoration:none;
   font-weight:700
 }
+.old-price{
+  color:#89949a;
+  text-decoration:line-through;
+  font-size:20px
+}
+.current-price{
+  font-size:30px;
+  font-weight:700;
+  margin:8px 0
+}
+.price-note{
+  font-size:14px;
+  color:#526773
+}
 </style>
 </head>
 
 <body>
 <main class="card">
-  <img src="${esc(ogImage)}" alt="${esc(title)}">
+  <img src="${esc(ogImage)}" alt="${esc(shareTitle)}">
   <h1>${esc(title)}</h1>
-  <p>${esc(price)}</p>
+
+  ${reduced ? `
+    <div class="old-price">${esc(oldPrice)}</div>
+  ` : ''}
+
+  <p class="${hot ? 'current-price' : ''}">${esc(price)}</p>
+
+  ${negotiable ? `
+    <p class="price-note">
+      Cena do uzgodnienia przy szybkiej transakcji
+    </p>
+  ` : ''}
+
   <a href="${esc(targetUrl)}">Otwórz ofertę</a>
 </main>
 
@@ -293,7 +414,9 @@ if (!/facebookexternalhit|Facebot|Twitterbot|LinkedInBot|WhatsApp|TelegramBot|Sl
     html
   );
 
-  console.log(`OK ${category}/${slug}: ${price}`);
+  console.log(
+    `OK ${category}/${slug}: ${price}${hot ? ' [HOT OFFER]' : ''}`
+  );
 }
 
 async function main() {
