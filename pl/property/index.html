@@ -1488,7 +1488,7 @@ function sectionTitle(key){
         <section class="hero-card${gallery ? '' : ' single-media'}">
           <div class="hero-media" data-media-src="${esc(data.image)}">
             <img id="heroImage" src="${esc(data.image)}" alt="${esc(data.title)}" fetchpriority="high" loading="eager" decoding="async" onerror="window.handleBrokenImage&&window.handleBrokenImage(this)">
-            <div class="hero-badge">${esc(data.chip)}</div>
+            <div class="hero-badge" ${item.hotOffer === true ? 'style="background:#dc2626;color:#fff;border-color:#dc2626;font-weight:800;"' : ''}>${esc(item.hotOffer === true ? ({pl:'🔥 Gorąca oferta',es:'🔥 Oferta destacada',en:'🔥 Hot offer',ru:'🔥 Горячее предложение'})[currentLang] : data.chip)}</div>
             <div class="hero-overlay" hidden>
               <div class="hero-copy">
                 <div class="hero-kicker">Costa Blanca Invest</div>
@@ -1517,7 +1517,7 @@ function sectionTitle(key){
           <div class="subtitle">${esc(data.meta)}</div>
           <button class="btn summary-share" type="button" id="sharePropertyBtn" aria-label="${esc(data.ui.share_plain)}">↗ ${esc(data.ui.share_plain)}</button>
           </div>
-          <div class="summary-price"><small>${esc(data.ui.price_box_title)}</small><div class="price">${esc(data.price)}</div><a class="btn btn-light" href="https://wa.me/${CONTACT.whatsapp}?text=${waText}" target="_blank" rel="noopener noreferrer">WhatsApp</a><a class="btn btn-main" href="#contact">${esc(data.ui.form_submit)}</a></div>
+          <div class="summary-price"><small>${esc(data.ui.price_box_title)}</small><div class="price">${esc(data.price)}</div>${item.priceNegotiable === true ? `<div style="color:#dc2626;font-size:13px;font-weight:600;margin:4px 0 10px;">${esc(({pl:'Cena do uzgodnienia',es:'Precio sujeto a acuerdo',en:'Price subject to agreement',ru:'Цена подлежит согласованию'})[currentLang])}</div>` : ''}<a class="btn btn-light" href="https://wa.me/${CONTACT.whatsapp}?text=${waText}" target="_blank" rel="noopener noreferrer">WhatsApp</a><a class="btn btn-main" href="#contact">${esc(data.ui.form_submit)}</a></div>
         </div>
         <div class="share-block">
           <div class="share-actions">
