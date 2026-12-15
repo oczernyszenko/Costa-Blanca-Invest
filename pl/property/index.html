@@ -39,6 +39,13 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="/assets/css/property.css">
+<style>
+.hot-property-badge{position:absolute;top:14px;left:14px;z-index:5;background:#dc2626;color:#fff;padding:9px 16px;border-radius:999px;font-size:clamp(12px,1.5vw,16px);font-weight:800;line-height:1.4;pointer-events:none;box-shadow:0 4px 14px #0003}
+.summary-price .offer-old-price,.summary-price .offer-saving,.summary-price .offer-condition{flex:0 0 100%;width:100%;text-align:left;line-height:1.4}
+.offer-old-price{color:#c5d0d5;text-decoration:line-through;font-size:20px}
+.offer-saving{color:#ff9292;font-size:18px;font-weight:800}
+.offer-condition{color:#e1e9ed;font-size:13px;margin-bottom:8px}
+</style>
 </head>
 <body>
 
@@ -1488,7 +1495,7 @@ function sectionTitle(key){
         <section class="hero-card${gallery ? '' : ' single-media'}">
           <div class="hero-media" data-media-src="${esc(data.image)}">
             <img id="heroImage" src="${esc(data.image)}" alt="${esc(data.title)}" fetchpriority="high" loading="eager" decoding="async" onerror="window.handleBrokenImage&&window.handleBrokenImage(this)">
-            <div class="hero-badge" ${item.hotOffer === true ? 'style="background:#dc2626;color:#fff;border-color:#dc2626;font-weight:800;"' : ''}>${esc(item.hotOffer === true ? ({pl:'🔥 Gorąca oferta',es:'🔥 Oferta destacada',en:'🔥 Hot offer',ru:'🔥 Горячее предложение'})[currentLang] : data.chip)}</div>
+            ${item.hotOffer === true ? `<div class="hot-property-badge">${esc(({pl:'🔥 Gorąca oferta',es:'🔥 Oferta destacada',en:'🔥 Hot offer',ru:'🔥 Горячее предложение'})[currentLang])}</div>` : `<div class="hero-badge">${esc(data.chip)}</div>`}
             <div class="hero-overlay" hidden>
               <div class="hero-copy">
                 <div class="hero-kicker">Costa Blanca Invest</div>
@@ -1517,7 +1524,12 @@ function sectionTitle(key){
           <div class="subtitle">${esc(data.meta)}</div>
           <button class="btn summary-share" type="button" id="sharePropertyBtn" aria-label="${esc(data.ui.share_plain)}">↗ ${esc(data.ui.share_plain)}</button>
           </div>
-          <div class="summary-price"><small>${esc(data.ui.price_box_title)}</small><div class="price">${esc(data.price)}</div>${item.priceNegotiable === true ? `<div style="color:#dc2626;font-size:13px;font-weight:600;margin:4px 0 10px;">${esc(({pl:'Cena do uzgodnienia',es:'Precio sujeto a acuerdo',en:'Price subject to agreement',ru:'Цена подлежит согласованию'})[currentLang])}</div>` : ''}<a class="btn btn-light" href="https://wa.me/${CONTACT.whatsapp}?text=${waText}" target="_blank" rel="noopener noreferrer">WhatsApp</a><a class="btn btn-main" href="#contact">${esc(data.ui.form_submit)}</a></div>
+          <div class="summary-price"><small>${esc(data.ui.price_box_title)}</small>
+            ${Number(item.previousPrice)>Number(item.priceValue) && Number(item.priceValue)>0 ? `<div class="offer-old-price">${Number(item.previousPrice).toLocaleString(currentLang==='en'?'en-IE':currentLang)} €</div>` : ''}
+            <div class="price">${esc(data.price)}</div>
+            ${Number(item.previousPrice)>Number(item.priceValue) && Number(item.priceValue)>0 ? `<div class="offer-saving">−${(Number(item.previousPrice)-Number(item.priceValue)).toLocaleString(currentLang==='en'?'en-IE':currentLang)} € (−${((Number(item.previousPrice)-Number(item.priceValue))/Number(item.previousPrice)*100).toLocaleString(currentLang==='en'?'en-IE':currentLang,{maximumFractionDigits:1})}%)</div>` : ''}
+            ${item.priceNegotiable === true ? `<div class="offer-condition">${esc(({pl:'Cena możliwa do uzgodnienia przy szybkiej transakcji',es:'Precio sujeto a acuerdo para una operación rápida',en:'Price subject to agreement for a quick sale',ru:'Цена возможна при согласовании быстрой сделки'})[currentLang])}</div>` : ''}
+            <a class="btn btn-light" href="https://wa.me/${CONTACT.whatsapp}?text=${waText}" target="_blank" rel="noopener noreferrer">WhatsApp</a><a class="btn btn-main" href="#contact">${esc(data.ui.form_submit)}</a></div>
         </div>
         <div class="share-block">
           <div class="share-actions">
