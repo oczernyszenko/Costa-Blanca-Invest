@@ -6559,5 +6559,2062 @@
   },
   "seaView": true
 }
+,
+{
+  "id": "6-10-006",
+  "objectCode": "6-10-006",
+  "publicCode": "6-10-006",
+  "slug": "6-10-006",
+  "category": "resale",
+  "status": "draft",
+  "title": "Apartament z panoramicznym widokiem na morze w La Zenia",
+  "price": "215 000 €",
+  "priceValue": 215000,
+  "filterLocation": "orihuela-costa",
+  "image": "/pl/resale/images/6-10-006/1.jpg",
+  "images": [
+    "/pl/resale/images/6-10-006/1.jpg",
+    "/pl/resale/images/6-10-006/2.jpg",
+    "/pl/resale/images/6-10-006/3.jpg",
+    "/pl/resale/images/6-10-006/4.jpg",
+    "/pl/resale/images/6-10-006/5.jpg",
+    "/pl/resale/images/6-10-006/6.jpg",
+    "/pl/resale/images/6-10-006/7.jpg",
+    "/pl/resale/images/6-10-006/8.jpg",
+    "/pl/resale/images/6-10-006/9.jpg",
+    "/pl/resale/images/6-10-006/10.jpg"
+  ],
+  "desc": "Jasne mieszkanie o powierzchni 75 m² na czwartym piętrze budynku z dwiema windami.",
+  "translations": {
+    "pl": {
+      "title": "Apartament z panoramicznym widokiem na morze w La Zenia",
+      "pageDescription": "Jasne mieszkanie o powierzchni 75 m² na czwartym piętrze budynku z dwiema windami. Dwie sypialnie, łazienka, osobna kuchnia z jadalnią oraz przestronny taras z panoramicznym widokiem na morze. Klimatyzacja z funkcją grzania i chłodzenia, częściowe umeblowanie. W kompleksie znajduje się nowoczesny basen ze słoną wodą. Plaża La Zenia jest oddalona o 500 m, a Zenia Boulevard i pola golfowe o kilka minut jazdy samochodem.",
+      "desc": "Jasne mieszkanie o powierzchni 75 m² na czwartym piętrze budynku z dwiema windami.",
+      "shortIntro": "Jasne mieszkanie o powierzchni 75 m² na czwartym piętrze budynku z dwiema windami.",
+      "seoTitle": "Apartament z panoramicznym widokiem na morze w La Zenia | Costa Blanca Invest",
+      "seoDescription": "Jasne mieszkanie o powierzchni 75 m² na czwartym piętrze budynku z dwiema windami. Dwie sypialnie, łazienka, osobna kuchnia z jadalnią oraz przestronny…",
+      "metaDescription": "Jasne mieszkanie o powierzchni 75 m² na czwartym piętrze budynku z dwiema windami. Dwie sypialnie, łazienka, osobna kuchnia z jadalnią oraz przestronny…",
+      "h1": "Apartament z panoramicznym widokiem na morze w La Zenia",
+      "keywords": [
+        "Apartament z panoramicznym widokiem na morze w La Zenia",
+        "Orihuela Costa",
+        "La Zenia",
+        "nieruchomości z rynku wtórnego"
+      ]
+    },
+    "es": {
+      "title": "Apartamento con vistas panorámicas al mar en La Zenia",
+      "pageDescription": "Vivienda luminosa de 75 m² en cuarta planta de un edificio con dos ascensores. Dos dormitorios, un baño, cocina independiente con comedor y amplia terraza con vistas panorámicas al mar. Aire acondicionado frío/calor y mobiliario parcial. La urbanización cuenta con una moderna piscina de agua salada. Playa de La Zenia a 500 m; Zenia Boulevard y campos de golf a pocos minutos en coche.",
+      "desc": "Vivienda luminosa de 75 m² en cuarta planta de un edificio con dos ascensores.",
+      "shortIntro": "Vivienda luminosa de 75 m² en cuarta planta de un edificio con dos ascensores.",
+      "seoTitle": "Apartamento con vistas panorámicas al mar en La Zenia | Costa Blanca Invest",
+      "seoDescription": "Vivienda luminosa de 75 m² en cuarta planta de un edificio con dos ascensores. Dos dormitorios, un baño, cocina independiente con comedor y amplia…",
+      "metaDescription": "Vivienda luminosa de 75 m² en cuarta planta de un edificio con dos ascensores. Dos dormitorios, un baño, cocina independiente con comedor y amplia…",
+      "h1": "Apartamento con vistas panorámicas al mar en La Zenia",
+      "keywords": [
+        "Apartamento con vistas panorámicas al mar en La Zenia",
+        "Orihuela Costa",
+        "La Zenia",
+        "vivienda de segunda mano"
+      ]
+    },
+    "en": {
+      "title": "Apartment with panoramic sea views in La Zenia",
+      "pageDescription": "Bright 75 m² apartment on the fourth floor of a building with two lifts. Two bedrooms, one bathroom, a separate kitchen with dining area and a spacious terrace with panoramic sea views. Hot/cold air conditioning and partial furnishings. The complex has a modern saltwater swimming pool. La Zenia beach is 500 m away, with Zenia Boulevard and golf courses a short drive away.",
+      "desc": "Bright 75 m² apartment on the fourth floor of a building with two lifts.",
+      "shortIntro": "Bright 75 m² apartment on the fourth floor of a building with two lifts.",
+      "seoTitle": "Apartment with panoramic sea views in La Zenia | Costa Blanca Invest",
+      "seoDescription": "Bright 75 m² apartment on the fourth floor of a building with two lifts. Two bedrooms, one bathroom, a separate kitchen with dining area and a spacious…",
+      "metaDescription": "Bright 75 m² apartment on the fourth floor of a building with two lifts. Two bedrooms, one bathroom, a separate kitchen with dining area and a spacious…",
+      "h1": "Apartment with panoramic sea views in La Zenia",
+      "keywords": [
+        "Apartment with panoramic sea views in La Zenia",
+        "Orihuela Costa",
+        "La Zenia",
+        "resale property"
+      ]
+    },
+    "ru": {
+      "title": "Квартира с панорамным видом на море в La Zenia",
+      "pageDescription": "Светлая квартира 75 м² на четвёртом этаже дома с двумя лифтами. Две спальни, ванная комната, отдельная кухня со столовой зоной и просторная терраса с панорамным видом на море. Кондиционер с охлаждением и обогревом, частичная меблировка. В комплексе современный бассейн с солёной водой. До пляжа La Zenia 500 м, до Zenia Boulevard и гольф-полей несколько минут на автомобиле.",
+      "desc": "Светлая квартира 75 м² на четвёртом этаже дома с двумя лифтами.",
+      "shortIntro": "Светлая квартира 75 м² на четвёртом этаже дома с двумя лифтами.",
+      "seoTitle": "Квартира с панорамным видом на море в La Zenia | Costa Blanca Invest",
+      "seoDescription": "Светлая квартира 75 м² на четвёртом этаже дома с двумя лифтами. Две спальни, ванная комната, отдельная кухня со столовой зоной и просторная терраса с…",
+      "metaDescription": "Светлая квартира 75 м² на четвёртом этаже дома с двумя лифтами. Две спальни, ванная комната, отдельная кухня со столовой зоной и просторная терраса с…",
+      "h1": "Квартира с панорамным видом на море в La Zenia",
+      "keywords": [
+        "Квартира с панорамным видом на море в La Zenia",
+        "Orihuela Costa",
+        "La Zenia",
+        "вторичная недвижимость"
+      ]
+    },
+    "uk": {
+      "title": "Квартира з панорамним видом на море в La Zenia",
+      "pageDescription": "Світла квартира 75 м² на четвертому поверсі будинку з двома ліфтами. Дві спальні, ванна кімната, окрема кухня з обідньою зоною та простора тераса з панорамним видом на море. Кондиціонер з охолодженням та обігрівом, часткове меблювання. У комплексі сучасний басейн із солоною водою. До пляжу La Zenia 500 м, до Zenia Boulevard і полів для гольфу кілька хвилин автомобілем.",
+      "desc": "Світла квартира 75 м² на четвертому поверсі будинку з двома ліфтами.",
+      "shortIntro": "Світла квартира 75 м² на четвертому поверсі будинку з двома ліфтами.",
+      "seoTitle": "Квартира з панорамним видом на море в La Zenia | Costa Blanca Invest",
+      "seoDescription": "Світла квартира 75 м² на четвертому поверсі будинку з двома ліфтами. Дві спальні, ванна кімната, окрема кухня з обідньою зоною та простора тераса з…",
+      "metaDescription": "Світла квартира 75 м² на четвертому поверсі будинку з двома ліфтами. Дві спальні, ванна кімната, окрема кухня з обідньою зоною та простора тераса з…",
+      "h1": "Квартира з панорамним видом на море в La Zenia",
+      "keywords": [
+        "Квартира з панорамним видом на море в La Zenia",
+        "Orihuela Costa",
+        "La Zenia",
+        "вторинна нерухомість"
+      ]
+    }
+  },
+  "location": {
+    "city": "Orihuela Costa",
+    "country": "Spain",
+    "district": "La Zenia"
+  },
+  "pricing": {
+    "price": 215000,
+    "currency": "EUR"
+  },
+  "specs": {
+    "builtArea": 75,
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "floor": 4,
+    "lift": true,
+    "pool": true,
+    "seaDistance": 500,
+    "seaView": true,
+    "airConditioning": true,
+    "terrace": true
+  },
+  "dataQuality": {
+    "availabilityVerified": false,
+    "photoRightsVerified": true
+  },
+  "canonicalSlug": "6-10-006",
+  "shareSlug": "6-10-006",
+  "publishedAt": "2026-10-06T10:57:19",
+  "addedAt": "2026-12-16",
+  "updatedAt": "2026-12-16",
+  "market": "resale",
+  "propertyType": "apartment",
+  "city": "Orihuela Costa",
+  "district": "La Zenia",
+  "builtArea": 75,
+  "bedrooms": 2,
+  "bathrooms": 1,
+  "previousPrice": null,
+  "priceReduction": null,
+  "priceReductionPercent": null,
+  "href": "/pl/property/?category=resale&slug=6-10-006",
+  "shortIntro": "Jasne mieszkanie o powierzchni 75 m² na czwartym piętrze budynku z dwiema windami.",
+  "seoTitle": "Apartament z panoramicznym widokiem na morze w La Zenia | Costa Blanca Invest",
+  "seoDescription": "Jasne mieszkanie o powierzchni 75 m² na czwartym piętrze budynku z dwiema windami. Dwie sypialnie, łazienka, osobna kuchnia z jadalnią oraz przestronny…",
+  "seoDescriptionMultilang": {
+    "pl": "Jasne mieszkanie o powierzchni 75 m² na czwartym piętrze budynku z dwiema windami. Dwie sypialnie, łazienka, osobna kuchnia z jadalnią oraz przestronny…",
+    "es": "Vivienda luminosa de 75 m² en cuarta planta de un edificio con dos ascensores. Dos dormitorios, un baño, cocina independiente con comedor y amplia…",
+    "en": "Bright 75 m² apartment on the fourth floor of a building with two lifts. Two bedrooms, one bathroom, a separate kitchen with dining area and a spacious…",
+    "ru": "Светлая квартира 75 м² на четвёртом этаже дома с двумя лифтами. Две спальни, ванная комната, отдельная кухня со столовой зоной и просторная терраса с…",
+    "uk": "Світла квартира 75 м² на четвертому поверсі будинку з двома ліфтами. Дві спальні, ванна кімната, окрема кухня з обідньою зоною та простора тераса з…"
+  },
+  "shortIntroMultilang": {
+    "pl": "Jasne mieszkanie o powierzchni 75 m² na czwartym piętrze budynku z dwiema windami.",
+    "es": "Vivienda luminosa de 75 m² en cuarta planta de un edificio con dos ascensores.",
+    "en": "Bright 75 m² apartment on the fourth floor of a building with two lifts.",
+    "ru": "Светлая квартира 75 м² на четвёртом этаже дома с двумя лифтами.",
+    "uk": "Світла квартира 75 м² на четвертому поверсі будинку з двома ліфтами."
+  },
+  "keywords": [
+    "Apartament z panoramicznym widokiem na morze w La Zenia",
+    "Orihuela Costa",
+    "La Zenia",
+    "nieruchomości z rynku wtórnego"
+  ],
+  "media": {
+    "mainImage": "/pl/resale/images/6-10-006/1.jpg",
+    "images": [
+      "/pl/resale/images/6-10-006/1.jpg",
+      "/pl/resale/images/6-10-006/2.jpg",
+      "/pl/resale/images/6-10-006/3.jpg",
+      "/pl/resale/images/6-10-006/4.jpg",
+      "/pl/resale/images/6-10-006/5.jpg",
+      "/pl/resale/images/6-10-006/6.jpg",
+      "/pl/resale/images/6-10-006/7.jpg",
+      "/pl/resale/images/6-10-006/8.jpg",
+      "/pl/resale/images/6-10-006/9.jpg",
+      "/pl/resale/images/6-10-006/10.jpg"
+    ]
+  },
+  "floor": 4,
+  "lift": true,
+  "pool": true,
+  "seaDistance": 500,
+  "seaView": true,
+  "airConditioning": true,
+  "terrace": true,
+  "source": {
+    "channel": "Telegram",
+    "lot": 134,
+    "messageId": "message421",
+    "photoFiles": [
+      "photos/photo_421_0.jpg",
+      "photos/photo_422_0.jpg",
+      "photos/photo_423_0.jpg",
+      "photos/photo_424_0.jpg",
+      "photos/photo_425_0.jpg",
+      "photos/photo_426_0.jpg",
+      "photos/photo_427_0.jpg",
+      "photos/photo_428_0.jpg",
+      "photos/photo_429_0.jpg",
+      "photos/photo_430_0.jpg"
+    ]
+  }
+},
+{
+  "id": "6-10-007",
+  "objectCode": "6-10-007",
+  "publicCode": "6-10-007",
+  "slug": "6-10-007",
+  "category": "resale",
+  "status": "draft",
+  "title": "Wolnostojąca willa z ogrodem i solarium w Villamartín",
+  "price": "299 950 €",
+  "priceValue": 299950,
+  "filterLocation": "orihuela-costa",
+  "image": "/pl/resale/images/6-10-007/1.jpg",
+  "images": [
+    "/pl/resale/images/6-10-007/1.jpg",
+    "/pl/resale/images/6-10-007/2.jpg",
+    "/pl/resale/images/6-10-007/3.jpg",
+    "/pl/resale/images/6-10-007/4.jpg",
+    "/pl/resale/images/6-10-007/5.jpg",
+    "/pl/resale/images/6-10-007/6.jpg",
+    "/pl/resale/images/6-10-007/7.jpg",
+    "/pl/resale/images/6-10-007/8.jpg",
+    "/pl/resale/images/6-10-007/9.jpg",
+    "/pl/resale/images/6-10-007/10.jpg"
+  ],
+  "desc": "Willa 120 m² na trzech poziomach, na własnej działce 250 m².",
+  "translations": {
+    "pl": {
+      "title": "Wolnostojąca willa z ogrodem i solarium w Villamartín",
+      "pageDescription": "Willa 120 m² na trzech poziomach, na własnej działce 250 m². Trzy sypialnie, dwie łazienki, taras 36 m² oraz solarium 10 m² z panoramicznym widokiem na morze. Prywatny garaż, dodatkowe miejsce parkingowe na działce, ogród, klimatyzacja i pełne umeblowanie. Plaża około 15 minut samochodem, sklepy 10 minut, lotnisko 40 minut.",
+      "desc": "Willa 120 m² na trzech poziomach, na własnej działce 250 m².",
+      "shortIntro": "Willa 120 m² na trzech poziomach, na własnej działce 250 m².",
+      "seoTitle": "Wolnostojąca willa z ogrodem i solarium w Villamartín | Costa Blanca Invest",
+      "seoDescription": "Willa 120 m² na trzech poziomach, na własnej działce 250 m². Trzy sypialnie, dwie łazienki, taras 36 m² oraz solarium 10 m² z panoramicznym widokiem na…",
+      "metaDescription": "Willa 120 m² na trzech poziomach, na własnej działce 250 m². Trzy sypialnie, dwie łazienki, taras 36 m² oraz solarium 10 m² z panoramicznym widokiem na…",
+      "h1": "Wolnostojąca willa z ogrodem i solarium w Villamartín",
+      "keywords": [
+        "Wolnostojąca willa z ogrodem i solarium w Villamartín",
+        "Orihuela Costa",
+        "Villamartín",
+        "nieruchomości z rynku wtórnego"
+      ]
+    },
+    "es": {
+      "title": "Chalet independiente con jardín y solárium en Villamartín",
+      "pageDescription": "Chalet de 120 m² distribuido en tres niveles sobre parcela privada de 250 m². Tres dormitorios, dos baños, terraza de 36 m² y solárium de 10 m² con vistas panorámicas al mar. Garaje privado, aparcamiento en parcela, jardín, aire acondicionado y mobiliario completo. Playa a unos 15 minutos en coche, comercios a 10 y aeropuerto a 40 minutos.",
+      "desc": "Chalet de 120 m² distribuido en tres niveles sobre parcela privada de 250 m².",
+      "shortIntro": "Chalet de 120 m² distribuido en tres niveles sobre parcela privada de 250 m².",
+      "seoTitle": "Chalet independiente con jardín y solárium en Villamartín | Costa Blanca Invest",
+      "seoDescription": "Chalet de 120 m² distribuido en tres niveles sobre parcela privada de 250 m². Tres dormitorios, dos baños, terraza de 36 m² y solárium de 10 m² con…",
+      "metaDescription": "Chalet de 120 m² distribuido en tres niveles sobre parcela privada de 250 m². Tres dormitorios, dos baños, terraza de 36 m² y solárium de 10 m² con…",
+      "h1": "Chalet independiente con jardín y solárium en Villamartín",
+      "keywords": [
+        "Chalet independiente con jardín y solárium en Villamartín",
+        "Orihuela Costa",
+        "Villamartín",
+        "vivienda de segunda mano"
+      ]
+    },
+    "en": {
+      "title": "Detached villa with garden and rooftop solarium in Villamartín",
+      "pageDescription": "A 120 m² villa arranged over three levels on a private 250 m² plot. Three bedrooms, two bathrooms, a 36 m² terrace and a 10 m² solarium with panoramic sea views. Private garage, off-road parking, garden, air conditioning and full furnishings. Beach about 15 minutes by car, shops 10 minutes and airport 40 minutes.",
+      "desc": "A 120 m² villa arranged over three levels on a private 250 m² plot.",
+      "shortIntro": "A 120 m² villa arranged over three levels on a private 250 m² plot.",
+      "seoTitle": "Detached villa with garden and rooftop solarium in Villamartín | Costa Blanca Invest",
+      "seoDescription": "A 120 m² villa arranged over three levels on a private 250 m² plot. Three bedrooms, two bathrooms, a 36 m² terrace and a 10 m² solarium with panoramic…",
+      "metaDescription": "A 120 m² villa arranged over three levels on a private 250 m² plot. Three bedrooms, two bathrooms, a 36 m² terrace and a 10 m² solarium with panoramic…",
+      "h1": "Detached villa with garden and rooftop solarium in Villamartín",
+      "keywords": [
+        "Detached villa with garden and rooftop solarium in Villamartín",
+        "Orihuela Costa",
+        "Villamartín",
+        "resale property"
+      ]
+    },
+    "ru": {
+      "title": "Отдельная вилла с садом и солярием в Villamartín",
+      "pageDescription": "Вилла 120 м² на трёх уровнях с собственным участком 250 м². Три спальни, два санузла, терраса 36 м² и солярий 10 м² с панорамным видом на море. Частный гараж, парковка на участке, сад, кондиционер и полная меблировка. До пляжа около 15 минут на автомобиле, до магазинов 10 минут, до аэропорта 40 минут.",
+      "desc": "Вилла 120 м² на трёх уровнях с собственным участком 250 м².",
+      "shortIntro": "Вилла 120 м² на трёх уровнях с собственным участком 250 м².",
+      "seoTitle": "Отдельная вилла с садом и солярием в Villamartín | Costa Blanca Invest",
+      "seoDescription": "Вилла 120 м² на трёх уровнях с собственным участком 250 м². Три спальни, два санузла, терраса 36 м² и солярий 10 м² с панорамным видом на море. Частный…",
+      "metaDescription": "Вилла 120 м² на трёх уровнях с собственным участком 250 м². Три спальни, два санузла, терраса 36 м² и солярий 10 м² с панорамным видом на море. Частный…",
+      "h1": "Отдельная вилла с садом и солярием в Villamartín",
+      "keywords": [
+        "Отдельная вилла с садом и солярием в Villamartín",
+        "Orihuela Costa",
+        "Villamartín",
+        "вторичная недвижимость"
+      ]
+    },
+    "uk": {
+      "title": "Окрема вілла із садом та солярієм у Villamartín",
+      "pageDescription": "Вілла 120 м² на трьох рівнях із власною ділянкою 250 м². Три спальні, два санвузли, тераса 36 м² і солярій 10 м² з панорамним видом на море. Приватний гараж, паркування на ділянці, сад, кондиціонер і повне меблювання. До пляжу близько 15 хвилин автомобілем, до магазинів 10 хвилин, до аеропорту 40 хвилин.",
+      "desc": "Вілла 120 м² на трьох рівнях із власною ділянкою 250 м².",
+      "shortIntro": "Вілла 120 м² на трьох рівнях із власною ділянкою 250 м².",
+      "seoTitle": "Окрема вілла із садом та солярієм у Villamartín | Costa Blanca Invest",
+      "seoDescription": "Вілла 120 м² на трьох рівнях із власною ділянкою 250 м². Три спальні, два санвузли, тераса 36 м² і солярій 10 м² з панорамним видом на море. Приватний…",
+      "metaDescription": "Вілла 120 м² на трьох рівнях із власною ділянкою 250 м². Три спальні, два санвузли, тераса 36 м² і солярій 10 м² з панорамним видом на море. Приватний…",
+      "h1": "Окрема вілла із садом та солярієм у Villamartín",
+      "keywords": [
+        "Окрема вілла із садом та солярієм у Villamartín",
+        "Orihuela Costa",
+        "Villamartín",
+        "вторинна нерухомість"
+      ]
+    }
+  },
+  "location": {
+    "city": "Orihuela Costa",
+    "country": "Spain",
+    "district": "Villamartín"
+  },
+  "pricing": {
+    "price": 299950,
+    "currency": "EUR"
+  },
+  "specs": {
+    "builtArea": 120,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "plotArea": 250,
+    "solariumArea": 10,
+    "terraceArea": 36,
+    "garage": true,
+    "parking": true,
+    "airConditioning": true,
+    "furnished": true,
+    "seaView": true
+  },
+  "dataQuality": {
+    "availabilityVerified": false,
+    "photoRightsVerified": true
+  },
+  "canonicalSlug": "6-10-007",
+  "shareSlug": "6-10-007",
+  "publishedAt": "2026-10-06T12:44:06",
+  "addedAt": "2026-12-16",
+  "updatedAt": "2026-12-16",
+  "market": "resale",
+  "propertyType": "villa",
+  "city": "Orihuela Costa",
+  "district": "Villamartín",
+  "builtArea": 120,
+  "bedrooms": 3,
+  "bathrooms": 2,
+  "previousPrice": null,
+  "priceReduction": null,
+  "priceReductionPercent": null,
+  "href": "/pl/property/?category=resale&slug=6-10-007",
+  "shortIntro": "Willa 120 m² na trzech poziomach, na własnej działce 250 m².",
+  "seoTitle": "Wolnostojąca willa z ogrodem i solarium w Villamartín | Costa Blanca Invest",
+  "seoDescription": "Willa 120 m² na trzech poziomach, na własnej działce 250 m². Trzy sypialnie, dwie łazienki, taras 36 m² oraz solarium 10 m² z panoramicznym widokiem na…",
+  "seoDescriptionMultilang": {
+    "pl": "Willa 120 m² na trzech poziomach, na własnej działce 250 m². Trzy sypialnie, dwie łazienki, taras 36 m² oraz solarium 10 m² z panoramicznym widokiem na…",
+    "es": "Chalet de 120 m² distribuido en tres niveles sobre parcela privada de 250 m². Tres dormitorios, dos baños, terraza de 36 m² y solárium de 10 m² con…",
+    "en": "A 120 m² villa arranged over three levels on a private 250 m² plot. Three bedrooms, two bathrooms, a 36 m² terrace and a 10 m² solarium with panoramic…",
+    "ru": "Вилла 120 м² на трёх уровнях с собственным участком 250 м². Три спальни, два санузла, терраса 36 м² и солярий 10 м² с панорамным видом на море. Частный…",
+    "uk": "Вілла 120 м² на трьох рівнях із власною ділянкою 250 м². Три спальні, два санвузли, тераса 36 м² і солярій 10 м² з панорамним видом на море. Приватний…"
+  },
+  "shortIntroMultilang": {
+    "pl": "Willa 120 m² na trzech poziomach, na własnej działce 250 m².",
+    "es": "Chalet de 120 m² distribuido en tres niveles sobre parcela privada de 250 m².",
+    "en": "A 120 m² villa arranged over three levels on a private 250 m² plot.",
+    "ru": "Вилла 120 м² на трёх уровнях с собственным участком 250 м².",
+    "uk": "Вілла 120 м² на трьох рівнях із власною ділянкою 250 м²."
+  },
+  "keywords": [
+    "Wolnostojąca willa z ogrodem i solarium w Villamartín",
+    "Orihuela Costa",
+    "Villamartín",
+    "nieruchomości z rynku wtórnego"
+  ],
+  "media": {
+    "mainImage": "/pl/resale/images/6-10-007/1.jpg",
+    "images": [
+      "/pl/resale/images/6-10-007/1.jpg",
+      "/pl/resale/images/6-10-007/2.jpg",
+      "/pl/resale/images/6-10-007/3.jpg",
+      "/pl/resale/images/6-10-007/4.jpg",
+      "/pl/resale/images/6-10-007/5.jpg",
+      "/pl/resale/images/6-10-007/6.jpg",
+      "/pl/resale/images/6-10-007/7.jpg",
+      "/pl/resale/images/6-10-007/8.jpg",
+      "/pl/resale/images/6-10-007/9.jpg",
+      "/pl/resale/images/6-10-007/10.jpg"
+    ]
+  },
+  "plotArea": 250,
+  "solariumArea": 10,
+  "terraceArea": 36,
+  "garage": true,
+  "parking": true,
+  "airConditioning": true,
+  "furnished": true,
+  "seaView": true,
+  "source": {
+    "channel": "Telegram",
+    "lot": 135,
+    "messageId": "message431",
+    "photoFiles": [
+      "photos/photo_431_0.jpg",
+      "photos/photo_432_0.jpg",
+      "photos/photo_433_0.jpg",
+      "photos/photo_434_0.jpg",
+      "photos/photo_435_0.jpg",
+      "photos/photo_436_0.jpg",
+      "photos/photo_437_0.jpg",
+      "photos/photo_438_0.jpg",
+      "photos/photo_439_0.jpg",
+      "photos/photo_440_0.jpg"
+    ]
+  }
+},
+{
+  "id": "6-10-008",
+  "objectCode": "6-10-008",
+  "publicCode": "6-10-008",
+  "slug": "6-10-008",
+  "category": "resale",
+  "status": "draft",
+  "title": "Apartament w pierwszej linii Playa del Cura z tarasem 16 m²",
+  "price": "260 000 €",
+  "priceValue": 260000,
+  "filterLocation": "torrevieja",
+  "image": "/pl/resale/images/6-10-008/1.jpg",
+  "images": [
+    "/pl/resale/images/6-10-008/1.jpg",
+    "/pl/resale/images/6-10-008/2.jpg",
+    "/pl/resale/images/6-10-008/3.jpg",
+    "/pl/resale/images/6-10-008/4.jpg",
+    "/pl/resale/images/6-10-008/5.jpg",
+    "/pl/resale/images/6-10-008/6.jpg",
+    "/pl/resale/images/6-10-008/7.jpg",
+    "/pl/resale/images/6-10-008/8.jpg",
+    "/pl/resale/images/6-10-008/9.jpg",
+    "/pl/resale/images/6-10-008/10.jpg"
+  ],
+  "desc": "Nad samym morzem w Torrevieja: mieszkanie 90 m² z trzema sypialniami i łazienką.",
+  "translations": {
+    "pl": {
+      "title": "Apartament w pierwszej linii Playa del Cura z tarasem 16 m²",
+      "pageDescription": "Nad samym morzem w Torrevieja: mieszkanie 90 m² z trzema sypialniami i łazienką. Duży, słoneczny taras 16 m² oferuje panoramiczny widok na morze i promenadę. Bezpośredni dostęp do plaży oraz wspólny parking. Atrakcyjna propozycja dla osób ceniących codzienny kontakt z morzem.",
+      "desc": "Nad samym morzem w Torrevieja: mieszkanie 90 m² z trzema sypialniami i łazienką.",
+      "shortIntro": "Nad samym morzem w Torrevieja: mieszkanie 90 m² z trzema sypialniami i łazienką.",
+      "seoTitle": "Apartament w pierwszej linii Playa del Cura z tarasem 16 m² | Costa Blanca Invest",
+      "seoDescription": "Nad samym morzem w Torrevieja: mieszkanie 90 m² z trzema sypialniami i łazienką. Duży, słoneczny taras 16 m² oferuje panoramiczny widok na morze i…",
+      "metaDescription": "Nad samym morzem w Torrevieja: mieszkanie 90 m² z trzema sypialniami i łazienką. Duży, słoneczny taras 16 m² oferuje panoramiczny widok na morze i…",
+      "h1": "Apartament w pierwszej linii Playa del Cura z tarasem 16 m²",
+      "keywords": [
+        "Apartament w pierwszej linii Playa del Cura z tarasem 16 m²",
+        "Torrevieja",
+        "Playa del Cura",
+        "nieruchomości z rynku wtórnego"
+      ]
+    },
+    "es": {
+      "title": "Apartamento en primera línea de Playa del Cura con terraza de 16 m²",
+      "pageDescription": "Junto al mar en Torrevieja: vivienda de 90 m² con tres dormitorios y un baño. Amplia terraza soleada de 16 m² con vistas panorámicas al mar y al paseo marítimo. Acceso directo a la playa y aparcamiento comunitario. Una opción atractiva para disfrutar del litoral a diario.",
+      "desc": "Junto al mar en Torrevieja: vivienda de 90 m² con tres dormitorios y un baño.",
+      "shortIntro": "Junto al mar en Torrevieja: vivienda de 90 m² con tres dormitorios y un baño.",
+      "seoTitle": "Apartamento en primera línea de Playa del Cura con terraza de 16 m² | Costa Blanca Invest",
+      "seoDescription": "Junto al mar en Torrevieja: vivienda de 90 m² con tres dormitorios y un baño. Amplia terraza soleada de 16 m² con vistas panorámicas al mar y al paseo…",
+      "metaDescription": "Junto al mar en Torrevieja: vivienda de 90 m² con tres dormitorios y un baño. Amplia terraza soleada de 16 m² con vistas panorámicas al mar y al paseo…",
+      "h1": "Apartamento en primera línea de Playa del Cura con terraza de 16 m²",
+      "keywords": [
+        "Apartamento en primera línea de Playa del Cura con terraza de 16 m²",
+        "Torrevieja",
+        "Playa del Cura",
+        "vivienda de segunda mano"
+      ]
+    },
+    "en": {
+      "title": "Frontline Playa del Cura apartment with 16 m² terrace",
+      "pageDescription": "Right beside the sea in Torrevieja: a 90 m² apartment with three bedrooms and one bathroom. A large sunny 16 m² terrace enjoys panoramic views of the sea and promenade. Direct beach access and communal parking. An appealing choice for everyday coastal living.",
+      "desc": "Right beside the sea in Torrevieja: a 90 m² apartment with three bedrooms and one bathroom.",
+      "shortIntro": "Right beside the sea in Torrevieja: a 90 m² apartment with three bedrooms and one bathroom.",
+      "seoTitle": "Frontline Playa del Cura apartment with 16 m² terrace | Costa Blanca Invest",
+      "seoDescription": "Right beside the sea in Torrevieja: a 90 m² apartment with three bedrooms and one bathroom. A large sunny 16 m² terrace enjoys panoramic views of the…",
+      "metaDescription": "Right beside the sea in Torrevieja: a 90 m² apartment with three bedrooms and one bathroom. A large sunny 16 m² terrace enjoys panoramic views of the…",
+      "h1": "Frontline Playa del Cura apartment with 16 m² terrace",
+      "keywords": [
+        "Frontline Playa del Cura apartment with 16 m² terrace",
+        "Torrevieja",
+        "Playa del Cura",
+        "resale property"
+      ]
+    },
+    "ru": {
+      "title": "Квартира на первой линии Playa del Cura с террасой 16 м²",
+      "pageDescription": "У самого моря в Торревьехе: квартира 90 м² с тремя спальнями и ванной комнатой. Большая солнечная терраса 16 м² с панорамным видом на море и набережную. Прямой выход к пляжу, общая парковка. Привлекательный вариант для тех, кто хочет жить у моря.",
+      "desc": "У самого моря в Торревьехе: квартира 90 м² с тремя спальнями и ванной комнатой.",
+      "shortIntro": "У самого моря в Торревьехе: квартира 90 м² с тремя спальнями и ванной комнатой.",
+      "seoTitle": "Квартира на первой линии Playa del Cura с террасой 16 м² | Costa Blanca Invest",
+      "seoDescription": "У самого моря в Торревьехе: квартира 90 м² с тремя спальнями и ванной комнатой. Большая солнечная терраса 16 м² с панорамным видом на море и…",
+      "metaDescription": "У самого моря в Торревьехе: квартира 90 м² с тремя спальнями и ванной комнатой. Большая солнечная терраса 16 м² с панорамным видом на море и…",
+      "h1": "Квартира на первой линии Playa del Cura с террасой 16 м²",
+      "keywords": [
+        "Квартира на первой линии Playa del Cura с террасой 16 м²",
+        "Torrevieja",
+        "Playa del Cura",
+        "вторичная недвижимость"
+      ]
+    },
+    "uk": {
+      "title": "Квартира на першій лінії Playa del Cura з терасою 16 м²",
+      "pageDescription": "Біля самого моря в Торрев’єсі: квартира 90 м² із трьома спальнями та ванною кімнатою. Велика сонячна тераса 16 м² з панорамним видом на море й набережну. Прямий вихід до пляжу, спільне паркування. Привабливий варіант для життя біля моря.",
+      "desc": "Біля самого моря в Торрев’єсі: квартира 90 м² із трьома спальнями та ванною кімнатою.",
+      "shortIntro": "Біля самого моря в Торрев’єсі: квартира 90 м² із трьома спальнями та ванною кімнатою.",
+      "seoTitle": "Квартира на першій лінії Playa del Cura з терасою 16 м² | Costa Blanca Invest",
+      "seoDescription": "Біля самого моря в Торрев’єсі: квартира 90 м² із трьома спальнями та ванною кімнатою. Велика сонячна тераса 16 м² з панорамним видом на море й…",
+      "metaDescription": "Біля самого моря в Торрев’єсі: квартира 90 м² із трьома спальнями та ванною кімнатою. Велика сонячна тераса 16 м² з панорамним видом на море й…",
+      "h1": "Квартира на першій лінії Playa del Cura з терасою 16 м²",
+      "keywords": [
+        "Квартира на першій лінії Playa del Cura з терасою 16 м²",
+        "Torrevieja",
+        "Playa del Cura",
+        "вторинна нерухомість"
+      ]
+    }
+  },
+  "location": {
+    "city": "Torrevieja",
+    "country": "Spain",
+    "district": "Playa del Cura"
+  },
+  "pricing": {
+    "price": 260000,
+    "currency": "EUR"
+  },
+  "specs": {
+    "builtArea": 90,
+    "bedrooms": 3,
+    "bathrooms": 1,
+    "terraceArea": 16,
+    "seaView": true,
+    "parking": true
+  },
+  "dataQuality": {
+    "availabilityVerified": false,
+    "photoRightsVerified": true
+  },
+  "canonicalSlug": "6-10-008",
+  "shareSlug": "6-10-008",
+  "publishedAt": "2026-10-06T13:23:27",
+  "addedAt": "2026-12-16",
+  "updatedAt": "2026-12-16",
+  "market": "resale",
+  "propertyType": "apartment",
+  "city": "Torrevieja",
+  "district": "Playa del Cura",
+  "builtArea": 90,
+  "bedrooms": 3,
+  "bathrooms": 1,
+  "previousPrice": null,
+  "priceReduction": null,
+  "priceReductionPercent": null,
+  "href": "/pl/property/?category=resale&slug=6-10-008",
+  "shortIntro": "Nad samym morzem w Torrevieja: mieszkanie 90 m² z trzema sypialniami i łazienką.",
+  "seoTitle": "Apartament w pierwszej linii Playa del Cura z tarasem 16 m² | Costa Blanca Invest",
+  "seoDescription": "Nad samym morzem w Torrevieja: mieszkanie 90 m² z trzema sypialniami i łazienką. Duży, słoneczny taras 16 m² oferuje panoramiczny widok na morze i…",
+  "seoDescriptionMultilang": {
+    "pl": "Nad samym morzem w Torrevieja: mieszkanie 90 m² z trzema sypialniami i łazienką. Duży, słoneczny taras 16 m² oferuje panoramiczny widok na morze i…",
+    "es": "Junto al mar en Torrevieja: vivienda de 90 m² con tres dormitorios y un baño. Amplia terraza soleada de 16 m² con vistas panorámicas al mar y al paseo…",
+    "en": "Right beside the sea in Torrevieja: a 90 m² apartment with three bedrooms and one bathroom. A large sunny 16 m² terrace enjoys panoramic views of the…",
+    "ru": "У самого моря в Торревьехе: квартира 90 м² с тремя спальнями и ванной комнатой. Большая солнечная терраса 16 м² с панорамным видом на море и…",
+    "uk": "Біля самого моря в Торрев’єсі: квартира 90 м² із трьома спальнями та ванною кімнатою. Велика сонячна тераса 16 м² з панорамним видом на море й…"
+  },
+  "shortIntroMultilang": {
+    "pl": "Nad samym morzem w Torrevieja: mieszkanie 90 m² z trzema sypialniami i łazienką.",
+    "es": "Junto al mar en Torrevieja: vivienda de 90 m² con tres dormitorios y un baño.",
+    "en": "Right beside the sea in Torrevieja: a 90 m² apartment with three bedrooms and one bathroom.",
+    "ru": "У самого моря в Торревьехе: квартира 90 м² с тремя спальнями и ванной комнатой.",
+    "uk": "Біля самого моря в Торрев’єсі: квартира 90 м² із трьома спальнями та ванною кімнатою."
+  },
+  "keywords": [
+    "Apartament w pierwszej linii Playa del Cura z tarasem 16 m²",
+    "Torrevieja",
+    "Playa del Cura",
+    "nieruchomości z rynku wtórnego"
+  ],
+  "media": {
+    "mainImage": "/pl/resale/images/6-10-008/1.jpg",
+    "images": [
+      "/pl/resale/images/6-10-008/1.jpg",
+      "/pl/resale/images/6-10-008/2.jpg",
+      "/pl/resale/images/6-10-008/3.jpg",
+      "/pl/resale/images/6-10-008/4.jpg",
+      "/pl/resale/images/6-10-008/5.jpg",
+      "/pl/resale/images/6-10-008/6.jpg",
+      "/pl/resale/images/6-10-008/7.jpg",
+      "/pl/resale/images/6-10-008/8.jpg",
+      "/pl/resale/images/6-10-008/9.jpg",
+      "/pl/resale/images/6-10-008/10.jpg"
+    ]
+  },
+  "terraceArea": 16,
+  "seaView": true,
+  "parking": true,
+  "source": {
+    "channel": "Telegram",
+    "lot": 136,
+    "messageId": "message441",
+    "photoFiles": [
+      "photos/photo_441_0.jpg",
+      "photos/photo_442_0.jpg",
+      "photos/photo_443_0.jpg",
+      "photos/photo_444_0.jpg",
+      "photos/photo_445_0.jpg",
+      "photos/photo_446_0.jpg",
+      "photos/photo_447_0.jpg",
+      "photos/photo_448_0.jpg",
+      "photos/photo_449_0.jpg",
+      "photos/photo_450_0.jpg"
+    ]
+  }
+},
+{
+  "id": "6-10-009",
+  "objectCode": "6-10-009",
+  "publicCode": "6-10-009",
+  "slug": "6-10-009",
+  "category": "resale",
+  "status": "draft",
+  "title": "Przestronny apartament z widokiem na morze w Punta Prima",
+  "price": "575 000 €",
+  "priceValue": 575000,
+  "filterLocation": "punta-prima",
+  "image": "/pl/resale/images/6-10-009/1.jpg",
+  "images": [
+    "/pl/resale/images/6-10-009/1.jpg",
+    "/pl/resale/images/6-10-009/2.jpg",
+    "/pl/resale/images/6-10-009/3.jpg",
+    "/pl/resale/images/6-10-009/4.jpg",
+    "/pl/resale/images/6-10-009/5.jpg",
+    "/pl/resale/images/6-10-009/6.jpg",
+    "/pl/resale/images/6-10-009/7.jpg",
+    "/pl/resale/images/6-10-009/8.jpg",
+    "/pl/resale/images/6-10-009/9.jpg",
+    "/pl/resale/images/6-10-009/10.jpg"
+  ],
+  "desc": "Apartament o powierzchni 162 m² na trzecim piętrze budynku z 2024 roku.",
+  "translations": {
+    "pl": {
+      "title": "Przestronny apartament z widokiem na morze w Punta Prima",
+      "pageDescription": "Apartament o powierzchni 162 m² na trzecim piętrze budynku z 2024 roku. Trzy sypialnie, dwie łazienki, południowa orientacja i widok na morze. Garaż wliczony w cenę. Duża powierzchnia i nadmorska lokalizacja pozwalają wygodnie urządzić dom na cały rok lub na wakacje.",
+      "desc": "Apartament o powierzchni 162 m² na trzecim piętrze budynku z 2024 roku.",
+      "shortIntro": "Apartament o powierzchni 162 m² na trzecim piętrze budynku z 2024 roku.",
+      "seoTitle": "Przestronny apartament z widokiem na morze w Punta Prima | Costa Blanca Invest",
+      "seoDescription": "Apartament o powierzchni 162 m² na trzecim piętrze budynku z 2024 roku. Trzy sypialnie, dwie łazienki, południowa orientacja i widok na morze. Garaż…",
+      "metaDescription": "Apartament o powierzchni 162 m² na trzecim piętrze budynku z 2024 roku. Trzy sypialnie, dwie łazienki, południowa orientacja i widok na morze. Garaż…",
+      "h1": "Przestronny apartament z widokiem na morze w Punta Prima",
+      "keywords": [
+        "Przestronny apartament z widokiem na morze w Punta Prima",
+        "Punta Prima",
+        "nieruchomości z rynku wtórnego"
+      ]
+    },
+    "es": {
+      "title": "Amplio apartamento con vistas al mar en Punta Prima",
+      "pageDescription": "Apartamento de 162 m² en tercera planta de un edificio de 2024. Tres dormitorios, dos baños, orientación sur y vistas al mar. Garaje incluido en el precio. Su amplitud y ubicación costera permiten disfrutar de una vivienda tanto para todo el año como para las vacaciones.",
+      "desc": "Apartamento de 162 m² en tercera planta de un edificio de 2024.",
+      "shortIntro": "Apartamento de 162 m² en tercera planta de un edificio de 2024.",
+      "seoTitle": "Amplio apartamento con vistas al mar en Punta Prima | Costa Blanca Invest",
+      "seoDescription": "Apartamento de 162 m² en tercera planta de un edificio de 2024. Tres dormitorios, dos baños, orientación sur y vistas al mar. Garaje incluido en el…",
+      "metaDescription": "Apartamento de 162 m² en tercera planta de un edificio de 2024. Tres dormitorios, dos baños, orientación sur y vistas al mar. Garaje incluido en el…",
+      "h1": "Amplio apartamento con vistas al mar en Punta Prima",
+      "keywords": [
+        "Amplio apartamento con vistas al mar en Punta Prima",
+        "Punta Prima",
+        "vivienda de segunda mano"
+      ]
+    },
+    "en": {
+      "title": "Spacious sea-view apartment in Punta Prima",
+      "pageDescription": "A 162 m² apartment on the third floor of a building completed in 2024. Three bedrooms, two bathrooms, south-facing orientation and sea views. Garage included in the price. Its generous size and coastal location suit year-round living or holidays.",
+      "desc": "A 162 m² apartment on the third floor of a building completed in 2024.",
+      "shortIntro": "A 162 m² apartment on the third floor of a building completed in 2024.",
+      "seoTitle": "Spacious sea-view apartment in Punta Prima | Costa Blanca Invest",
+      "seoDescription": "A 162 m² apartment on the third floor of a building completed in 2024. Three bedrooms, two bathrooms, south-facing orientation and sea views. Garage…",
+      "metaDescription": "A 162 m² apartment on the third floor of a building completed in 2024. Three bedrooms, two bathrooms, south-facing orientation and sea views. Garage…",
+      "h1": "Spacious sea-view apartment in Punta Prima",
+      "keywords": [
+        "Spacious sea-view apartment in Punta Prima",
+        "Punta Prima",
+        "resale property"
+      ]
+    },
+    "ru": {
+      "title": "Просторная квартира с видом на море в Punta Prima",
+      "pageDescription": "Квартира 162 м² на третьем этаже дома 2024 года. Три спальни, два санузла, южная ориентация и вид на море. Гараж включён в стоимость. Большая площадь и прибрежная локация подходят для постоянного проживания или отдыха.",
+      "desc": "Квартира 162 м² на третьем этаже дома 2024 года.",
+      "shortIntro": "Квартира 162 м² на третьем этаже дома 2024 года.",
+      "seoTitle": "Просторная квартира с видом на море в Punta Prima | Costa Blanca Invest",
+      "seoDescription": "Квартира 162 м² на третьем этаже дома 2024 года. Три спальни, два санузла, южная ориентация и вид на море. Гараж включён в стоимость. Большая площадь и…",
+      "metaDescription": "Квартира 162 м² на третьем этаже дома 2024 года. Три спальни, два санузла, южная ориентация и вид на море. Гараж включён в стоимость. Большая площадь и…",
+      "h1": "Просторная квартира с видом на море в Punta Prima",
+      "keywords": [
+        "Просторная квартира с видом на море в Punta Prima",
+        "Punta Prima",
+        "вторичная недвижимость"
+      ]
+    },
+    "uk": {
+      "title": "Простора квартира з видом на море в Punta Prima",
+      "pageDescription": "Квартира 162 м² на третьому поверсі будинку 2024 року. Три спальні, два санвузли, південна орієнтація та вид на море. Гараж включено у вартість. Велика площа й прибережне розташування підходять для постійного проживання або відпочинку.",
+      "desc": "Квартира 162 м² на третьому поверсі будинку 2024 року.",
+      "shortIntro": "Квартира 162 м² на третьому поверсі будинку 2024 року.",
+      "seoTitle": "Простора квартира з видом на море в Punta Prima | Costa Blanca Invest",
+      "seoDescription": "Квартира 162 м² на третьому поверсі будинку 2024 року. Три спальні, два санвузли, південна орієнтація та вид на море. Гараж включено у вартість. Велика…",
+      "metaDescription": "Квартира 162 м² на третьому поверсі будинку 2024 року. Три спальні, два санвузли, південна орієнтація та вид на море. Гараж включено у вартість. Велика…",
+      "h1": "Простора квартира з видом на море в Punta Prima",
+      "keywords": [
+        "Простора квартира з видом на море в Punta Prima",
+        "Punta Prima",
+        "вторинна нерухомість"
+      ]
+    }
+  },
+  "location": {
+    "city": "Punta Prima",
+    "country": "Spain",
+    "district": null
+  },
+  "pricing": {
+    "price": 575000,
+    "currency": "EUR"
+  },
+  "specs": {
+    "builtArea": 162,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "floor": 3,
+    "yearBuilt": 2024,
+    "orientation": "south",
+    "seaView": true,
+    "garage": true
+  },
+  "dataQuality": {
+    "availabilityVerified": false,
+    "photoRightsVerified": true
+  },
+  "canonicalSlug": "6-10-009",
+  "shareSlug": "6-10-009",
+  "publishedAt": "2026-10-07T15:40:40",
+  "addedAt": "2026-12-16",
+  "updatedAt": "2026-12-16",
+  "market": "resale",
+  "propertyType": "apartment",
+  "city": "Punta Prima",
+  "district": null,
+  "builtArea": 162,
+  "bedrooms": 3,
+  "bathrooms": 2,
+  "previousPrice": null,
+  "priceReduction": null,
+  "priceReductionPercent": null,
+  "href": "/pl/property/?category=resale&slug=6-10-009",
+  "shortIntro": "Apartament o powierzchni 162 m² na trzecim piętrze budynku z 2024 roku.",
+  "seoTitle": "Przestronny apartament z widokiem na morze w Punta Prima | Costa Blanca Invest",
+  "seoDescription": "Apartament o powierzchni 162 m² na trzecim piętrze budynku z 2024 roku. Trzy sypialnie, dwie łazienki, południowa orientacja i widok na morze. Garaż…",
+  "seoDescriptionMultilang": {
+    "pl": "Apartament o powierzchni 162 m² na trzecim piętrze budynku z 2024 roku. Trzy sypialnie, dwie łazienki, południowa orientacja i widok na morze. Garaż…",
+    "es": "Apartamento de 162 m² en tercera planta de un edificio de 2024. Tres dormitorios, dos baños, orientación sur y vistas al mar. Garaje incluido en el…",
+    "en": "A 162 m² apartment on the third floor of a building completed in 2024. Three bedrooms, two bathrooms, south-facing orientation and sea views. Garage…",
+    "ru": "Квартира 162 м² на третьем этаже дома 2024 года. Три спальни, два санузла, южная ориентация и вид на море. Гараж включён в стоимость. Большая площадь и…",
+    "uk": "Квартира 162 м² на третьому поверсі будинку 2024 року. Три спальні, два санвузли, південна орієнтація та вид на море. Гараж включено у вартість. Велика…"
+  },
+  "shortIntroMultilang": {
+    "pl": "Apartament o powierzchni 162 m² na trzecim piętrze budynku z 2024 roku.",
+    "es": "Apartamento de 162 m² en tercera planta de un edificio de 2024.",
+    "en": "A 162 m² apartment on the third floor of a building completed in 2024.",
+    "ru": "Квартира 162 м² на третьем этаже дома 2024 года.",
+    "uk": "Квартира 162 м² на третьому поверсі будинку 2024 року."
+  },
+  "keywords": [
+    "Przestronny apartament z widokiem na morze w Punta Prima",
+    "Punta Prima",
+    "nieruchomości z rynku wtórnego"
+  ],
+  "media": {
+    "mainImage": "/pl/resale/images/6-10-009/1.jpg",
+    "images": [
+      "/pl/resale/images/6-10-009/1.jpg",
+      "/pl/resale/images/6-10-009/2.jpg",
+      "/pl/resale/images/6-10-009/3.jpg",
+      "/pl/resale/images/6-10-009/4.jpg",
+      "/pl/resale/images/6-10-009/5.jpg",
+      "/pl/resale/images/6-10-009/6.jpg",
+      "/pl/resale/images/6-10-009/7.jpg",
+      "/pl/resale/images/6-10-009/8.jpg",
+      "/pl/resale/images/6-10-009/9.jpg",
+      "/pl/resale/images/6-10-009/10.jpg"
+    ]
+  },
+  "floor": 3,
+  "yearBuilt": 2024,
+  "orientation": "south",
+  "seaView": true,
+  "garage": true,
+  "source": {
+    "channel": "Telegram",
+    "lot": 138,
+    "messageId": "message455",
+    "photoFiles": [
+      "photos/photo_455_0.jpg",
+      "photos/photo_456_0.jpg",
+      "photos/photo_457_0.jpg",
+      "photos/photo_458_0.jpg",
+      "photos/photo_459_0.jpg",
+      "photos/photo_460_0.jpg",
+      "photos/photo_461_0.jpg",
+      "photos/photo_462_0.jpg",
+      "photos/photo_463_0.jpg",
+      "photos/photo_464_0.jpg"
+    ]
+  }
+},
+{
+  "id": "6-10-010",
+  "objectCode": "6-10-010",
+  "publicCode": "6-10-010",
+  "slug": "6-10-010",
+  "category": "resale",
+  "status": "draft",
+  "title": "Jasny apartament 250 m od Playa del Cura – Torrevieja",
+  "price": "254 900 €",
+  "priceValue": 254900,
+  "filterLocation": "torrevieja",
+  "image": "/pl/resale/images/6-10-010/1.jpg",
+  "images": [
+    "/pl/resale/images/6-10-010/1.jpg",
+    "/pl/resale/images/6-10-010/2.jpg",
+    "/pl/resale/images/6-10-010/3.jpg",
+    "/pl/resale/images/6-10-010/4.jpg",
+    "/pl/resale/images/6-10-010/5.jpg",
+    "/pl/resale/images/6-10-010/6.jpg",
+    "/pl/resale/images/6-10-010/7.jpg",
+    "/pl/resale/images/6-10-010/8.jpg",
+    "/pl/resale/images/6-10-010/9.jpg"
+  ],
+  "desc": "Mieszkanie 100 m² przy Calle Ramón Gallud, znanej z parad karnawałowych.",
+  "translations": {
+    "pl": {
+      "title": "Jasny apartament 250 m od Playa del Cura – Torrevieja",
+      "pageDescription": "Mieszkanie 100 m² przy Calle Ramón Gallud, znanej z parad karnawałowych. Trzy sypialnie, dwie łazienki, garderoba ze schowkiem i balkon. Orientacja wschód–zachód, trzecie piętro (nie ostatnie), nowa winda. Okna wychodzą na spokojną Calle Zoa. Plaża zaledwie 250 m od domu.",
+      "desc": "Mieszkanie 100 m² przy Calle Ramón Gallud, znanej z parad karnawałowych.",
+      "shortIntro": "Mieszkanie 100 m² przy Calle Ramón Gallud, znanej z parad karnawałowych.",
+      "seoTitle": "Jasny apartament 250 m od Playa del Cura – Torrevieja | Costa Blanca Invest",
+      "seoDescription": "Mieszkanie 100 m² przy Calle Ramón Gallud, znanej z parad karnawałowych. Trzy sypialnie, dwie łazienki, garderoba ze schowkiem i balkon. Orientacja…",
+      "metaDescription": "Mieszkanie 100 m² przy Calle Ramón Gallud, znanej z parad karnawałowych. Trzy sypialnie, dwie łazienki, garderoba ze schowkiem i balkon. Orientacja…",
+      "h1": "Jasny apartament 250 m od Playa del Cura – Torrevieja",
+      "keywords": [
+        "Jasny apartament 250 m od Playa del Cura – Torrevieja",
+        "Torrevieja",
+        "Playa del Cura",
+        "nieruchomości z rynku wtórnego"
+      ]
+    },
+    "es": {
+      "title": "Apartamento luminoso a 250 m de Playa del Cura – Torrevieja",
+      "pageDescription": "Vivienda de 100 m² en Calle Ramón Gallud, conocida por los desfiles de carnaval. Tres dormitorios, dos baños, vestidor/trastero y balcón. Orientación este-oeste, tercera planta no última, ascensor moderno nuevo. Ventanas hacia la tranquila Calle Zoa. Playa a solo 250 m.",
+      "desc": "Vivienda de 100 m² en Calle Ramón Gallud, conocida por los desfiles de carnaval.",
+      "shortIntro": "Vivienda de 100 m² en Calle Ramón Gallud, conocida por los desfiles de carnaval.",
+      "seoTitle": "Apartamento luminoso a 250 m de Playa del Cura – Torrevieja | Costa Blanca Invest",
+      "seoDescription": "Vivienda de 100 m² en Calle Ramón Gallud, conocida por los desfiles de carnaval. Tres dormitorios, dos baños, vestidor/trastero y balcón. Orientación…",
+      "metaDescription": "Vivienda de 100 m² en Calle Ramón Gallud, conocida por los desfiles de carnaval. Tres dormitorios, dos baños, vestidor/trastero y balcón. Orientación…",
+      "h1": "Apartamento luminoso a 250 m de Playa del Cura – Torrevieja",
+      "keywords": [
+        "Apartamento luminoso a 250 m de Playa del Cura – Torrevieja",
+        "Torrevieja",
+        "Playa del Cura",
+        "vivienda de segunda mano"
+      ]
+    },
+    "en": {
+      "title": "Bright apartment 250 m from Playa del Cura – Torrevieja",
+      "pageDescription": "A 100 m² apartment on Calle Ramón Gallud, known for its carnival parades. Three bedrooms, two bathrooms, a walk-in wardrobe/storage room and balcony. East-west orientation, third floor (not the top floor), new modern lift. Windows face quiet Calle Zoa. The beach is just 250 m away.",
+      "desc": "A 100 m² apartment on Calle Ramón Gallud, known for its carnival parades.",
+      "shortIntro": "A 100 m² apartment on Calle Ramón Gallud, known for its carnival parades.",
+      "seoTitle": "Bright apartment 250 m from Playa del Cura – Torrevieja | Costa Blanca Invest",
+      "seoDescription": "A 100 m² apartment on Calle Ramón Gallud, known for its carnival parades. Three bedrooms, two bathrooms, a walk-in wardrobe/storage room and balcony.…",
+      "metaDescription": "A 100 m² apartment on Calle Ramón Gallud, known for its carnival parades. Three bedrooms, two bathrooms, a walk-in wardrobe/storage room and balcony.…",
+      "h1": "Bright apartment 250 m from Playa del Cura – Torrevieja",
+      "keywords": [
+        "Bright apartment 250 m from Playa del Cura – Torrevieja",
+        "Torrevieja",
+        "Playa del Cura",
+        "resale property"
+      ]
+    },
+    "ru": {
+      "title": "Светлая квартира в 250 м от Playa del Cura – Торревьеха",
+      "pageDescription": "Квартира 100 м² на Calle Ramón Gallud, известной карнавальными шествиями. Три спальни, два санузла, гардеробная-кладовая и балкон. Ориентация восток–запад, третий этаж (не последний), новый современный лифт. Окна выходят на тихую Calle Zoa. До пляжа всего 250 м.",
+      "desc": "Квартира 100 м² на Calle Ramón Gallud, известной карнавальными шествиями.",
+      "shortIntro": "Квартира 100 м² на Calle Ramón Gallud, известной карнавальными шествиями.",
+      "seoTitle": "Светлая квартира в 250 м от Playa del Cura – Торревьеха | Costa Blanca Invest",
+      "seoDescription": "Квартира 100 м² на Calle Ramón Gallud, известной карнавальными шествиями. Три спальни, два санузла, гардеробная-кладовая и балкон. Ориентация…",
+      "metaDescription": "Квартира 100 м² на Calle Ramón Gallud, известной карнавальными шествиями. Три спальни, два санузла, гардеробная-кладовая и балкон. Ориентация…",
+      "h1": "Светлая квартира в 250 м от Playa del Cura – Торревьеха",
+      "keywords": [
+        "Светлая квартира в 250 м от Playa del Cura – Торревьеха",
+        "Torrevieja",
+        "Playa del Cura",
+        "вторичная недвижимость"
+      ]
+    },
+    "uk": {
+      "title": "Світла квартира за 250 м від Playa del Cura – Торрев’єха",
+      "pageDescription": "Квартира 100 м² на Calle Ramón Gallud, відомій карнавальними парадами. Три спальні, два санвузли, гардеробна-комора та балкон. Східно-західна орієнтація, третій поверх (не останній), новий сучасний ліфт. Вікна виходять на тиху Calle Zoa. До пляжу лише 250 м.",
+      "desc": "Квартира 100 м² на Calle Ramón Gallud, відомій карнавальними парадами.",
+      "shortIntro": "Квартира 100 м² на Calle Ramón Gallud, відомій карнавальними парадами.",
+      "seoTitle": "Світла квартира за 250 м від Playa del Cura – Торрев’єха | Costa Blanca Invest",
+      "seoDescription": "Квартира 100 м² на Calle Ramón Gallud, відомій карнавальними парадами. Три спальні, два санвузли, гардеробна-комора та балкон. Східно-західна…",
+      "metaDescription": "Квартира 100 м² на Calle Ramón Gallud, відомій карнавальними парадами. Три спальні, два санвузли, гардеробна-комора та балкон. Східно-західна…",
+      "h1": "Світла квартира за 250 м від Playa del Cura – Торрев’єха",
+      "keywords": [
+        "Світла квартира за 250 м від Playa del Cura – Торрев’єха",
+        "Torrevieja",
+        "Playa del Cura",
+        "вторинна нерухомість"
+      ]
+    }
+  },
+  "location": {
+    "city": "Torrevieja",
+    "country": "Spain",
+    "district": "Playa del Cura"
+  },
+  "pricing": {
+    "price": 254900,
+    "currency": "EUR"
+  },
+  "specs": {
+    "builtArea": 100,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "floor": 3,
+    "lift": true,
+    "orientation": "east-west",
+    "seaDistance": 250,
+    "balcony": true
+  },
+  "dataQuality": {
+    "availabilityVerified": false,
+    "photoRightsVerified": true
+  },
+  "canonicalSlug": "6-10-010",
+  "shareSlug": "6-10-010",
+  "publishedAt": "2026-10-08T16:38:53",
+  "addedAt": "2026-12-16",
+  "updatedAt": "2026-12-16",
+  "market": "resale",
+  "propertyType": "apartment",
+  "city": "Torrevieja",
+  "district": "Playa del Cura",
+  "builtArea": 100,
+  "bedrooms": 3,
+  "bathrooms": 2,
+  "previousPrice": null,
+  "priceReduction": null,
+  "priceReductionPercent": null,
+  "href": "/pl/property/?category=resale&slug=6-10-010",
+  "shortIntro": "Mieszkanie 100 m² przy Calle Ramón Gallud, znanej z parad karnawałowych.",
+  "seoTitle": "Jasny apartament 250 m od Playa del Cura – Torrevieja | Costa Blanca Invest",
+  "seoDescription": "Mieszkanie 100 m² przy Calle Ramón Gallud, znanej z parad karnawałowych. Trzy sypialnie, dwie łazienki, garderoba ze schowkiem i balkon. Orientacja…",
+  "seoDescriptionMultilang": {
+    "pl": "Mieszkanie 100 m² przy Calle Ramón Gallud, znanej z parad karnawałowych. Trzy sypialnie, dwie łazienki, garderoba ze schowkiem i balkon. Orientacja…",
+    "es": "Vivienda de 100 m² en Calle Ramón Gallud, conocida por los desfiles de carnaval. Tres dormitorios, dos baños, vestidor/trastero y balcón. Orientación…",
+    "en": "A 100 m² apartment on Calle Ramón Gallud, known for its carnival parades. Three bedrooms, two bathrooms, a walk-in wardrobe/storage room and balcony.…",
+    "ru": "Квартира 100 м² на Calle Ramón Gallud, известной карнавальными шествиями. Три спальни, два санузла, гардеробная-кладовая и балкон. Ориентация…",
+    "uk": "Квартира 100 м² на Calle Ramón Gallud, відомій карнавальними парадами. Три спальні, два санвузли, гардеробна-комора та балкон. Східно-західна…"
+  },
+  "shortIntroMultilang": {
+    "pl": "Mieszkanie 100 m² przy Calle Ramón Gallud, znanej z parad karnawałowych.",
+    "es": "Vivienda de 100 m² en Calle Ramón Gallud, conocida por los desfiles de carnaval.",
+    "en": "A 100 m² apartment on Calle Ramón Gallud, known for its carnival parades.",
+    "ru": "Квартира 100 м² на Calle Ramón Gallud, известной карнавальными шествиями.",
+    "uk": "Квартира 100 м² на Calle Ramón Gallud, відомій карнавальними парадами."
+  },
+  "keywords": [
+    "Jasny apartament 250 m od Playa del Cura – Torrevieja",
+    "Torrevieja",
+    "Playa del Cura",
+    "nieruchomości z rynku wtórnego"
+  ],
+  "media": {
+    "mainImage": "/pl/resale/images/6-10-010/1.jpg",
+    "images": [
+      "/pl/resale/images/6-10-010/1.jpg",
+      "/pl/resale/images/6-10-010/2.jpg",
+      "/pl/resale/images/6-10-010/3.jpg",
+      "/pl/resale/images/6-10-010/4.jpg",
+      "/pl/resale/images/6-10-010/5.jpg",
+      "/pl/resale/images/6-10-010/6.jpg",
+      "/pl/resale/images/6-10-010/7.jpg",
+      "/pl/resale/images/6-10-010/8.jpg",
+      "/pl/resale/images/6-10-010/9.jpg"
+    ]
+  },
+  "floor": 3,
+  "lift": true,
+  "orientation": "east-west",
+  "seaDistance": 250,
+  "balcony": true,
+  "source": {
+    "channel": "Telegram",
+    "lot": 141,
+    "messageId": "message485",
+    "photoFiles": [
+      "photos/photo_486_0.jpg",
+      "photos/photo_487_0.jpg",
+      "photos/photo_488_0.jpg",
+      "photos/photo_489_0.jpg",
+      "photos/photo_490_0.jpg",
+      "photos/photo_491_0.jpg",
+      "photos/photo_492_0.jpg",
+      "photos/photo_493_0.jpg",
+      "photos/photo_494_0.jpg"
+    ]
+  }
+},
+{
+  "id": "6-10-011",
+  "objectCode": "6-10-011",
+  "publicCode": "6-10-011",
+  "slug": "6-10-011",
+  "category": "resale",
+  "status": "draft",
+  "title": "Willa z widokiem na morze i dużą działką w Pinar de Campoverde",
+  "price": "345 000 €",
+  "priceValue": 345000,
+  "filterLocation": "pilar-de-la-horadada",
+  "image": "/pl/resale/images/6-10-011/1.jpg",
+  "images": [
+    "/pl/resale/images/6-10-011/1.jpg",
+    "/pl/resale/images/6-10-011/2.jpg",
+    "/pl/resale/images/6-10-011/3.jpg",
+    "/pl/resale/images/6-10-011/4.jpg",
+    "/pl/resale/images/6-10-011/5.jpg",
+    "/pl/resale/images/6-10-011/6.jpg",
+    "/pl/resale/images/6-10-011/7.jpg",
+    "/pl/resale/images/6-10-011/8.jpg",
+    "/pl/resale/images/6-10-011/9.jpg",
+    "/pl/resale/images/6-10-011/10.jpg"
+  ],
+  "desc": "Dwupoziomowa willa na działce o powierzchni ponad 1 000 m².",
+  "translations": {
+    "pl": {
+      "title": "Willa z widokiem na morze i dużą działką w Pinar de Campoverde",
+      "pageDescription": "Dwupoziomowa willa na działce o powierzchni ponad 1 000 m². Trzy sypialnie, dwie łazienki, dwa salony z jadalnią i dwie wyposażone kuchnie. Oba piętra mają osobne wejścia i wewnętrzne schody. Dwa słoneczne tarasy, strefa grillowa i garaż. Dom z 2002 r., całkowicie odnowiony w latach 2022–2023. Instalacja fotowoltaiczna z 14 panelami i dwoma magazynami energii oraz widok na morze.",
+      "desc": "Dwupoziomowa willa na działce o powierzchni ponad 1 000 m².",
+      "shortIntro": "Dwupoziomowa willa na działce o powierzchni ponad 1 000 m².",
+      "seoTitle": "Willa z widokiem na morze i dużą działką w Pinar de Campoverde | Costa Blanca Invest",
+      "seoDescription": "Dwupoziomowa willa na działce o powierzchni ponad 1 000 m². Trzy sypialnie, dwie łazienki, dwa salony z jadalnią i dwie wyposażone kuchnie. Oba piętra…",
+      "metaDescription": "Dwupoziomowa willa na działce o powierzchni ponad 1 000 m². Trzy sypialnie, dwie łazienki, dwa salony z jadalnią i dwie wyposażone kuchnie. Oba piętra…",
+      "h1": "Willa z widokiem na morze i dużą działką w Pinar de Campoverde",
+      "keywords": [
+        "Willa z widokiem na morze i dużą działką w Pinar de Campoverde",
+        "Pilar de la Horadada",
+        "Pinar de Campoverde",
+        "nieruchomości z rynku wtórnego"
+      ]
+    },
+    "es": {
+      "title": "Villa con vistas al mar y gran parcela en Pinar de Campoverde",
+      "pageDescription": "Villa de dos plantas sobre una parcela de más de 1.000 m². Tres dormitorios, dos baños, dos salones-comedores y dos cocinas equipadas. Entradas independientes a ambas plantas, comunicadas por escalera interior. Dos terrazas soleadas, zona de barbacoa y garaje. Construida en 2002 y reformada integralmente en 2022–2023. Catorce paneles solares, dos baterías y vistas al mar.",
+      "desc": "Villa de dos plantas sobre una parcela de más de 1.000 m².",
+      "shortIntro": "Villa de dos plantas sobre una parcela de más de 1.000 m².",
+      "seoTitle": "Villa con vistas al mar y gran parcela en Pinar de Campoverde | Costa Blanca Invest",
+      "seoDescription": "Villa de dos plantas sobre una parcela de más de 1.000 m². Tres dormitorios, dos baños, dos salones-comedores y dos cocinas equipadas. Entradas…",
+      "metaDescription": "Villa de dos plantas sobre una parcela de más de 1.000 m². Tres dormitorios, dos baños, dos salones-comedores y dos cocinas equipadas. Entradas…",
+      "h1": "Villa con vistas al mar y gran parcela en Pinar de Campoverde",
+      "keywords": [
+        "Villa con vistas al mar y gran parcela en Pinar de Campoverde",
+        "Pilar de la Horadada",
+        "Pinar de Campoverde",
+        "vivienda de segunda mano"
+      ]
+    },
+    "en": {
+      "title": "Sea-view villa with large plot in Pinar de Campoverde",
+      "pageDescription": "Two-storey villa on a plot of over 1,000 m². Three bedrooms, two bathrooms, two living-dining rooms and two equipped kitchens. Each floor has its own entrance and the floors are connected by an internal staircase. Two sunny terraces, barbecue area and garage. Built in 2002 and fully renovated in 2022–2023. Fourteen solar panels, two battery storage units and sea views.",
+      "desc": "Two-storey villa on a plot of over 1,000 m².",
+      "shortIntro": "Two-storey villa on a plot of over 1,000 m².",
+      "seoTitle": "Sea-view villa with large plot in Pinar de Campoverde | Costa Blanca Invest",
+      "seoDescription": "Two-storey villa on a plot of over 1,000 m². Three bedrooms, two bathrooms, two living-dining rooms and two equipped kitchens. Each floor has its own…",
+      "metaDescription": "Two-storey villa on a plot of over 1,000 m². Three bedrooms, two bathrooms, two living-dining rooms and two equipped kitchens. Each floor has its own…",
+      "h1": "Sea-view villa with large plot in Pinar de Campoverde",
+      "keywords": [
+        "Sea-view villa with large plot in Pinar de Campoverde",
+        "Pilar de la Horadada",
+        "Pinar de Campoverde",
+        "resale property"
+      ]
+    },
+    "ru": {
+      "title": "Вилла с видом на море и большим участком в Pinar de Campoverde",
+      "pageDescription": "Двухэтажная вилла на участке более 1 000 м². Три спальни, два санузла, две гостиные-столовые и две оборудованные кухни. Оба этажа имеют самостоятельные входы и соединены внутренней лестницей. Две солнечные террасы, зона барбекю и гараж. Дом 2002 года, полностью обновлён в 2022–2023 годах. 14 солнечных панелей, два аккумулятора и вид на море.",
+      "desc": "Двухэтажная вилла на участке более 1 000 м².",
+      "shortIntro": "Двухэтажная вилла на участке более 1 000 м².",
+      "seoTitle": "Вилла с видом на море и большим участком в Pinar de Campoverde | Costa Blanca Invest",
+      "seoDescription": "Двухэтажная вилла на участке более 1 000 м². Три спальни, два санузла, две гостиные-столовые и две оборудованные кухни. Оба этажа имеют самостоятельные…",
+      "metaDescription": "Двухэтажная вилла на участке более 1 000 м². Три спальни, два санузла, две гостиные-столовые и две оборудованные кухни. Оба этажа имеют самостоятельные…",
+      "h1": "Вилла с видом на море и большим участком в Pinar de Campoverde",
+      "keywords": [
+        "Вилла с видом на море и большим участком в Pinar de Campoverde",
+        "Pilar de la Horadada",
+        "Pinar de Campoverde",
+        "вторичная недвижимость"
+      ]
+    },
+    "uk": {
+      "title": "Вілла з видом на море й великою ділянкою в Pinar de Campoverde",
+      "pageDescription": "Двоповерхова вілла на ділянці понад 1 000 м². Три спальні, два санвузли, дві вітальні-їдальні та дві обладнані кухні. Обидва поверхи мають окремі входи й сполучені внутрішніми сходами. Дві сонячні тераси, зона барбекю та гараж. Будинок 2002 року повністю оновлено у 2022–2023 роках. 14 сонячних панелей, два акумулятори й вид на море.",
+      "desc": "Двоповерхова вілла на ділянці понад 1 000 м².",
+      "shortIntro": "Двоповерхова вілла на ділянці понад 1 000 м².",
+      "seoTitle": "Вілла з видом на море й великою ділянкою в Pinar de Campoverde | Costa Blanca Invest",
+      "seoDescription": "Двоповерхова вілла на ділянці понад 1 000 м². Три спальні, два санвузли, дві вітальні-їдальні та дві обладнані кухні. Обидва поверхи мають окремі входи…",
+      "metaDescription": "Двоповерхова вілла на ділянці понад 1 000 м². Три спальні, два санвузли, дві вітальні-їдальні та дві обладнані кухні. Обидва поверхи мають окремі входи…",
+      "h1": "Вілла з видом на море й великою ділянкою в Pinar de Campoverde",
+      "keywords": [
+        "Вілла з видом на море й великою ділянкою в Pinar de Campoverde",
+        "Pilar de la Horadada",
+        "Pinar de Campoverde",
+        "вторинна нерухомість"
+      ]
+    }
+  },
+  "location": {
+    "city": "Pilar de la Horadada",
+    "country": "Spain",
+    "district": "Pinar de Campoverde"
+  },
+  "pricing": {
+    "price": 345000,
+    "currency": "EUR"
+  },
+  "specs": {
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "yearBuilt": 2002,
+    "plotAreaMin": 1000,
+    "garage": true,
+    "seaView": true,
+    "solarPanels": 14,
+    "terraceCount": 2
+  },
+  "dataQuality": {
+    "availabilityVerified": false,
+    "photoRightsVerified": true
+  },
+  "canonicalSlug": "6-10-011",
+  "shareSlug": "6-10-011",
+  "publishedAt": "2026-10-09T12:45:39",
+  "addedAt": "2026-12-16",
+  "updatedAt": "2026-12-16",
+  "market": "resale",
+  "propertyType": "villa",
+  "city": "Pilar de la Horadada",
+  "district": "Pinar de Campoverde",
+  "builtArea": null,
+  "bedrooms": 3,
+  "bathrooms": 2,
+  "previousPrice": null,
+  "priceReduction": null,
+  "priceReductionPercent": null,
+  "href": "/pl/property/?category=resale&slug=6-10-011",
+  "shortIntro": "Dwupoziomowa willa na działce o powierzchni ponad 1 000 m².",
+  "seoTitle": "Willa z widokiem na morze i dużą działką w Pinar de Campoverde | Costa Blanca Invest",
+  "seoDescription": "Dwupoziomowa willa na działce o powierzchni ponad 1 000 m². Trzy sypialnie, dwie łazienki, dwa salony z jadalnią i dwie wyposażone kuchnie. Oba piętra…",
+  "seoDescriptionMultilang": {
+    "pl": "Dwupoziomowa willa na działce o powierzchni ponad 1 000 m². Trzy sypialnie, dwie łazienki, dwa salony z jadalnią i dwie wyposażone kuchnie. Oba piętra…",
+    "es": "Villa de dos plantas sobre una parcela de más de 1.000 m². Tres dormitorios, dos baños, dos salones-comedores y dos cocinas equipadas. Entradas…",
+    "en": "Two-storey villa on a plot of over 1,000 m². Three bedrooms, two bathrooms, two living-dining rooms and two equipped kitchens. Each floor has its own…",
+    "ru": "Двухэтажная вилла на участке более 1 000 м². Три спальни, два санузла, две гостиные-столовые и две оборудованные кухни. Оба этажа имеют самостоятельные…",
+    "uk": "Двоповерхова вілла на ділянці понад 1 000 м². Три спальні, два санвузли, дві вітальні-їдальні та дві обладнані кухні. Обидва поверхи мають окремі входи…"
+  },
+  "shortIntroMultilang": {
+    "pl": "Dwupoziomowa willa na działce o powierzchni ponad 1 000 m².",
+    "es": "Villa de dos plantas sobre una parcela de más de 1.000 m².",
+    "en": "Two-storey villa on a plot of over 1,000 m².",
+    "ru": "Двухэтажная вилла на участке более 1 000 м².",
+    "uk": "Двоповерхова вілла на ділянці понад 1 000 м²."
+  },
+  "keywords": [
+    "Willa z widokiem na morze i dużą działką w Pinar de Campoverde",
+    "Pilar de la Horadada",
+    "Pinar de Campoverde",
+    "nieruchomości z rynku wtórnego"
+  ],
+  "media": {
+    "mainImage": "/pl/resale/images/6-10-011/1.jpg",
+    "images": [
+      "/pl/resale/images/6-10-011/1.jpg",
+      "/pl/resale/images/6-10-011/2.jpg",
+      "/pl/resale/images/6-10-011/3.jpg",
+      "/pl/resale/images/6-10-011/4.jpg",
+      "/pl/resale/images/6-10-011/5.jpg",
+      "/pl/resale/images/6-10-011/6.jpg",
+      "/pl/resale/images/6-10-011/7.jpg",
+      "/pl/resale/images/6-10-011/8.jpg",
+      "/pl/resale/images/6-10-011/9.jpg",
+      "/pl/resale/images/6-10-011/10.jpg"
+    ]
+  },
+  "yearBuilt": 2002,
+  "plotAreaMin": 1000,
+  "garage": true,
+  "seaView": true,
+  "solarPanels": 14,
+  "terraceCount": 2,
+  "source": {
+    "channel": "Telegram",
+    "lot": 143,
+    "messageId": "message499",
+    "photoFiles": [
+      "photos/photo_499_0.jpg",
+      "photos/photo_500_0.jpg",
+      "photos/photo_501_0.jpg",
+      "photos/photo_502_0.jpg",
+      "photos/photo_503_0.jpg",
+      "photos/photo_504_0.jpg",
+      "photos/photo_505_0.jpg",
+      "photos/photo_506_0.jpg",
+      "photos/photo_507_0.jpg",
+      "photos/photo_508_0.jpg"
+    ]
+  }
+},
+{
+  "id": "6-10-012",
+  "objectCode": "6-10-012",
+  "publicCode": "6-10-012",
+  "slug": "6-10-012",
+  "category": "resale",
+  "status": "draft",
+  "title": "Apartament z prywatnym tarasem 33 m², 100 m od Playa del Cura",
+  "price": "285 000 €",
+  "priceValue": 285000,
+  "filterLocation": "torrevieja",
+  "image": "/pl/resale/images/6-10-012/1.jpg",
+  "images": [
+    "/pl/resale/images/6-10-012/1.jpg",
+    "/pl/resale/images/6-10-012/2.jpg",
+    "/pl/resale/images/6-10-012/3.jpg",
+    "/pl/resale/images/6-10-012/4.jpg",
+    "/pl/resale/images/6-10-012/5.jpg",
+    "/pl/resale/images/6-10-012/6.jpg",
+    "/pl/resale/images/6-10-012/7.jpg",
+    "/pl/resale/images/6-10-012/8.jpg",
+    "/pl/resale/images/6-10-012/9.jpg",
+    "/pl/resale/images/6-10-012/10.jpg"
+  ],
+  "desc": "Kompletnie odnowione mieszkanie 123 m² na parterze z niezależnym wejściem, dwiema sypialniami i dwiema łazienkami.",
+  "translations": {
+    "pl": {
+      "title": "Apartament z prywatnym tarasem 33 m², 100 m od Playa del Cura",
+      "pageDescription": "Kompletnie odnowione mieszkanie 123 m² na parterze z niezależnym wejściem, dwiema sypialniami i dwiema łazienkami. Prywatny taras 33 m², sufity o wysokości 3 m, panoramiczne okna Kömmerling, klimatyzacja z grzaniem i chłodzeniem oraz ogrzewanie podłogowe. Budynek z 2007 r. ze wspólnym basenem. Plaża 100 m, w pobliżu restauracje i sklepy.",
+      "desc": "Kompletnie odnowione mieszkanie 123 m² na parterze z niezależnym wejściem, dwiema sypialniami i dwiema łazienkami.",
+      "shortIntro": "Kompletnie odnowione mieszkanie 123 m² na parterze z niezależnym wejściem, dwiema sypialniami i dwiema łazienkami.",
+      "seoTitle": "Apartament z prywatnym tarasem 33 m², 100 m od Playa del Cura | Costa Blanca Invest",
+      "seoDescription": "Kompletnie odnowione mieszkanie 123 m² na parterze z niezależnym wejściem, dwiema sypialniami i dwiema łazienkami. Prywatny taras 33 m², sufity o…",
+      "metaDescription": "Kompletnie odnowione mieszkanie 123 m² na parterze z niezależnym wejściem, dwiema sypialniami i dwiema łazienkami. Prywatny taras 33 m², sufity o…",
+      "h1": "Apartament z prywatnym tarasem 33 m², 100 m od Playa del Cura",
+      "keywords": [
+        "Apartament z prywatnym tarasem 33 m², 100 m od Playa del Cura",
+        "Torrevieja",
+        "Playa del Cura",
+        "nieruchomości z rynku wtórnego"
+      ]
+    },
+    "es": {
+      "title": "Apartamento con terraza privada de 33 m² a 100 m de Playa del Cura",
+      "pageDescription": "Vivienda de 123 m² completamente reformada en planta baja con entrada independiente, dos dormitorios y dos baños. Terraza privada de 33 m², techos de 3 m, ventanas panorámicas Kömmerling, aire acondicionado frío/calor y suelo radiante. Edificio de 2007 con piscina comunitaria. Playa a 100 m y restaurantes y comercios cerca.",
+      "desc": "Vivienda de 123 m² completamente reformada en planta baja con entrada independiente, dos dormitorios y dos baños.",
+      "shortIntro": "Vivienda de 123 m² completamente reformada en planta baja con entrada independiente, dos dormitorios y dos baños.",
+      "seoTitle": "Apartamento con terraza privada de 33 m² a 100 m de Playa del Cura | Costa Blanca Invest",
+      "seoDescription": "Vivienda de 123 m² completamente reformada en planta baja con entrada independiente, dos dormitorios y dos baños. Terraza privada de 33 m², techos de 3…",
+      "metaDescription": "Vivienda de 123 m² completamente reformada en planta baja con entrada independiente, dos dormitorios y dos baños. Terraza privada de 33 m², techos de 3…",
+      "h1": "Apartamento con terraza privada de 33 m² a 100 m de Playa del Cura",
+      "keywords": [
+        "Apartamento con terraza privada de 33 m² a 100 m de Playa del Cura",
+        "Torrevieja",
+        "Playa del Cura",
+        "vivienda de segunda mano"
+      ]
+    },
+    "en": {
+      "title": "Apartment with 33 m² private terrace, 100 m from Playa del Cura",
+      "pageDescription": "Fully renovated 123 m² ground-floor apartment with its own entrance, two bedrooms and two bathrooms. Private 33 m² terrace, 3 m ceilings, panoramic Kömmerling windows, hot/cold air conditioning and underfloor heating. Building from 2007 with communal pool. Beach just 100 m away, close to restaurants and shops.",
+      "desc": "Fully renovated 123 m² ground-floor apartment with its own entrance, two bedrooms and two bathrooms.",
+      "shortIntro": "Fully renovated 123 m² ground-floor apartment with its own entrance, two bedrooms and two bathrooms.",
+      "seoTitle": "Apartment with 33 m² private terrace, 100 m from Playa del Cura | Costa Blanca Invest",
+      "seoDescription": "Fully renovated 123 m² ground-floor apartment with its own entrance, two bedrooms and two bathrooms. Private 33 m² terrace, 3 m ceilings, panoramic…",
+      "metaDescription": "Fully renovated 123 m² ground-floor apartment with its own entrance, two bedrooms and two bathrooms. Private 33 m² terrace, 3 m ceilings, panoramic…",
+      "h1": "Apartment with 33 m² private terrace, 100 m from Playa del Cura",
+      "keywords": [
+        "Apartment with 33 m² private terrace, 100 m from Playa del Cura",
+        "Torrevieja",
+        "Playa del Cura",
+        "resale property"
+      ]
+    },
+    "ru": {
+      "title": "Квартира с частной террасой 33 м² в 100 м от Playa del Cura",
+      "pageDescription": "Полностью отремонтированная квартира 123 м² на нижнем этаже с отдельным входом, двумя спальнями и двумя санузлами. Частная терраса 33 м², потолки 3 м, панорамные окна Kömmerling, кондиционер холод/тепло и тёплые полы. Дом 2007 года с общим бассейном. Пляж в 100 м, рядом рестораны и магазины.",
+      "desc": "Полностью отремонтированная квартира 123 м² на нижнем этаже с отдельным входом, двумя спальнями и двумя санузлами.",
+      "shortIntro": "Полностью отремонтированная квартира 123 м² на нижнем этаже с отдельным входом, двумя спальнями и двумя санузлами.",
+      "seoTitle": "Квартира с частной террасой 33 м² в 100 м от Playa del Cura | Costa Blanca Invest",
+      "seoDescription": "Полностью отремонтированная квартира 123 м² на нижнем этаже с отдельным входом, двумя спальнями и двумя санузлами. Частная терраса 33 м², потолки 3 м…",
+      "metaDescription": "Полностью отремонтированная квартира 123 м² на нижнем этаже с отдельным входом, двумя спальнями и двумя санузлами. Частная терраса 33 м², потолки 3 м…",
+      "h1": "Квартира с частной террасой 33 м² в 100 м от Playa del Cura",
+      "keywords": [
+        "Квартира с частной террасой 33 м² в 100 м от Playa del Cura",
+        "Torrevieja",
+        "Playa del Cura",
+        "вторичная недвижимость"
+      ]
+    },
+    "uk": {
+      "title": "Квартира з приватною терасою 33 м² за 100 м від Playa del Cura",
+      "pageDescription": "Повністю відремонтована квартира 123 м² на нижньому поверсі з окремим входом, двома спальнями та двома санвузлами. Приватна тераса 33 м², стелі 3 м, панорамні вікна Kömmerling, кондиціонер холод/тепло й підігрів підлоги. Будинок 2007 року зі спільним басейном. Пляж за 100 м, поруч ресторани й магазини.",
+      "desc": "Повністю відремонтована квартира 123 м² на нижньому поверсі з окремим входом, двома спальнями та двома санвузлами.",
+      "shortIntro": "Повністю відремонтована квартира 123 м² на нижньому поверсі з окремим входом, двома спальнями та двома санвузлами.",
+      "seoTitle": "Квартира з приватною терасою 33 м² за 100 м від Playa del Cura | Costa Blanca Invest",
+      "seoDescription": "Повністю відремонтована квартира 123 м² на нижньому поверсі з окремим входом, двома спальнями та двома санвузлами. Приватна тераса 33 м², стелі 3 м…",
+      "metaDescription": "Повністю відремонтована квартира 123 м² на нижньому поверсі з окремим входом, двома спальнями та двома санвузлами. Приватна тераса 33 м², стелі 3 м…",
+      "h1": "Квартира з приватною терасою 33 м² за 100 м від Playa del Cura",
+      "keywords": [
+        "Квартира з приватною терасою 33 м² за 100 м від Playa del Cura",
+        "Torrevieja",
+        "Playa del Cura",
+        "вторинна нерухомість"
+      ]
+    }
+  },
+  "location": {
+    "city": "Torrevieja",
+    "country": "Spain",
+    "district": "Playa del Cura"
+  },
+  "pricing": {
+    "price": 285000,
+    "currency": "EUR"
+  },
+  "specs": {
+    "builtArea": 123,
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "terraceArea": 33,
+    "floor": 0,
+    "yearBuilt": 2007,
+    "seaDistance": 100,
+    "pool": true,
+    "airConditioning": true
+  },
+  "dataQuality": {
+    "availabilityVerified": false,
+    "photoRightsVerified": true
+  },
+  "canonicalSlug": "6-10-012",
+  "shareSlug": "6-10-012",
+  "publishedAt": "2026-10-09T15:06:59",
+  "addedAt": "2026-12-16",
+  "updatedAt": "2026-12-16",
+  "market": "resale",
+  "propertyType": "apartment",
+  "city": "Torrevieja",
+  "district": "Playa del Cura",
+  "builtArea": 123,
+  "bedrooms": 2,
+  "bathrooms": 2,
+  "previousPrice": null,
+  "priceReduction": null,
+  "priceReductionPercent": null,
+  "href": "/pl/property/?category=resale&slug=6-10-012",
+  "shortIntro": "Kompletnie odnowione mieszkanie 123 m² na parterze z niezależnym wejściem, dwiema sypialniami i dwiema łazienkami.",
+  "seoTitle": "Apartament z prywatnym tarasem 33 m², 100 m od Playa del Cura | Costa Blanca Invest",
+  "seoDescription": "Kompletnie odnowione mieszkanie 123 m² na parterze z niezależnym wejściem, dwiema sypialniami i dwiema łazienkami. Prywatny taras 33 m², sufity o…",
+  "seoDescriptionMultilang": {
+    "pl": "Kompletnie odnowione mieszkanie 123 m² na parterze z niezależnym wejściem, dwiema sypialniami i dwiema łazienkami. Prywatny taras 33 m², sufity o…",
+    "es": "Vivienda de 123 m² completamente reformada en planta baja con entrada independiente, dos dormitorios y dos baños. Terraza privada de 33 m², techos de 3…",
+    "en": "Fully renovated 123 m² ground-floor apartment with its own entrance, two bedrooms and two bathrooms. Private 33 m² terrace, 3 m ceilings, panoramic…",
+    "ru": "Полностью отремонтированная квартира 123 м² на нижнем этаже с отдельным входом, двумя спальнями и двумя санузлами. Частная терраса 33 м², потолки 3 м…",
+    "uk": "Повністю відремонтована квартира 123 м² на нижньому поверсі з окремим входом, двома спальнями та двома санвузлами. Приватна тераса 33 м², стелі 3 м…"
+  },
+  "shortIntroMultilang": {
+    "pl": "Kompletnie odnowione mieszkanie 123 m² na parterze z niezależnym wejściem, dwiema sypialniami i dwiema łazienkami.",
+    "es": "Vivienda de 123 m² completamente reformada en planta baja con entrada independiente, dos dormitorios y dos baños.",
+    "en": "Fully renovated 123 m² ground-floor apartment with its own entrance, two bedrooms and two bathrooms.",
+    "ru": "Полностью отремонтированная квартира 123 м² на нижнем этаже с отдельным входом, двумя спальнями и двумя санузлами.",
+    "uk": "Повністю відремонтована квартира 123 м² на нижньому поверсі з окремим входом, двома спальнями та двома санвузлами."
+  },
+  "keywords": [
+    "Apartament z prywatnym tarasem 33 m², 100 m od Playa del Cura",
+    "Torrevieja",
+    "Playa del Cura",
+    "nieruchomości z rynku wtórnego"
+  ],
+  "media": {
+    "mainImage": "/pl/resale/images/6-10-012/1.jpg",
+    "images": [
+      "/pl/resale/images/6-10-012/1.jpg",
+      "/pl/resale/images/6-10-012/2.jpg",
+      "/pl/resale/images/6-10-012/3.jpg",
+      "/pl/resale/images/6-10-012/4.jpg",
+      "/pl/resale/images/6-10-012/5.jpg",
+      "/pl/resale/images/6-10-012/6.jpg",
+      "/pl/resale/images/6-10-012/7.jpg",
+      "/pl/resale/images/6-10-012/8.jpg",
+      "/pl/resale/images/6-10-012/9.jpg",
+      "/pl/resale/images/6-10-012/10.jpg"
+    ]
+  },
+  "terraceArea": 33,
+  "floor": 0,
+  "yearBuilt": 2007,
+  "seaDistance": 100,
+  "pool": true,
+  "airConditioning": true,
+  "source": {
+    "channel": "Telegram",
+    "lot": 144,
+    "messageId": "message509",
+    "photoFiles": [
+      "photos/photo_509_0.jpg",
+      "photos/photo_510_0.jpg",
+      "photos/photo_511_0.jpg",
+      "photos/photo_512_0.jpg",
+      "photos/photo_513_0.jpg",
+      "photos/photo_514_0.jpg",
+      "photos/photo_515_0.jpg",
+      "photos/photo_516_0.jpg",
+      "photos/photo_517_0.jpg",
+      "photos/photo_518_0.jpg"
+    ]
+  }
+},
+{
+  "id": "6-10-013",
+  "objectCode": "6-10-013",
+  "publicCode": "6-10-013",
+  "slug": "6-10-013",
+  "category": "resale",
+  "status": "draft",
+  "title": "Stylowy apartament po remoncie 150 m od morza w Torrevieja",
+  "price": "299 950 €",
+  "priceValue": 299950,
+  "filterLocation": "torrevieja",
+  "image": "/pl/resale/images/6-10-013/1.jpg",
+  "images": [
+    "/pl/resale/images/6-10-013/1.jpg",
+    "/pl/resale/images/6-10-013/2.jpg",
+    "/pl/resale/images/6-10-013/3.jpg",
+    "/pl/resale/images/6-10-013/4.jpg",
+    "/pl/resale/images/6-10-013/5.jpg",
+    "/pl/resale/images/6-10-013/6.jpg",
+    "/pl/resale/images/6-10-013/7.jpg",
+    "/pl/resale/images/6-10-013/8.jpg",
+    "/pl/resale/images/6-10-013/9.jpg",
+    "/pl/resale/images/6-10-013/10.jpg"
+  ],
+  "desc": "Mieszkanie o powierzchni 86 m² z trzema sypialniami, dwiema łazienkami oraz tarasem 4 m².",
+  "translations": {
+    "pl": {
+      "title": "Stylowy apartament po remoncie 150 m od morza w Torrevieja",
+      "pageDescription": "Mieszkanie o powierzchni 86 m² z trzema sypialniami, dwiema łazienkami oraz tarasem 4 m². W kwietniu 2026 roku przeprowadzono pełny remont z wykorzystaniem wysokiej jakości materiałów. Od plaży dzieli je jedynie 150 m. Oferta dla osób poszukujących odnowionego mieszkania w nadmorskim otoczeniu.",
+      "desc": "Mieszkanie o powierzchni 86 m² z trzema sypialniami, dwiema łazienkami oraz tarasem 4 m².",
+      "shortIntro": "Mieszkanie o powierzchni 86 m² z trzema sypialniami, dwiema łazienkami oraz tarasem 4 m².",
+      "seoTitle": "Stylowy apartament po remoncie 150 m od morza w Torrevieja | Costa Blanca Invest",
+      "seoDescription": "Mieszkanie o powierzchni 86 m² z trzema sypialniami, dwiema łazienkami oraz tarasem 4 m². W kwietniu 2026 roku przeprowadzono pełny remont z…",
+      "metaDescription": "Mieszkanie o powierzchni 86 m² z trzema sypialniami, dwiema łazienkami oraz tarasem 4 m². W kwietniu 2026 roku przeprowadzono pełny remont z…",
+      "h1": "Stylowy apartament po remoncie 150 m od morza w Torrevieja",
+      "keywords": [
+        "Stylowy apartament po remoncie 150 m od morza w Torrevieja",
+        "Torrevieja",
+        "nieruchomości z rynku wtórnego"
+      ]
+    },
+    "es": {
+      "title": "Apartamento elegante reformado a 150 m del mar en Torrevieja",
+      "pageDescription": "Vivienda de 86 m² con tres dormitorios, dos baños y terraza de 4 m². Reforma integral realizada en abril de 2026 con materiales de alta calidad. La playa está a solo 150 m. Una opción para quienes buscan una vivienda reformada cerca del litoral.",
+      "desc": "Vivienda de 86 m² con tres dormitorios, dos baños y terraza de 4 m².",
+      "shortIntro": "Vivienda de 86 m² con tres dormitorios, dos baños y terraza de 4 m².",
+      "seoTitle": "Apartamento elegante reformado a 150 m del mar en Torrevieja | Costa Blanca Invest",
+      "seoDescription": "Vivienda de 86 m² con tres dormitorios, dos baños y terraza de 4 m². Reforma integral realizada en abril de 2026 con materiales de alta calidad. La…",
+      "metaDescription": "Vivienda de 86 m² con tres dormitorios, dos baños y terraza de 4 m². Reforma integral realizada en abril de 2026 con materiales de alta calidad. La…",
+      "h1": "Apartamento elegante reformado a 150 m del mar en Torrevieja",
+      "keywords": [
+        "Apartamento elegante reformado a 150 m del mar en Torrevieja",
+        "Torrevieja",
+        "vivienda de segunda mano"
+      ]
+    },
+    "en": {
+      "title": "Stylish renovated apartment 150 m from the sea in Torrevieja",
+      "pageDescription": "An 86 m² apartment with three bedrooms, two bathrooms and a 4 m² terrace. Fully renovated in April 2026 using high-quality materials. The beach is only 150 m away. An appealing option for buyers looking for a renovated home near the coast.",
+      "desc": "An 86 m² apartment with three bedrooms, two bathrooms and a 4 m² terrace.",
+      "shortIntro": "An 86 m² apartment with three bedrooms, two bathrooms and a 4 m² terrace.",
+      "seoTitle": "Stylish renovated apartment 150 m from the sea in Torrevieja | Costa Blanca Invest",
+      "seoDescription": "An 86 m² apartment with three bedrooms, two bathrooms and a 4 m² terrace. Fully renovated in April 2026 using high-quality materials. The beach is only…",
+      "metaDescription": "An 86 m² apartment with three bedrooms, two bathrooms and a 4 m² terrace. Fully renovated in April 2026 using high-quality materials. The beach is only…",
+      "h1": "Stylish renovated apartment 150 m from the sea in Torrevieja",
+      "keywords": [
+        "Stylish renovated apartment 150 m from the sea in Torrevieja",
+        "Torrevieja",
+        "resale property"
+      ]
+    },
+    "ru": {
+      "title": "Стильная квартира после ремонта в 150 м от моря в Торревьехе",
+      "pageDescription": "Квартира 86 м² с тремя спальнями, двумя санузлами и террасой 4 м². В апреле 2026 года выполнен капитальный ремонт с использованием качественных материалов. До пляжа всего 150 м. Вариант для тех, кто ищет обновлённую квартиру рядом с морем.",
+      "desc": "Квартира 86 м² с тремя спальнями, двумя санузлами и террасой 4 м².",
+      "shortIntro": "Квартира 86 м² с тремя спальнями, двумя санузлами и террасой 4 м².",
+      "seoTitle": "Стильная квартира после ремонта в 150 м от моря в Торревьехе | Costa Blanca Invest",
+      "seoDescription": "Квартира 86 м² с тремя спальнями, двумя санузлами и террасой 4 м². В апреле 2026 года выполнен капитальный ремонт с использованием качественных…",
+      "metaDescription": "Квартира 86 м² с тремя спальнями, двумя санузлами и террасой 4 м². В апреле 2026 года выполнен капитальный ремонт с использованием качественных…",
+      "h1": "Стильная квартира после ремонта в 150 м от моря в Торревьехе",
+      "keywords": [
+        "Стильная квартира после ремонта в 150 м от моря в Торревьехе",
+        "Torrevieja",
+        "вторичная недвижимость"
+      ]
+    },
+    "uk": {
+      "title": "Стильна квартира після ремонту за 150 м від моря в Торрев’єсі",
+      "pageDescription": "Квартира 86 м² із трьома спальнями, двома санвузлами й терасою 4 м². У квітні 2026 року виконано капітальний ремонт із використанням якісних матеріалів. До пляжу лише 150 м. Варіант для тих, хто шукає оновлену квартиру біля моря.",
+      "desc": "Квартира 86 м² із трьома спальнями, двома санвузлами й терасою 4 м².",
+      "shortIntro": "Квартира 86 м² із трьома спальнями, двома санвузлами й терасою 4 м².",
+      "seoTitle": "Стильна квартира після ремонту за 150 м від моря в Торрев’єсі | Costa Blanca Invest",
+      "seoDescription": "Квартира 86 м² із трьома спальнями, двома санвузлами й терасою 4 м². У квітні 2026 року виконано капітальний ремонт із використанням якісних…",
+      "metaDescription": "Квартира 86 м² із трьома спальнями, двома санвузлами й терасою 4 м². У квітні 2026 року виконано капітальний ремонт із використанням якісних…",
+      "h1": "Стильна квартира після ремонту за 150 м від моря в Торрев’єсі",
+      "keywords": [
+        "Стильна квартира після ремонту за 150 м від моря в Торрев’єсі",
+        "Torrevieja",
+        "вторинна нерухомість"
+      ]
+    }
+  },
+  "location": {
+    "city": "Torrevieja",
+    "country": "Spain",
+    "district": null
+  },
+  "pricing": {
+    "price": 299950,
+    "currency": "EUR"
+  },
+  "specs": {
+    "builtArea": 86,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "terraceArea": 4,
+    "seaDistance": 150
+  },
+  "dataQuality": {
+    "availabilityVerified": false,
+    "photoRightsVerified": true
+  },
+  "canonicalSlug": "6-10-013",
+  "shareSlug": "6-10-013",
+  "publishedAt": "2026-10-13T12:56:45",
+  "addedAt": "2026-12-16",
+  "updatedAt": "2026-12-16",
+  "market": "resale",
+  "propertyType": "apartment",
+  "city": "Torrevieja",
+  "district": null,
+  "builtArea": 86,
+  "bedrooms": 3,
+  "bathrooms": 2,
+  "previousPrice": null,
+  "priceReduction": null,
+  "priceReductionPercent": null,
+  "href": "/pl/property/?category=resale&slug=6-10-013",
+  "shortIntro": "Mieszkanie o powierzchni 86 m² z trzema sypialniami, dwiema łazienkami oraz tarasem 4 m².",
+  "seoTitle": "Stylowy apartament po remoncie 150 m od morza w Torrevieja | Costa Blanca Invest",
+  "seoDescription": "Mieszkanie o powierzchni 86 m² z trzema sypialniami, dwiema łazienkami oraz tarasem 4 m². W kwietniu 2026 roku przeprowadzono pełny remont z…",
+  "seoDescriptionMultilang": {
+    "pl": "Mieszkanie o powierzchni 86 m² z trzema sypialniami, dwiema łazienkami oraz tarasem 4 m². W kwietniu 2026 roku przeprowadzono pełny remont z…",
+    "es": "Vivienda de 86 m² con tres dormitorios, dos baños y terraza de 4 m². Reforma integral realizada en abril de 2026 con materiales de alta calidad. La…",
+    "en": "An 86 m² apartment with three bedrooms, two bathrooms and a 4 m² terrace. Fully renovated in April 2026 using high-quality materials. The beach is only…",
+    "ru": "Квартира 86 м² с тремя спальнями, двумя санузлами и террасой 4 м². В апреле 2026 года выполнен капитальный ремонт с использованием качественных…",
+    "uk": "Квартира 86 м² із трьома спальнями, двома санвузлами й терасою 4 м². У квітні 2026 року виконано капітальний ремонт із використанням якісних…"
+  },
+  "shortIntroMultilang": {
+    "pl": "Mieszkanie o powierzchni 86 m² z trzema sypialniami, dwiema łazienkami oraz tarasem 4 m².",
+    "es": "Vivienda de 86 m² con tres dormitorios, dos baños y terraza de 4 m².",
+    "en": "An 86 m² apartment with three bedrooms, two bathrooms and a 4 m² terrace.",
+    "ru": "Квартира 86 м² с тремя спальнями, двумя санузлами и террасой 4 м².",
+    "uk": "Квартира 86 м² із трьома спальнями, двома санвузлами й терасою 4 м²."
+  },
+  "keywords": [
+    "Stylowy apartament po remoncie 150 m od morza w Torrevieja",
+    "Torrevieja",
+    "nieruchomości z rynku wtórnego"
+  ],
+  "media": {
+    "mainImage": "/pl/resale/images/6-10-013/1.jpg",
+    "images": [
+      "/pl/resale/images/6-10-013/1.jpg",
+      "/pl/resale/images/6-10-013/2.jpg",
+      "/pl/resale/images/6-10-013/3.jpg",
+      "/pl/resale/images/6-10-013/4.jpg",
+      "/pl/resale/images/6-10-013/5.jpg",
+      "/pl/resale/images/6-10-013/6.jpg",
+      "/pl/resale/images/6-10-013/7.jpg",
+      "/pl/resale/images/6-10-013/8.jpg",
+      "/pl/resale/images/6-10-013/9.jpg",
+      "/pl/resale/images/6-10-013/10.jpg"
+    ]
+  },
+  "terraceArea": 4,
+  "seaDistance": 150,
+  "source": {
+    "channel": "Telegram",
+    "lot": 148,
+    "messageId": "message531",
+    "photoFiles": [
+      "photos/photo_531_0.jpg",
+      "photos/photo_532_0.jpg",
+      "photos/photo_533_0.jpg",
+      "photos/photo_534_0.jpg",
+      "photos/photo_535_0.jpg",
+      "photos/photo_536_0.jpg",
+      "photos/photo_537_0.jpg",
+      "photos/photo_538_0.jpg",
+      "photos/photo_539_0.jpg",
+      "photos/photo_540_0.jpg"
+    ]
+  }
+},
+{
+  "id": "6-10-014",
+  "objectCode": "6-10-014",
+  "publicCode": "6-10-014",
+  "slug": "6-10-014",
+  "category": "resale",
+  "status": "draft",
+  "title": "Odnowiony apartament z widokiem na marinę w Torrevieja",
+  "price": "239 500 €",
+  "priceValue": 239500,
+  "filterLocation": "torrevieja",
+  "image": "/pl/resale/images/6-10-014/1.jpg",
+  "images": [
+    "/pl/resale/images/6-10-014/1.jpg",
+    "/pl/resale/images/6-10-014/2.jpg",
+    "/pl/resale/images/6-10-014/3.jpg",
+    "/pl/resale/images/6-10-014/4.jpg",
+    "/pl/resale/images/6-10-014/5.jpg",
+    "/pl/resale/images/6-10-014/6.jpg",
+    "/pl/resale/images/6-10-014/7.jpg",
+    "/pl/resale/images/6-10-014/8.jpg",
+    "/pl/resale/images/6-10-014/9.jpg",
+    "/pl/resale/images/6-10-014/10.jpg"
+  ],
+  "desc": "Mieszkanie o powierzchni całkowitej 83 m² i mieszkalnej 69 m², na piątym piętrze z windą.",
+  "translations": {
+    "pl": {
+      "title": "Odnowiony apartament z widokiem na marinę w Torrevieja",
+      "pageDescription": "Mieszkanie o powierzchni całkowitej 83 m² i mieszkalnej 69 m², na piątym piętrze z windą. Dwie sypialnie i dwie łazienki. Taras 12 m² o południowo-zachodniej orientacji, widok na morze i marinę jachtową. Apartament po remoncie, atrakcyjny dla miłośników nadmorskiego stylu życia.",
+      "desc": "Mieszkanie o powierzchni całkowitej 83 m² i mieszkalnej 69 m², na piątym piętrze z windą.",
+      "shortIntro": "Mieszkanie o powierzchni całkowitej 83 m² i mieszkalnej 69 m², na piątym piętrze z windą.",
+      "seoTitle": "Odnowiony apartament z widokiem na marinę w Torrevieja | Costa Blanca Invest",
+      "seoDescription": "Mieszkanie o powierzchni całkowitej 83 m² i mieszkalnej 69 m², na piątym piętrze z windą. Dwie sypialnie i dwie łazienki. Taras 12 m² o…",
+      "metaDescription": "Mieszkanie o powierzchni całkowitej 83 m² i mieszkalnej 69 m², na piątym piętrze z windą. Dwie sypialnie i dwie łazienki. Taras 12 m² o…",
+      "h1": "Odnowiony apartament z widokiem na marinę w Torrevieja",
+      "keywords": [
+        "Odnowiony apartament z widokiem na marinę w Torrevieja",
+        "Torrevieja",
+        "nieruchomości z rynku wtórnego"
+      ]
+    },
+    "es": {
+      "title": "Apartamento reformado con vistas al puerto deportivo en Torrevieja",
+      "pageDescription": "Vivienda de 83 m² totales y 69 m² de superficie habitable, en quinta planta con ascensor. Dos dormitorios y dos baños. Terraza de 12 m², orientación suroeste y vistas al mar y al puerto deportivo. Apartamento reformado para disfrutar de la vida junto al Mediterráneo.",
+      "desc": "Vivienda de 83 m² totales y 69 m² de superficie habitable, en quinta planta con ascensor.",
+      "shortIntro": "Vivienda de 83 m² totales y 69 m² de superficie habitable, en quinta planta con ascensor.",
+      "seoTitle": "Apartamento reformado con vistas al puerto deportivo en Torrevieja | Costa Blanca Invest",
+      "seoDescription": "Vivienda de 83 m² totales y 69 m² de superficie habitable, en quinta planta con ascensor. Dos dormitorios y dos baños. Terraza de 12 m², orientación…",
+      "metaDescription": "Vivienda de 83 m² totales y 69 m² de superficie habitable, en quinta planta con ascensor. Dos dormitorios y dos baños. Terraza de 12 m², orientación…",
+      "h1": "Apartamento reformado con vistas al puerto deportivo en Torrevieja",
+      "keywords": [
+        "Apartamento reformado con vistas al puerto deportivo en Torrevieja",
+        "Torrevieja",
+        "vivienda de segunda mano"
+      ]
+    },
+    "en": {
+      "title": "Renovated apartment overlooking the marina in Torrevieja",
+      "pageDescription": "Apartment of 83 m² total and 69 m² living area on the fifth floor with lift. Two bedrooms and two bathrooms. A 12 m² terrace, south-west orientation and views of the sea and yacht marina. A renovated home for those who enjoy coastal living.",
+      "desc": "Apartment of 83 m² total and 69 m² living area on the fifth floor with lift.",
+      "shortIntro": "Apartment of 83 m² total and 69 m² living area on the fifth floor with lift.",
+      "seoTitle": "Renovated apartment overlooking the marina in Torrevieja | Costa Blanca Invest",
+      "seoDescription": "Apartment of 83 m² total and 69 m² living area on the fifth floor with lift. Two bedrooms and two bathrooms. A 12 m² terrace, south-west orientation…",
+      "metaDescription": "Apartment of 83 m² total and 69 m² living area on the fifth floor with lift. Two bedrooms and two bathrooms. A 12 m² terrace, south-west orientation…",
+      "h1": "Renovated apartment overlooking the marina in Torrevieja",
+      "keywords": [
+        "Renovated apartment overlooking the marina in Torrevieja",
+        "Torrevieja",
+        "resale property"
+      ]
+    },
+    "ru": {
+      "title": "Квартира после ремонта с видом на яхтенную марину в Торревьехе",
+      "pageDescription": "Квартира общей площадью 83 м² и жилой площадью 69 м² на пятом этаже дома с лифтом. Две спальни и два санузла. Терраса 12 м², юго-западная ориентация, вид на море и яхтенную марину. Квартира после ремонта для любителей средиземноморского образа жизни.",
+      "desc": "Квартира общей площадью 83 м² и жилой площадью 69 м² на пятом этаже дома с лифтом.",
+      "shortIntro": "Квартира общей площадью 83 м² и жилой площадью 69 м² на пятом этаже дома с лифтом.",
+      "seoTitle": "Квартира после ремонта с видом на яхтенную марину в Торревьехе | Costa Blanca Invest",
+      "seoDescription": "Квартира общей площадью 83 м² и жилой площадью 69 м² на пятом этаже дома с лифтом. Две спальни и два санузла. Терраса 12 м², юго-западная ориентация…",
+      "metaDescription": "Квартира общей площадью 83 м² и жилой площадью 69 м² на пятом этаже дома с лифтом. Две спальни и два санузла. Терраса 12 м², юго-западная ориентация…",
+      "h1": "Квартира после ремонта с видом на яхтенную марину в Торревьехе",
+      "keywords": [
+        "Квартира после ремонта с видом на яхтенную марину в Торревьехе",
+        "Torrevieja",
+        "вторичная недвижимость"
+      ]
+    },
+    "uk": {
+      "title": "Квартира після ремонту з видом на яхтову марину в Торрев’єсі",
+      "pageDescription": "Квартира загальною площею 83 м² та житловою площею 69 м² на п’ятому поверсі будинку з ліфтом. Дві спальні й два санвузли. Тераса 12 м², південно-західна орієнтація, вид на море і яхтову марину. Квартира після ремонту для прихильників середземноморського стилю життя.",
+      "desc": "Квартира загальною площею 83 м² та житловою площею 69 м² на п’ятому поверсі будинку з ліфтом.",
+      "shortIntro": "Квартира загальною площею 83 м² та житловою площею 69 м² на п’ятому поверсі будинку з ліфтом.",
+      "seoTitle": "Квартира після ремонту з видом на яхтову марину в Торрев’єсі | Costa Blanca Invest",
+      "seoDescription": "Квартира загальною площею 83 м² та житловою площею 69 м² на п’ятому поверсі будинку з ліфтом. Дві спальні й два санвузли. Тераса 12 м²…",
+      "metaDescription": "Квартира загальною площею 83 м² та житловою площею 69 м² на п’ятому поверсі будинку з ліфтом. Дві спальні й два санвузли. Тераса 12 м²…",
+      "h1": "Квартира після ремонту з видом на яхтову марину в Торрев’єсі",
+      "keywords": [
+        "Квартира після ремонту з видом на яхтову марину в Торрев’єсі",
+        "Torrevieja",
+        "вторинна нерухомість"
+      ]
+    }
+  },
+  "location": {
+    "city": "Torrevieja",
+    "country": "Spain",
+    "district": null
+  },
+  "pricing": {
+    "price": 239500,
+    "currency": "EUR"
+  },
+  "specs": {
+    "builtArea": 83,
+    "usableArea": 69,
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "floor": 5,
+    "lift": true,
+    "orientation": "southwest",
+    "terraceArea": 12,
+    "seaView": true
+  },
+  "dataQuality": {
+    "availabilityVerified": false,
+    "photoRightsVerified": true
+  },
+  "canonicalSlug": "6-10-014",
+  "shareSlug": "6-10-014",
+  "publishedAt": "2026-10-19T14:56:02",
+  "addedAt": "2026-12-16",
+  "updatedAt": "2026-12-16",
+  "market": "resale",
+  "propertyType": "apartment",
+  "city": "Torrevieja",
+  "district": null,
+  "builtArea": 83,
+  "bedrooms": 2,
+  "bathrooms": 2,
+  "previousPrice": null,
+  "priceReduction": null,
+  "priceReductionPercent": null,
+  "href": "/pl/property/?category=resale&slug=6-10-014",
+  "shortIntro": "Mieszkanie o powierzchni całkowitej 83 m² i mieszkalnej 69 m², na piątym piętrze z windą.",
+  "seoTitle": "Odnowiony apartament z widokiem na marinę w Torrevieja | Costa Blanca Invest",
+  "seoDescription": "Mieszkanie o powierzchni całkowitej 83 m² i mieszkalnej 69 m², na piątym piętrze z windą. Dwie sypialnie i dwie łazienki. Taras 12 m² o…",
+  "seoDescriptionMultilang": {
+    "pl": "Mieszkanie o powierzchni całkowitej 83 m² i mieszkalnej 69 m², na piątym piętrze z windą. Dwie sypialnie i dwie łazienki. Taras 12 m² o…",
+    "es": "Vivienda de 83 m² totales y 69 m² de superficie habitable, en quinta planta con ascensor. Dos dormitorios y dos baños. Terraza de 12 m², orientación…",
+    "en": "Apartment of 83 m² total and 69 m² living area on the fifth floor with lift. Two bedrooms and two bathrooms. A 12 m² terrace, south-west orientation…",
+    "ru": "Квартира общей площадью 83 м² и жилой площадью 69 м² на пятом этаже дома с лифтом. Две спальни и два санузла. Терраса 12 м², юго-западная ориентация…",
+    "uk": "Квартира загальною площею 83 м² та житловою площею 69 м² на п’ятому поверсі будинку з ліфтом. Дві спальні й два санвузли. Тераса 12 м²…"
+  },
+  "shortIntroMultilang": {
+    "pl": "Mieszkanie o powierzchni całkowitej 83 m² i mieszkalnej 69 m², na piątym piętrze z windą.",
+    "es": "Vivienda de 83 m² totales y 69 m² de superficie habitable, en quinta planta con ascensor.",
+    "en": "Apartment of 83 m² total and 69 m² living area on the fifth floor with lift.",
+    "ru": "Квартира общей площадью 83 м² и жилой площадью 69 м² на пятом этаже дома с лифтом.",
+    "uk": "Квартира загальною площею 83 м² та житловою площею 69 м² на п’ятому поверсі будинку з ліфтом."
+  },
+  "keywords": [
+    "Odnowiony apartament z widokiem na marinę w Torrevieja",
+    "Torrevieja",
+    "nieruchomości z rynku wtórnego"
+  ],
+  "media": {
+    "mainImage": "/pl/resale/images/6-10-014/1.jpg",
+    "images": [
+      "/pl/resale/images/6-10-014/1.jpg",
+      "/pl/resale/images/6-10-014/2.jpg",
+      "/pl/resale/images/6-10-014/3.jpg",
+      "/pl/resale/images/6-10-014/4.jpg",
+      "/pl/resale/images/6-10-014/5.jpg",
+      "/pl/resale/images/6-10-014/6.jpg",
+      "/pl/resale/images/6-10-014/7.jpg",
+      "/pl/resale/images/6-10-014/8.jpg",
+      "/pl/resale/images/6-10-014/9.jpg",
+      "/pl/resale/images/6-10-014/10.jpg"
+    ]
+  },
+  "usableArea": 69,
+  "floor": 5,
+  "lift": true,
+  "orientation": "southwest",
+  "terraceArea": 12,
+  "seaView": true,
+  "source": {
+    "channel": "Telegram",
+    "lot": 152,
+    "messageId": "message565",
+    "photoFiles": [
+      "photos/photo_565_0.jpg",
+      "photos/photo_566_0.jpg",
+      "photos/photo_567_0.jpg",
+      "photos/photo_568_0.jpg",
+      "photos/photo_569_0.jpg",
+      "photos/photo_570_0.jpg",
+      "photos/photo_571_0.jpg",
+      "photos/photo_572_0.jpg",
+      "photos/photo_573_0.jpg",
+      "photos/photo_574_0.jpg"
+    ]
+  }
+},
+{
+  "id": "6-10-015",
+  "objectCode": "6-10-015",
+  "publicCode": "6-10-015",
+  "slug": "6-10-015",
+  "category": "resale",
+  "status": "draft",
+  "title": "Dom szeregowy z czterema sypialniami i basenem – Aguas Nuevas",
+  "price": "235 000 €",
+  "priceValue": 235000,
+  "filterLocation": "torrevieja",
+  "image": "/pl/resale/images/6-10-015/1.jpg",
+  "images": [
+    "/pl/resale/images/6-10-015/1.jpg",
+    "/pl/resale/images/6-10-015/2.jpg",
+    "/pl/resale/images/6-10-015/3.jpg",
+    "/pl/resale/images/6-10-015/4.jpg",
+    "/pl/resale/images/6-10-015/5.jpg",
+    "/pl/resale/images/6-10-015/6.jpg",
+    "/pl/resale/images/6-10-015/7.jpg",
+    "/pl/resale/images/6-10-015/8.jpg",
+    "/pl/resale/images/6-10-015/9.jpg",
+    "/pl/resale/images/6-10-015/10.jpg"
+  ],
+  "desc": "Dwupoziomowy dom szeregowy 82 m² z działką 50 m².",
+  "translations": {
+    "pl": {
+      "title": "Dom szeregowy z czterema sypialniami i basenem – Aguas Nuevas",
+      "pageDescription": "Dwupoziomowy dom szeregowy 82 m² z działką 50 m². Cztery sypialnie, dwie łazienki, ogród, taras i solarium. Klimatyzacja, parking oraz wspólny basen. Położony w Aguas Nuevas w Torrevieja, w pobliżu szkół, centrów handlowych, aptek i placówek medycznych. Praktyczne rozwiązanie dla rodziny.",
+      "desc": "Dwupoziomowy dom szeregowy 82 m² z działką 50 m².",
+      "shortIntro": "Dwupoziomowy dom szeregowy 82 m² z działką 50 m².",
+      "seoTitle": "Dom szeregowy z czterema sypialniami i basenem – Aguas Nuevas | Costa Blanca Invest",
+      "seoDescription": "Dwupoziomowy dom szeregowy 82 m² z działką 50 m². Cztery sypialnie, dwie łazienki, ogród, taras i solarium. Klimatyzacja, parking oraz wspólny basen.…",
+      "metaDescription": "Dwupoziomowy dom szeregowy 82 m² z działką 50 m². Cztery sypialnie, dwie łazienki, ogród, taras i solarium. Klimatyzacja, parking oraz wspólny basen.…",
+      "h1": "Dom szeregowy z czterema sypialniami i basenem – Aguas Nuevas",
+      "keywords": [
+        "Dom szeregowy z czterema sypialniami i basenem – Aguas Nuevas",
+        "Torrevieja",
+        "Aguas Nuevas",
+        "nieruchomości z rynku wtórnego"
+      ]
+    },
+    "es": {
+      "title": "Adosado con cuatro dormitorios y piscina – Aguas Nuevas",
+      "pageDescription": "Adosado de dos plantas de 82 m² con parcela de 50 m². Cuatro dormitorios, dos baños, jardín, terraza y solárium. Aire acondicionado, aparcamiento y piscina comunitaria. Ubicado en Aguas Nuevas, Torrevieja, cerca de colegios, centros comerciales, farmacias y centros médicos. Una opción práctica para familias.",
+      "desc": "Adosado de dos plantas de 82 m² con parcela de 50 m².",
+      "shortIntro": "Adosado de dos plantas de 82 m² con parcela de 50 m².",
+      "seoTitle": "Adosado con cuatro dormitorios y piscina – Aguas Nuevas | Costa Blanca Invest",
+      "seoDescription": "Adosado de dos plantas de 82 m² con parcela de 50 m². Cuatro dormitorios, dos baños, jardín, terraza y solárium. Aire acondicionado, aparcamiento y…",
+      "metaDescription": "Adosado de dos plantas de 82 m² con parcela de 50 m². Cuatro dormitorios, dos baños, jardín, terraza y solárium. Aire acondicionado, aparcamiento y…",
+      "h1": "Adosado con cuatro dormitorios y piscina – Aguas Nuevas",
+      "keywords": [
+        "Adosado con cuatro dormitorios y piscina – Aguas Nuevas",
+        "Torrevieja",
+        "Aguas Nuevas",
+        "vivienda de segunda mano"
+      ]
+    },
+    "en": {
+      "title": "Four-bedroom townhouse with pool – Aguas Nuevas",
+      "pageDescription": "Two-storey 82 m² townhouse with a 50 m² plot. Four bedrooms, two bathrooms, garden, terrace and solarium. Air conditioning, parking and communal swimming pool. Located in Aguas Nuevas, Torrevieja, close to schools, shopping centres, pharmacies and medical facilities. A practical family home.",
+      "desc": "Two-storey 82 m² townhouse with a 50 m² plot.",
+      "shortIntro": "Two-storey 82 m² townhouse with a 50 m² plot.",
+      "seoTitle": "Four-bedroom townhouse with pool – Aguas Nuevas | Costa Blanca Invest",
+      "seoDescription": "Two-storey 82 m² townhouse with a 50 m² plot. Four bedrooms, two bathrooms, garden, terrace and solarium. Air conditioning, parking and communal…",
+      "metaDescription": "Two-storey 82 m² townhouse with a 50 m² plot. Four bedrooms, two bathrooms, garden, terrace and solarium. Air conditioning, parking and communal…",
+      "h1": "Four-bedroom townhouse with pool – Aguas Nuevas",
+      "keywords": [
+        "Four-bedroom townhouse with pool – Aguas Nuevas",
+        "Torrevieja",
+        "Aguas Nuevas",
+        "resale property"
+      ]
+    },
+    "ru": {
+      "title": "Таунхаус с четырьмя спальнями и бассейном – Aguas Nuevas",
+      "pageDescription": "Двухэтажный таунхаус 82 м² с участком 50 м². Четыре спальни, два санузла, сад, терраса и солярий. Кондиционеры, парковка и общий бассейн. Район Aguas Nuevas, Торревьеха, рядом школы, торговые центры, аптеки и медицинские учреждения. Практичный вариант для семьи.",
+      "desc": "Двухэтажный таунхаус 82 м² с участком 50 м².",
+      "shortIntro": "Двухэтажный таунхаус 82 м² с участком 50 м².",
+      "seoTitle": "Таунхаус с четырьмя спальнями и бассейном – Aguas Nuevas | Costa Blanca Invest",
+      "seoDescription": "Двухэтажный таунхаус 82 м² с участком 50 м². Четыре спальни, два санузла, сад, терраса и солярий. Кондиционеры, парковка и общий бассейн. Район Aguas…",
+      "metaDescription": "Двухэтажный таунхаус 82 м² с участком 50 м². Четыре спальни, два санузла, сад, терраса и солярий. Кондиционеры, парковка и общий бассейн. Район Aguas…",
+      "h1": "Таунхаус с четырьмя спальнями и бассейном – Aguas Nuevas",
+      "keywords": [
+        "Таунхаус с четырьмя спальнями и бассейном – Aguas Nuevas",
+        "Torrevieja",
+        "Aguas Nuevas",
+        "вторичная недвижимость"
+      ]
+    },
+    "uk": {
+      "title": "Таунхаус із чотирма спальнями та басейном – Aguas Nuevas",
+      "pageDescription": "Двоповерховий таунхаус 82 м² із ділянкою 50 м². Чотири спальні, два санвузли, сад, тераса й солярій. Кондиціонери, паркування та спільний басейн. Район Aguas Nuevas, Торрев’єха, поруч школи, торгові центри, аптеки й медичні заклади. Практичний варіант для родини.",
+      "desc": "Двоповерховий таунхаус 82 м² із ділянкою 50 м².",
+      "shortIntro": "Двоповерховий таунхаус 82 м² із ділянкою 50 м².",
+      "seoTitle": "Таунхаус із чотирма спальнями та басейном – Aguas Nuevas | Costa Blanca Invest",
+      "seoDescription": "Двоповерховий таунхаус 82 м² із ділянкою 50 м². Чотири спальні, два санвузли, сад, тераса й солярій. Кондиціонери, паркування та спільний басейн. Район…",
+      "metaDescription": "Двоповерховий таунхаус 82 м² із ділянкою 50 м². Чотири спальні, два санвузли, сад, тераса й солярій. Кондиціонери, паркування та спільний басейн. Район…",
+      "h1": "Таунхаус із чотирма спальнями та басейном – Aguas Nuevas",
+      "keywords": [
+        "Таунхаус із чотирма спальнями та басейном – Aguas Nuevas",
+        "Torrevieja",
+        "Aguas Nuevas",
+        "вторинна нерухомість"
+      ]
+    }
+  },
+  "location": {
+    "city": "Torrevieja",
+    "country": "Spain",
+    "district": "Aguas Nuevas"
+  },
+  "pricing": {
+    "price": 235000,
+    "currency": "EUR"
+  },
+  "specs": {
+    "builtArea": 82,
+    "plotArea": 50,
+    "bedrooms": 4,
+    "bathrooms": 2,
+    "pool": true,
+    "parking": true,
+    "airConditioning": true,
+    "solarium": true,
+    "terrace": true
+  },
+  "dataQuality": {
+    "availabilityVerified": false,
+    "photoRightsVerified": true
+  },
+  "canonicalSlug": "6-10-015",
+  "shareSlug": "6-10-015",
+  "publishedAt": "2026-10-19T15:12:53",
+  "addedAt": "2026-12-16",
+  "updatedAt": "2026-12-16",
+  "market": "resale",
+  "propertyType": "townhouse",
+  "city": "Torrevieja",
+  "district": "Aguas Nuevas",
+  "builtArea": 82,
+  "bedrooms": 4,
+  "bathrooms": 2,
+  "previousPrice": null,
+  "priceReduction": null,
+  "priceReductionPercent": null,
+  "href": "/pl/property/?category=resale&slug=6-10-015",
+  "shortIntro": "Dwupoziomowy dom szeregowy 82 m² z działką 50 m².",
+  "seoTitle": "Dom szeregowy z czterema sypialniami i basenem – Aguas Nuevas | Costa Blanca Invest",
+  "seoDescription": "Dwupoziomowy dom szeregowy 82 m² z działką 50 m². Cztery sypialnie, dwie łazienki, ogród, taras i solarium. Klimatyzacja, parking oraz wspólny basen.…",
+  "seoDescriptionMultilang": {
+    "pl": "Dwupoziomowy dom szeregowy 82 m² z działką 50 m². Cztery sypialnie, dwie łazienki, ogród, taras i solarium. Klimatyzacja, parking oraz wspólny basen.…",
+    "es": "Adosado de dos plantas de 82 m² con parcela de 50 m². Cuatro dormitorios, dos baños, jardín, terraza y solárium. Aire acondicionado, aparcamiento y…",
+    "en": "Two-storey 82 m² townhouse with a 50 m² plot. Four bedrooms, two bathrooms, garden, terrace and solarium. Air conditioning, parking and communal…",
+    "ru": "Двухэтажный таунхаус 82 м² с участком 50 м². Четыре спальни, два санузла, сад, терраса и солярий. Кондиционеры, парковка и общий бассейн. Район Aguas…",
+    "uk": "Двоповерховий таунхаус 82 м² із ділянкою 50 м². Чотири спальні, два санвузли, сад, тераса й солярій. Кондиціонери, паркування та спільний басейн. Район…"
+  },
+  "shortIntroMultilang": {
+    "pl": "Dwupoziomowy dom szeregowy 82 m² z działką 50 m².",
+    "es": "Adosado de dos plantas de 82 m² con parcela de 50 m².",
+    "en": "Two-storey 82 m² townhouse with a 50 m² plot.",
+    "ru": "Двухэтажный таунхаус 82 м² с участком 50 м².",
+    "uk": "Двоповерховий таунхаус 82 м² із ділянкою 50 м²."
+  },
+  "keywords": [
+    "Dom szeregowy z czterema sypialniami i basenem – Aguas Nuevas",
+    "Torrevieja",
+    "Aguas Nuevas",
+    "nieruchomości z rynku wtórnego"
+  ],
+  "media": {
+    "mainImage": "/pl/resale/images/6-10-015/1.jpg",
+    "images": [
+      "/pl/resale/images/6-10-015/1.jpg",
+      "/pl/resale/images/6-10-015/2.jpg",
+      "/pl/resale/images/6-10-015/3.jpg",
+      "/pl/resale/images/6-10-015/4.jpg",
+      "/pl/resale/images/6-10-015/5.jpg",
+      "/pl/resale/images/6-10-015/6.jpg",
+      "/pl/resale/images/6-10-015/7.jpg",
+      "/pl/resale/images/6-10-015/8.jpg",
+      "/pl/resale/images/6-10-015/9.jpg",
+      "/pl/resale/images/6-10-015/10.jpg"
+    ]
+  },
+  "plotArea": 50,
+  "pool": true,
+  "parking": true,
+  "airConditioning": true,
+  "solarium": true,
+  "terrace": true,
+  "source": {
+    "channel": "Telegram",
+    "lot": 153,
+    "messageId": "message575",
+    "photoFiles": [
+      "photos/photo_575_0.jpg",
+      "photos/photo_576_0.jpg",
+      "photos/photo_577_0.jpg",
+      "photos/photo_578_0.jpg",
+      "photos/photo_579_0.jpg",
+      "photos/photo_580_0.jpg",
+      "photos/photo_581_0.jpg",
+      "photos/photo_582_0.jpg",
+      "photos/photo_583_0.jpg",
+      "photos/photo_584_0.jpg"
+    ]
+  }
+}
 
 ]
