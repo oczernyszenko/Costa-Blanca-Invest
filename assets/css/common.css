@@ -1,0 +1,87 @@
+/* Costa Blanca Invest — shared foundation. Load before page-specific CSS. */
+:root {
+  --primary: #296c76;
+  --primary-dark: #1f545c;
+  --primary-pale: #f8fcfe;
+  --accent: #e28743;
+  --accent-dark: #c8742f;
+  --gold: #b49a70;
+  --bg: #faf9f6;
+  --text: #202020;
+  --text-soft: #5f6b76;
+  --muted: #74818b;
+  --line: rgba(15,23,42,.08);
+  --surface: #fff;
+  --shadow-soft: 0 8px 24px rgba(15,23,42,.05);
+  --shadow-lux: 0 30px 80px rgba(15,23,42,.12);
+  --radius: 20px;
+  --container: 1280px;
+  --body-font: Inter, Arial, sans-serif;
+  --header-height: 82px;
+  --h1-size: clamp(30px,5vw,58px);
+  --h2-size: clamp(24px,4vw,42px);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { margin: 0; font: 400 16px/1.72 var(--body-font); color: var(--text); background: var(--bg); }
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; text-decoration: none; }
+button, input, select, textarea { font: inherit; }
+button { cursor: pointer; }
+h1,h2,h3 { margin: 0 0 14px; line-height: 1.15; overflow-wrap: anywhere; }
+h1 { font-size: var(--h1-size); }
+h2 { font-size: var(--h2-size); }
+h3 { font-size: 22px; }
+p { margin: 0 0 14px; color: var(--text-soft); }
+:focus-visible { outline: 3px solid var(--primary); outline-offset: 3px; }
+.container { width: 100%; max-width: var(--container); margin-inline: auto; padding-inline: 24px; }
+.topbar { position: sticky; top: 0; z-index: 50; background: rgba(255,255,255,.94); border-bottom: 1px solid var(--line); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); }
+.topbar-inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; min-height: var(--header-height); flex-wrap: wrap; }
+.brand { display: inline-flex; align-items: center; gap: 12px; font-size: 18px; font-weight: 900; color: var(--primary-dark); }
+.nav { display: flex; align-items: center; justify-content: center; gap: 20px; flex-wrap: wrap; }
+.nav a { font-size: 15px; font-weight: 700; color: var(--text-soft); }
+.nav a:hover, .nav a[aria-current="page"] { color: var(--primary-dark); text-decoration: underline; text-underline-offset: 5px; }
+.lang-switcher { display: flex; align-items: center; justify-content: center; gap: 4px; padding: 4px; border: 1px solid var(--line); border-radius: 999px; background: #fff; }
+.lang-btn { display: inline-flex; align-items: center; justify-content: center; gap: 3px; min-width: 44px; min-height: 44px; padding: 4px 7px; border: 0; border-radius: 999px; background: transparent; color: var(--primary-dark); font-size: 12px; font-weight: 800; white-space: nowrap; }
+.lang-btn.active, .lang-btn[aria-pressed="true"] { background: var(--primary); color: #fff; }
+.btn, .contact-inline, .share-btn, .sticky-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 10px 20px; border: 1px solid var(--line); border-radius: 999px; background: #fff; color: var(--primary-dark); font-weight: 800; text-align: center; line-height: 1.3; }
+.btn-main { background: var(--accent-dark); color: #fff; }
+.btn-light, .sticky-wa { background: #087c40; color: #fff; }
+.share-btn.fb { background: #1877f2; color: #fff; }
+.btn:hover, .contact-inline:hover, .share-btn:hover, .sticky-btn:hover { box-shadow: var(--shadow-soft); }
+.cta-actions, .contact-inline-wrap, .share-actions, .footer-links { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 12px; }
+.section-card, .hero-card, .direction-card, .benefit-card, .process-card, .stat-card, .cta-box, .footer-card { min-width: 0; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); box-shadow: var(--shadow-soft); }
+.direction-card { overflow: hidden; }
+.direction-card img { width: 100%; aspect-ratio: 16/10; object-fit: cover; }
+.direction-card .card-body { padding: 24px; }
+.featured-price { color: var(--primary-dark); font-size: 23px; font-weight: 700; font-variant-numeric: tabular-nums; }
+/* Status classes shared by property cards and future catalog markup. */
+.cbi-promo-stack { display: flex; flex-wrap: wrap; gap: 6px; }
+.cbi-promo, .chip { display: inline-flex; align-items: center; width: fit-content; max-width: 100%; padding: 6px 10px; border-radius: 8px; background: #edf4f5; color: var(--primary-dark); font-size: 12px; font-weight: 800; line-height: 1.35; overflow-wrap: anywhere; }
+.cbi-sold { background: #e7e7e7; color: #414141; }
+.cbi-reserved { background: #f8e9c9; color: #704b0b; }
+.cbi-investor_price, .cbi-last_unit, .cbi-reduced { background: #a52c28; color: #fff; }
+.contact-form { display: grid; gap: 14px; width: 100%; max-width: 860px; margin-inline: auto; }
+.contact-form input, .contact-form textarea, .contact-form select { width: 100%; min-width: 0; padding: 14px 16px; border: 1px solid #c5d5d8; border-radius: 12px; background: #fff; color: var(--text); }
+.contact-form textarea { min-height: 130px; resize: vertical; }
+.contact-form-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 14px; }
+.footer { padding: 8px 0 54px; margin-top: 34px; font-size: 14px; color: var(--text-soft); }
+.footer-card { padding: 28px; text-align: center; }
+.footer-links a { font-weight: 700; color: var(--primary-dark); }
+@media (max-width: 768px) {
+  .container { padding-inline: 14px; }
+  .topbar-inner { flex-direction: column; gap: 8px; min-height: auto; padding-block: 8px; }
+  .nav { gap: 8px 14px; }
+  .nav a { font-size: 13px; }
+  .contact-form-grid { grid-template-columns: 1fr; }
+  .direction-card .card-body, .footer-card { padding: 18px; }
+}
+@media (max-width: 420px) {
+  .container { padding-inline: 10px; }
+  .lang-btn { min-width: 40px; padding-inline: 5px; }
+  .lang-switcher { gap: 2px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
