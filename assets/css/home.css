@@ -64,10 +64,12 @@
 }
 @media (max-width: 420px) { .hero-copy, .section-card, .cta-box { padding: 18px; } .stat-card, .benefit-card, .process-card { padding: 20px; } }
 
-/* Seasonal partner banner: decoration controlled by homepage script. */
-.partner-preview.is-festive { display: grid; grid-template-columns: minmax(0,1fr) minmax(100px,220px); align-items: center; gap: 24px; }
-.partner-copy { min-width: 0; grid-column: 1; grid-row: 1; }
-.partner-tree { grid-column: 2; grid-row: 1; width: 100%; max-height: 320px; object-fit: contain; justify-self: center; }
-.partner-tree[hidden] { display: none !important; }
-@media (max-width: 600px) { .partner-preview.is-festive { grid-template-columns: 1fr; gap: 12px; } .partner-tree { grid-column: 1; grid-row: 1; width: 88px; max-height: 140px; } .partner-preview.is-festive .partner-copy { grid-row: 2; } }
-
+/* Seasonal decoration shared by home and partners. */
+.partner-preview.is-festive { display:grid; grid-template-columns:minmax(0,1fr) 100px; align-items:center; gap:16px; }
+.partner-copy { min-width:0; grid-column:1; grid-row:1; }
+.partner-preview img.partner-tree { grid-column:2; grid-row:1; width:100px; height:140px; max-width:100%; max-height:140px; object-fit:contain; justify-self:center; background:transparent; }
+.partner-tree[hidden] { display:none !important; }
+@media (max-width:600px) {
+ .partner-preview.is-festive { grid-template-columns:minmax(0,1fr) 60px; gap:8px; }
+ .partner-preview img.partner-tree { width:60px; height:85px; max-height:85px; }
+}
