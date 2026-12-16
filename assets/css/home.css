@@ -65,11 +65,13 @@
 @media (max-width: 420px) { .hero-copy, .section-card, .cta-box { padding: 18px; } .stat-card, .benefit-card, .process-card { padding: 20px; } }
 
 /* Seasonal decoration shared by home and partners. */
-.partner-preview.is-festive { display:grid; grid-template-columns:minmax(0,1fr) 100px; align-items:center; gap:16px; }
-.partner-copy { min-width:0; grid-column:1; grid-row:1; }
-.partner-preview img.partner-tree { grid-column:2; grid-row:1; width:100px; height:140px; max-width:100%; max-height:140px; object-fit:contain; justify-self:center; background:transparent; }
+.partner-preview.is-festive { position:relative; isolation:isolate; overflow:hidden; display:block; }
+.partner-preview.is-festive .partner-copy { position:relative; z-index:2; min-width:0; text-shadow:0 1px 3px #fff,0 0 9px #fff,0 0 16px #fff; }
+.partner-preview.is-festive img.partner-tree { position:absolute; z-index:0; right:0; top:0; width:auto; height:100%; max-height:none; max-width:55%; object-fit:contain; object-position:right center; background:transparent; pointer-events:none; }
+.partner-preview.is-festive::before { content:''; position:absolute; inset:0; z-index:1; pointer-events:none; background:linear-gradient(90deg,#fff 0%,rgba(255,255,255,.97) 45%,rgba(255,255,255,.72) 70%,rgba(255,255,255,.08) 100%); }
+.partner-preview .partner-cta { text-shadow:none; }
 .partner-tree[hidden] { display:none !important; }
 @media (max-width:600px) {
- .partner-preview.is-festive { grid-template-columns:minmax(0,1fr) 60px; gap:8px; }
- .partner-preview img.partner-tree { width:60px; height:85px; max-height:85px; }
+ .partner-preview.is-festive img.partner-tree { max-width:85%; opacity:.65; }
+ .partner-preview.is-festive::before { background:linear-gradient(90deg,rgba(255,255,255,.98),rgba(255,255,255,.76)); }
 }
