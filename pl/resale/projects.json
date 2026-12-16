@@ -4469,5 +4469,368 @@
     "orientation": "southwest",
     "floor": 0
   }
+,
+  {
+    "id": "6-09-003",
+    "objectCode": "6-09-003",
+    "publicCode": "6-09-003",
+    "slug": "6-09-003",
+    "category": "resale",
+    "status": "draft",
+    "title": "Apartament z widokiem na morze przy Ramón Gallud",
+    "price": "259 000 €",
+    "priceValue": 259000,
+    "filterLocation": "torrevieja",
+    "image": "/pl/resale/images/6-09-003/1.jpg",
+    "images": [
+      "/pl/resale/images/6-09-003/1.jpg",
+      "/pl/resale/images/6-09-003/2.jpg",
+      "/pl/resale/images/6-09-003/3.jpg",
+      "/pl/resale/images/6-09-003/4.jpg",
+      "/pl/resale/images/6-09-003/5.jpg",
+      "/pl/resale/images/6-09-003/6.jpg",
+      "/pl/resale/images/6-09-003/7.jpg",
+      "/pl/resale/images/6-09-003/8.jpg",
+      "/pl/resale/images/6-09-003/9.jpg"
+    ],
+    "desc": "Apartament o powierzchni 110 m² na drugim piętrze z windą.",
+    "translations": {
+      "pl": {
+        "title": "Apartament z widokiem na morze przy Ramón Gallud",
+        "pageDescription": "Apartament o powierzchni 110 m² na drugim piętrze z windą. Trzy sypialnie, łazienka z wanną i ogrzewaniem podłogowym, wyposażona kuchnia z wyspą i dużą lodówką. Taras z widokiem na morze. Plaże Los Locos i Del Cura oddalone o 2 i 5 minut spacerem, supermarket 150 m, obok skwer i plac zabaw.",
+        "desc": "Apartament o powierzchni 110 m² na drugim piętrze z windą.",
+        "shortIntro": "Apartament o powierzchni 110 m² na drugim piętrze z windą.",
+        "seoTitle": "Apartament z widokiem na morze przy Ramón Gallud | Costa Blanca Invest",
+        "seoDescription": "Apartament o powierzchni 110 m² na drugim piętrze z windą. Trzy sypialnie, łazienka z wanną i ogrzewaniem podłogowym, wyposażona kuchnia z wyspą i dużą…",
+        "metaDescription": "Apartament o powierzchni 110 m² na drugim piętrze z windą. Trzy sypialnie, łazienka z wanną i ogrzewaniem podłogowym, wyposażona kuchnia z wyspą i dużą…",
+        "h1": "Apartament z widokiem na morze przy Ramón Gallud",
+        "keywords": [
+          "Apartament z widokiem na morze przy Ramón Gallud",
+          "Torrevieja",
+          "Los Locos / Playa del Cura"
+        ]
+      },
+      "es": {
+        "title": "Apartamento con vistas al mar en Ramón Gallud",
+        "pageDescription": "Vivienda de 110 m² en segunda planta con ascensor. Tres dormitorios, baño con bañera y suelo radiante, cocina equipada con isla y frigorífico grande. Terraza con vistas al mar. Playas Los Locos y Del Cura a 2 y 5 minutos a pie, supermercado a 150 m, parque y zona infantil junto al edificio.",
+        "desc": "Vivienda de 110 m² en segunda planta con ascensor.",
+        "shortIntro": "Vivienda de 110 m² en segunda planta con ascensor.",
+        "seoTitle": "Apartamento con vistas al mar en Ramón Gallud | Costa Blanca Invest",
+        "seoDescription": "Vivienda de 110 m² en segunda planta con ascensor. Tres dormitorios, baño con bañera y suelo radiante, cocina equipada con isla y frigorífico grande.…",
+        "metaDescription": "Vivienda de 110 m² en segunda planta con ascensor. Tres dormitorios, baño con bañera y suelo radiante, cocina equipada con isla y frigorífico grande.…",
+        "h1": "Apartamento con vistas al mar en Ramón Gallud",
+        "keywords": [
+          "Apartamento con vistas al mar en Ramón Gallud",
+          "Torrevieja",
+          "Los Locos / Playa del Cura"
+        ]
+      },
+      "en": {
+        "title": "Sea-view apartment on Ramón Gallud",
+        "pageDescription": "110 m² apartment on the second floor with lift. Three bedrooms, bathroom with bathtub and underfloor heating, equipped kitchen with island and large refrigerator. Sea-view terrace. Los Locos and Del Cura beaches are 2 and 5 minutes away on foot, supermarket 150 m away, with a park and playground nearby.",
+        "desc": "110 m² apartment on the second floor with lift.",
+        "shortIntro": "110 m² apartment on the second floor with lift.",
+        "seoTitle": "Sea-view apartment on Ramón Gallud | Costa Blanca Invest",
+        "seoDescription": "110 m² apartment on the second floor with lift. Three bedrooms, bathroom with bathtub and underfloor heating, equipped kitchen with island and large…",
+        "metaDescription": "110 m² apartment on the second floor with lift. Three bedrooms, bathroom with bathtub and underfloor heating, equipped kitchen with island and large…",
+        "h1": "Sea-view apartment on Ramón Gallud",
+        "keywords": [
+          "Sea-view apartment on Ramón Gallud",
+          "Torrevieja",
+          "Los Locos / Playa del Cura"
+        ]
+      },
+      "ru": {
+        "title": "Квартира с видом на море на Ramón Gallud",
+        "pageDescription": "Квартира 110 м² на втором этаже с лифтом. Три спальни, ванная с тёплым полом и ванной, оборудованная кухня с островом и большим холодильником. Терраса с видом на море. До пляжей Los Locos и Del Cura 2 и 5 минут пешком, до супермаркета 150 м, рядом сквер и детская площадка.",
+        "desc": "Квартира 110 м² на втором этаже с лифтом.",
+        "shortIntro": "Квартира 110 м² на втором этаже с лифтом.",
+        "seoTitle": "Квартира с видом на море на Ramón Gallud | Costa Blanca Invest",
+        "seoDescription": "Квартира 110 м² на втором этаже с лифтом. Три спальни, ванная с тёплым полом и ванной, оборудованная кухня с островом и большим холодильником. Терраса с…",
+        "metaDescription": "Квартира 110 м² на втором этаже с лифтом. Три спальни, ванная с тёплым полом и ванной, оборудованная кухня с островом и большим холодильником. Терраса с…",
+        "h1": "Квартира с видом на море на Ramón Gallud",
+        "keywords": [
+          "Квартира с видом на море на Ramón Gallud",
+          "Torrevieja",
+          "Los Locos / Playa del Cura"
+        ]
+      },
+      "uk": {
+        "title": "Квартира з видом на море на Ramón Gallud",
+        "pageDescription": "Квартира 110 м² на другому поверсі з ліфтом. Три спальні, ванна кімната з ванною та підігрівом підлоги, обладнана кухня з островом і великим холодильником. Тераса з видом на море. До пляжів Los Locos і Del Cura 2 та 5 хвилин пішки, до супермаркету 150 м, поруч сквер і дитячий майданчик.",
+        "desc": "Квартира 110 м² на другому поверсі з ліфтом.",
+        "shortIntro": "Квартира 110 м² на другому поверсі з ліфтом.",
+        "seoTitle": "Квартира з видом на море на Ramón Gallud | Costa Blanca Invest",
+        "seoDescription": "Квартира 110 м² на другому поверсі з ліфтом. Три спальні, ванна кімната з ванною та підігрівом підлоги, обладнана кухня з островом і великим…",
+        "metaDescription": "Квартира 110 м² на другому поверсі з ліфтом. Три спальні, ванна кімната з ванною та підігрівом підлоги, обладнана кухня з островом і великим…",
+        "h1": "Квартира з видом на море на Ramón Gallud",
+        "keywords": [
+          "Квартира з видом на море на Ramón Gallud",
+          "Torrevieja",
+          "Los Locos / Playa del Cura"
+        ]
+      }
+    },
+    "location": {
+      "city": "Torrevieja",
+      "country": "Spain",
+      "district": "Los Locos / Playa del Cura"
+    },
+    "pricing": {
+      "price": 259000,
+      "currency": "EUR"
+    },
+    "specs": {
+      "builtArea": 110,
+      "bedrooms": 3,
+      "bathrooms": 1,
+      "floor": 2,
+      "lift": true,
+      "seaView": true
+    },
+    "dataQuality": {
+      "availabilityVerified": false,
+      "photoRightsVerified": true
+    },
+    "canonicalSlug": "6-09-003",
+    "shareSlug": "6-09-003",
+    "publishedAt": "2026-09-02T12:47:43",
+    "addedAt": "2026-12-16",
+    "updatedAt": "2026-12-16",
+    "market": "resale",
+    "propertyType": "apartment",
+    "city": "Torrevieja",
+    "district": "Los Locos / Playa del Cura",
+    "builtArea": 110,
+    "bedrooms": 3,
+    "bathrooms": 1,
+    "previousPrice": null,
+    "priceReduction": null,
+    "priceReductionPercent": null,
+    "href": "/pl/property/?category=resale&slug=6-09-003",
+    "shortIntro": "Apartament o powierzchni 110 m² na drugim piętrze z windą.",
+    "seoTitle": "Apartament z widokiem na morze przy Ramón Gallud | Costa Blanca Invest",
+    "seoDescription": "Apartament o powierzchni 110 m² na drugim piętrze z windą. Trzy sypialnie, łazienka z wanną i ogrzewaniem podłogowym, wyposażona kuchnia z wyspą i dużą…",
+    "seoDescriptionMultilang": {
+      "pl": "Apartament o powierzchni 110 m² na drugim piętrze z windą. Trzy sypialnie, łazienka z wanną i ogrzewaniem podłogowym, wyposażona kuchnia z wyspą i dużą…",
+      "es": "Vivienda de 110 m² en segunda planta con ascensor. Tres dormitorios, baño con bañera y suelo radiante, cocina equipada con isla y frigorífico grande.…",
+      "en": "110 m² apartment on the second floor with lift. Three bedrooms, bathroom with bathtub and underfloor heating, equipped kitchen with island and large…",
+      "ru": "Квартира 110 м² на втором этаже с лифтом. Три спальни, ванная с тёплым полом и ванной, оборудованная кухня с островом и большим холодильником. Терраса с…",
+      "uk": "Квартира 110 м² на другому поверсі з ліфтом. Три спальні, ванна кімната з ванною та підігрівом підлоги, обладнана кухня з островом і великим…"
+    },
+    "shortIntroMultilang": {
+      "pl": "Apartament o powierzchni 110 m² na drugim piętrze z windą.",
+      "es": "Vivienda de 110 m² en segunda planta con ascensor.",
+      "en": "110 m² apartment on the second floor with lift.",
+      "ru": "Квартира 110 м² на втором этаже с лифтом.",
+      "uk": "Квартира 110 м² на другому поверсі з ліфтом."
+    },
+    "keywords": [
+      "Apartament z widokiem na morze przy Ramón Gallud",
+      "Torrevieja",
+      "Los Locos / Playa del Cura"
+    ],
+    "media": {
+      "mainImage": "/pl/resale/images/6-09-003/1.jpg",
+      "images": [
+        "/pl/resale/images/6-09-003/1.jpg",
+        "/pl/resale/images/6-09-003/2.jpg",
+        "/pl/resale/images/6-09-003/3.jpg",
+        "/pl/resale/images/6-09-003/4.jpg",
+        "/pl/resale/images/6-09-003/5.jpg",
+        "/pl/resale/images/6-09-003/6.jpg",
+        "/pl/resale/images/6-09-003/7.jpg",
+        "/pl/resale/images/6-09-003/8.jpg",
+        "/pl/resale/images/6-09-003/9.jpg"
+      ]
+    },
+    "floor": 2,
+    "lift": true,
+    "seaView": true
+  },
+  {
+    "id": "6-09-004",
+    "objectCode": "6-09-004",
+    "publicCode": "6-09-004",
+    "slug": "6-09-004",
+    "category": "resale",
+    "status": "draft",
+    "title": "Odnowiony penthouse 250 m od Playa del Cura",
+    "price": "218 000 €",
+    "priceValue": 218000,
+    "filterLocation": "torrevieja",
+    "image": "/pl/resale/images/6-09-004/1.jpg",
+    "images": [
+      "/pl/resale/images/6-09-004/1.jpg",
+      "/pl/resale/images/6-09-004/2.jpg",
+      "/pl/resale/images/6-09-004/3.jpg",
+      "/pl/resale/images/6-09-004/4.jpg",
+      "/pl/resale/images/6-09-004/5.jpg",
+      "/pl/resale/images/6-09-004/6.jpg",
+      "/pl/resale/images/6-09-004/7.jpg",
+      "/pl/resale/images/6-09-004/8.jpg"
+    ],
+    "desc": "Jasny penthouse o powierzchni 92 m² na czwartym piętrze z windą i południową orientacją.",
+    "translations": {
+      "pl": {
+        "title": "Odnowiony penthouse 250 m od Playa del Cura",
+        "pageDescription": "Jasny penthouse o powierzchni 92 m² na czwartym piętrze z windą i południową orientacją. Trzy sypialnie, nowoczesna łazienka z ogrzewaniem podłogowym, salon z balkonem i loggia z bojlerem. Sprzedawany z meblami. Opłaty wspólnotowe 40 € miesięcznie, IBI 260 € rocznie. Plaża zaledwie 250 m. Cena obniżona z 229 000 € do 218 000 €.",
+        "desc": "Jasny penthouse o powierzchni 92 m² na czwartym piętrze z windą i południową orientacją.",
+        "shortIntro": "Jasny penthouse o powierzchni 92 m² na czwartym piętrze z windą i południową orientacją.",
+        "seoTitle": "Odnowiony penthouse 250 m od Playa del Cura | Costa Blanca Invest",
+        "seoDescription": "Jasny penthouse o powierzchni 92 m² na czwartym piętrze z windą i południową orientacją. Trzy sypialnie, nowoczesna łazienka z ogrzewaniem podłogowym,…",
+        "metaDescription": "Jasny penthouse o powierzchni 92 m² na czwartym piętrze z windą i południową orientacją. Trzy sypialnie, nowoczesna łazienka z ogrzewaniem podłogowym,…",
+        "h1": "Odnowiony penthouse 250 m od Playa del Cura",
+        "keywords": [
+          "Odnowiony penthouse 250 m od Playa del Cura",
+          "Torrevieja",
+          "Playa del Cura"
+        ]
+      },
+      "es": {
+        "title": "Ático reformado a 250 m de Playa del Cura",
+        "pageDescription": "Luminoso ático de 92 m² en cuarta planta con ascensor y orientación sur. Tres dormitorios, baño moderno con suelo radiante, salón con balcón y galería con termo. Se vende amueblado. Comunidad 40 € al mes, IBI 260 € al año. Playa a solo 250 m. Precio rebajado de 229 000 € a 218 000 €.",
+        "desc": "Luminoso ático de 92 m² en cuarta planta con ascensor y orientación sur.",
+        "shortIntro": "Luminoso ático de 92 m² en cuarta planta con ascensor y orientación sur.",
+        "seoTitle": "Ático reformado a 250 m de Playa del Cura | Costa Blanca Invest",
+        "seoDescription": "Luminoso ático de 92 m² en cuarta planta con ascensor y orientación sur. Tres dormitorios, baño moderno con suelo radiante, salón con balcón y galería con…",
+        "metaDescription": "Luminoso ático de 92 m² en cuarta planta con ascensor y orientación sur. Tres dormitorios, baño moderno con suelo radiante, salón con balcón y galería con…",
+        "h1": "Ático reformado a 250 m de Playa del Cura",
+        "keywords": [
+          "Ático reformado a 250 m de Playa del Cura",
+          "Torrevieja",
+          "Playa del Cura"
+        ]
+      },
+      "en": {
+        "title": "Renovated penthouse 250 m from Playa del Cura",
+        "pageDescription": "Bright 92 m² south-facing penthouse on the fourth floor with lift. Three bedrooms, modern bathroom with underfloor heating, living room with balcony and loggia with water heater. Sold furnished. Community fee €40 per month, IBI €260 per year. Beach just 250 m away. Price reduced from €229,000 to €218,000.",
+        "desc": "Bright 92 m² south-facing penthouse on the fourth floor with lift.",
+        "shortIntro": "Bright 92 m² south-facing penthouse on the fourth floor with lift.",
+        "seoTitle": "Renovated penthouse 250 m from Playa del Cura | Costa Blanca Invest",
+        "seoDescription": "Bright 92 m² south-facing penthouse on the fourth floor with lift. Three bedrooms, modern bathroom with underfloor heating, living room with balcony and…",
+        "metaDescription": "Bright 92 m² south-facing penthouse on the fourth floor with lift. Three bedrooms, modern bathroom with underfloor heating, living room with balcony and…",
+        "h1": "Renovated penthouse 250 m from Playa del Cura",
+        "keywords": [
+          "Renovated penthouse 250 m from Playa del Cura",
+          "Torrevieja",
+          "Playa del Cura"
+        ]
+      },
+      "ru": {
+        "title": "Пентхаус с дизайнерским ремонтом в 250 м от Playa del Cura",
+        "pageDescription": "Светлый пентхаус 92 м² на четвёртом этаже с лифтом, южная ориентация. Три спальни, современная ванная с тёплым полом, гостиная с балконом и лоджия с бойлером. Продаётся с мебелью. Коммунальные взносы 40 € в месяц, IBI 260 € в год. Пляж в 250 м. Цена снижена с 229 000 € до 218 000 €.",
+        "desc": "Светлый пентхаус 92 м² на четвёртом этаже с лифтом, южная ориентация.",
+        "shortIntro": "Светлый пентхаус 92 м² на четвёртом этаже с лифтом, южная ориентация.",
+        "seoTitle": "Пентхаус с дизайнерским ремонтом в 250 м от Playa del Cura | Costa Blanca Invest",
+        "seoDescription": "Светлый пентхаус 92 м² на четвёртом этаже с лифтом, южная ориентация. Три спальни, современная ванная с тёплым полом, гостиная с балконом и лоджия с…",
+        "metaDescription": "Светлый пентхаус 92 м² на четвёртом этаже с лифтом, южная ориентация. Три спальни, современная ванная с тёплым полом, гостиная с балконом и лоджия с…",
+        "h1": "Пентхаус с дизайнерским ремонтом в 250 м от Playa del Cura",
+        "keywords": [
+          "Пентхаус с дизайнерским ремонтом в 250 м от Playa del Cura",
+          "Torrevieja",
+          "Playa del Cura"
+        ]
+      },
+      "uk": {
+        "title": "Пентхаус із дизайнерським ремонтом за 250 м від Playa del Cura",
+        "pageDescription": "Світлий пентхаус 92 м² на четвертому поверсі з ліфтом, південна орієнтація. Три спальні, сучасна ванна кімната з підігрівом підлоги, вітальня з балконом і лоджія з бойлером. Продається з меблями. Внески спільноти 40 € на місяць, IBI 260 € на рік. Пляж за 250 м. Ціну знижено з 229 000 € до 218 000 €.",
+        "desc": "Світлий пентхаус 92 м² на четвертому поверсі з ліфтом, південна орієнтація.",
+        "shortIntro": "Світлий пентхаус 92 м² на четвертому поверсі з ліфтом, південна орієнтація.",
+        "seoTitle": "Пентхаус із дизайнерським ремонтом за 250 м від Playa del Cura | Costa Blanca Invest",
+        "seoDescription": "Світлий пентхаус 92 м² на четвертому поверсі з ліфтом, південна орієнтація. Три спальні, сучасна ванна кімната з підігрівом підлоги, вітальня з балконом і…",
+        "metaDescription": "Світлий пентхаус 92 м² на четвертому поверсі з ліфтом, південна орієнтація. Три спальні, сучасна ванна кімната з підігрівом підлоги, вітальня з балконом і…",
+        "h1": "Пентхаус із дизайнерським ремонтом за 250 м від Playa del Cura",
+        "keywords": [
+          "Пентхаус із дизайнерським ремонтом за 250 м від Playa del Cura",
+          "Torrevieja",
+          "Playa del Cura"
+        ]
+      }
+    },
+    "location": {
+      "city": "Torrevieja",
+      "country": "Spain",
+      "district": "Playa del Cura"
+    },
+    "pricing": {
+      "price": 218000,
+      "currency": "EUR"
+    },
+    "specs": {
+      "builtArea": 92,
+      "bedrooms": 3,
+      "bathrooms": 1,
+      "floor": 4,
+      "lift": true,
+      "orientation": "south",
+      "seaDistance": 250,
+      "furnished": true,
+      "ibiAnnual": 260,
+      "communityFeeMonthly": 40
+    },
+    "dataQuality": {
+      "availabilityVerified": false,
+      "photoRightsVerified": true
+    },
+    "canonicalSlug": "6-09-004",
+    "shareSlug": "6-09-004",
+    "publishedAt": "2026-09-14T11:00:21",
+    "addedAt": "2026-12-16",
+    "updatedAt": "2026-12-16",
+    "market": "resale",
+    "propertyType": "penthouse",
+    "city": "Torrevieja",
+    "district": "Playa del Cura",
+    "builtArea": 92,
+    "bedrooms": 3,
+    "bathrooms": 1,
+    "previousPrice": 229000,
+    "priceReduction": 11000,
+    "priceReductionPercent": 4.8,
+    "href": "/pl/property/?category=resale&slug=6-09-004",
+    "shortIntro": "Jasny penthouse o powierzchni 92 m² na czwartym piętrze z windą i południową orientacją.",
+    "seoTitle": "Odnowiony penthouse 250 m od Playa del Cura | Costa Blanca Invest",
+    "seoDescription": "Jasny penthouse o powierzchni 92 m² na czwartym piętrze z windą i południową orientacją. Trzy sypialnie, nowoczesna łazienka z ogrzewaniem podłogowym,…",
+    "seoDescriptionMultilang": {
+      "pl": "Jasny penthouse o powierzchni 92 m² na czwartym piętrze z windą i południową orientacją. Trzy sypialnie, nowoczesna łazienka z ogrzewaniem podłogowym,…",
+      "es": "Luminoso ático de 92 m² en cuarta planta con ascensor y orientación sur. Tres dormitorios, baño moderno con suelo radiante, salón con balcón y galería con…",
+      "en": "Bright 92 m² south-facing penthouse on the fourth floor with lift. Three bedrooms, modern bathroom with underfloor heating, living room with balcony and…",
+      "ru": "Светлый пентхаус 92 м² на четвёртом этаже с лифтом, южная ориентация. Три спальни, современная ванная с тёплым полом, гостиная с балконом и лоджия с…",
+      "uk": "Світлий пентхаус 92 м² на четвертому поверсі з ліфтом, південна орієнтація. Три спальні, сучасна ванна кімната з підігрівом підлоги, вітальня з балконом і…"
+    },
+    "shortIntroMultilang": {
+      "pl": "Jasny penthouse o powierzchni 92 m² na czwartym piętrze z windą i południową orientacją.",
+      "es": "Luminoso ático de 92 m² en cuarta planta con ascensor y orientación sur.",
+      "en": "Bright 92 m² south-facing penthouse on the fourth floor with lift.",
+      "ru": "Светлый пентхаус 92 м² на четвёртом этаже с лифтом, южная ориентация.",
+      "uk": "Світлий пентхаус 92 м² на четвертому поверсі з ліфтом, південна орієнтація."
+    },
+    "keywords": [
+      "Odnowiony penthouse 250 m od Playa del Cura",
+      "Torrevieja",
+      "Playa del Cura"
+    ],
+    "media": {
+      "mainImage": "/pl/resale/images/6-09-004/1.jpg",
+      "images": [
+        "/pl/resale/images/6-09-004/1.jpg",
+        "/pl/resale/images/6-09-004/2.jpg",
+        "/pl/resale/images/6-09-004/3.jpg",
+        "/pl/resale/images/6-09-004/4.jpg",
+        "/pl/resale/images/6-09-004/5.jpg",
+        "/pl/resale/images/6-09-004/6.jpg",
+        "/pl/resale/images/6-09-004/7.jpg",
+        "/pl/resale/images/6-09-004/8.jpg"
+      ]
+    },
+    "floor": 4,
+    "lift": true,
+    "orientation": "south",
+    "seaDistance": 250,
+    "furnished": true,
+    "ibiAnnual": 260,
+    "communityFeeMonthly": 40
+  }
 
 ]
