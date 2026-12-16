@@ -410,15 +410,20 @@ function esc(value){return String(value ?? '').replace(/[&<>"']/g,ch=>({'&':'&am
       );
     }
 
+    function localizedShareSlug(data){
+      const base = category === 'resale' ? data.slug : (data.shareSlug || data.canonicalSlug || data.slug || requestedSlug);
+      return currentLang === 'pl' ? base : `${base}-${currentLang}`;
+    }
+
     function getShareUrl(data, options={}){
-      const shareSlug = category === 'resale' ? data.slug : (data.shareSlug || data.canonicalSlug || data.slug || requestedSlug);
+      const shareSlug = localizedShareSlug(data);
       const versionPart = options.cacheBust ? `?v=${Date.now()}` : '';
       if(isResalePreview(data)) return `${SITE_ORIGIN}/pl/property/?category=resale&slug=${encodeURIComponent(data.slug)}&preview=1${currentLang==='pl'?'':`&lang=${encodeURIComponent(currentLang)}`}`;
       return `${SITE_ORIGIN}/pl/${category}/share/${encodeURIComponent(shareSlug)}.html${versionPart}`;
     }
 
     function getShareImageUrl(data){
-      const shareSlug = category === 'resale' ? data.slug : (data.shareSlug || data.canonicalSlug || data.slug || requestedSlug);
+      const shareSlug = localizedShareSlug(data);
       return isResalePreview(data) ? getImage(data) : `${SITE_ORIGIN}/pl/${category}/share-images/${encodeURIComponent(shareSlug)}.jpg`;
     }
     async function copyText(value){
