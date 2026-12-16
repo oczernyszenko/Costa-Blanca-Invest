@@ -4111,4 +4111,363 @@
     },
     "floor": 4
   }
+
+,
+  {
+    "id": "6-09-001",
+    "objectCode": "6-09-001",
+    "publicCode": "6-09-001",
+    "slug": "6-09-001",
+    "category": "resale",
+    "status": "draft",
+    "title": "Odnowione mieszkanie blisko Playa del Cura",
+    "price": "175 000 €",
+    "priceValue": 175000,
+    "filterLocation": "torrevieja",
+    "image": "/pl/resale/images/6-09-001/1.jpg",
+    "images": [
+      "/pl/resale/images/6-09-001/1.jpg",
+      "/pl/resale/images/6-09-001/2.jpg",
+      "/pl/resale/images/6-09-001/3.jpg",
+      "/pl/resale/images/6-09-001/4.jpg",
+      "/pl/resale/images/6-09-001/5.jpg",
+      "/pl/resale/images/6-09-001/6.jpg",
+      "/pl/resale/images/6-09-001/7.jpg",
+      "/pl/resale/images/6-09-001/8.jpg",
+      "/pl/resale/images/6-09-001/9.jpg"
+    ],
+    "desc": "Dwie sypialnie, oddzielny salon i kuchnia, balkon oraz loggia.",
+    "translations": {
+      "pl": {
+        "title": "Odnowione mieszkanie blisko Playa del Cura",
+        "pageDescription": "Dwie sypialnie, oddzielny salon i kuchnia, balkon oraz loggia. Mieszkanie po generalnym remoncie znajduje się na czwartym, nie ostatnim piętrze budynku z windą, w zamkniętym kompleksie blisko plaży Playa del Cura i supermarketu Mercadona.",
+        "desc": "Dwie sypialnie, oddzielny salon i kuchnia, balkon oraz loggia.",
+        "shortIntro": "Dwie sypialnie, oddzielny salon i kuchnia, balkon oraz loggia.",
+        "seoTitle": "Odnowione mieszkanie blisko Playa del Cura | Costa Blanca Invest",
+        "seoDescription": "Dwie sypialnie, oddzielny salon i kuchnia, balkon oraz loggia. Mieszkanie po generalnym remoncie znajduje się na czwartym, nie ostatnim piętrze budynku z…",
+        "metaDescription": "Dwie sypialnie, oddzielny salon i kuchnia, balkon oraz loggia. Mieszkanie po generalnym remoncie znajduje się na czwartym, nie ostatnim piętrze budynku z…",
+        "h1": "Odnowione mieszkanie blisko Playa del Cura",
+        "keywords": [
+          "Odnowione mieszkanie blisko Playa del Cura",
+          "Torrevieja",
+          "Playa del Cura"
+        ]
+      },
+      "es": {
+        "title": "Apartamento reformado cerca de Playa del Cura",
+        "pageDescription": "Dos dormitorios, salón y cocina independientes, balcón y galería. Vivienda totalmente reformada en la cuarta planta, no última, con ascensor, en un residencial cerrado cerca de Playa del Cura y Mercadona.",
+        "desc": "Dos dormitorios, salón y cocina independientes, balcón y galería.",
+        "shortIntro": "Dos dormitorios, salón y cocina independientes, balcón y galería.",
+        "seoTitle": "Apartamento reformado cerca de Playa del Cura | Costa Blanca Invest",
+        "seoDescription": "Dos dormitorios, salón y cocina independientes, balcón y galería. Vivienda totalmente reformada en la cuarta planta, no última, con ascensor, en un…",
+        "metaDescription": "Dos dormitorios, salón y cocina independientes, balcón y galería. Vivienda totalmente reformada en la cuarta planta, no última, con ascensor, en un…",
+        "h1": "Apartamento reformado cerca de Playa del Cura",
+        "keywords": [
+          "Apartamento reformado cerca de Playa del Cura",
+          "Torrevieja",
+          "Playa del Cura"
+        ]
+      },
+      "en": {
+        "title": "Renovated apartment near Playa del Cura",
+        "pageDescription": "Two bedrooms, separate living room and kitchen, balcony and enclosed loggia. Fully renovated fourth-floor apartment, not on the top floor, with lift access in a gated complex near Playa del Cura and Mercadona.",
+        "desc": "Two bedrooms, separate living room and kitchen, balcony and enclosed loggia.",
+        "shortIntro": "Two bedrooms, separate living room and kitchen, balcony and enclosed loggia.",
+        "seoTitle": "Renovated apartment near Playa del Cura | Costa Blanca Invest",
+        "seoDescription": "Two bedrooms, separate living room and kitchen, balcony and enclosed loggia. Fully renovated fourth-floor apartment, not on the top floor, with lift…",
+        "metaDescription": "Two bedrooms, separate living room and kitchen, balcony and enclosed loggia. Fully renovated fourth-floor apartment, not on the top floor, with lift…",
+        "h1": "Renovated apartment near Playa del Cura",
+        "keywords": [
+          "Renovated apartment near Playa del Cura",
+          "Torrevieja",
+          "Playa del Cura"
+        ]
+      },
+      "ru": {
+        "title": "Квартира после ремонта рядом с Playa del Cura",
+        "pageDescription": "Две спальни, отдельные гостиная и кухня, балкон и лоджия. Полностью отремонтированная квартира на четвёртом, не последнем этаже дома с лифтом, в закрытом комплексе рядом с пляжем Playa del Cura и Mercadona.",
+        "desc": "Две спальни, отдельные гостиная и кухня, балкон и лоджия.",
+        "shortIntro": "Две спальни, отдельные гостиная и кухня, балкон и лоджия.",
+        "seoTitle": "Квартира после ремонта рядом с Playa del Cura | Costa Blanca Invest",
+        "seoDescription": "Две спальни, отдельные гостиная и кухня, балкон и лоджия. Полностью отремонтированная квартира на четвёртом, не последнем этаже дома с лифтом, в закрытом…",
+        "metaDescription": "Две спальни, отдельные гостиная и кухня, балкон и лоджия. Полностью отремонтированная квартира на четвёртом, не последнем этаже дома с лифтом, в закрытом…",
+        "h1": "Квартира после ремонта рядом с Playa del Cura",
+        "keywords": [
+          "Квартира после ремонта рядом с Playa del Cura",
+          "Torrevieja",
+          "Playa del Cura"
+        ]
+      },
+      "uk": {
+        "title": "Квартира після ремонту біля Playa del Cura",
+        "pageDescription": "Дві спальні, окремі вітальня та кухня, балкон і лоджія. Повністю відремонтована квартира на четвертому, не останньому поверсі будинку з ліфтом, у закритому комплексі біля Playa del Cura та Mercadona.",
+        "desc": "Дві спальні, окремі вітальня та кухня, балкон і лоджія.",
+        "shortIntro": "Дві спальні, окремі вітальня та кухня, балкон і лоджія.",
+        "seoTitle": "Квартира після ремонту біля Playa del Cura | Costa Blanca Invest",
+        "seoDescription": "Дві спальні, окремі вітальня та кухня, балкон і лоджія. Повністю відремонтована квартира на четвертому, не останньому поверсі будинку з ліфтом, у…",
+        "metaDescription": "Дві спальні, окремі вітальня та кухня, балкон і лоджія. Повністю відремонтована квартира на четвертому, не останньому поверсі будинку з ліфтом, у…",
+        "h1": "Квартира після ремонту біля Playa del Cura",
+        "keywords": [
+          "Квартира після ремонту біля Playa del Cura",
+          "Torrevieja",
+          "Playa del Cura"
+        ]
+      }
+    },
+    "location": {
+      "city": "Torrevieja",
+      "country": "Spain",
+      "district": "Playa del Cura"
+    },
+    "pricing": {
+      "price": 175000,
+      "currency": "EUR"
+    },
+    "specs": {
+      "bedrooms": 2,
+      "floor": 4,
+      "elevator": true
+    },
+    "dataQuality": {
+      "availabilityVerified": false,
+      "photoRightsVerified": true
+    },
+    "canonicalSlug": "6-09-001",
+    "shareSlug": "6-09-001",
+    "publishedAt": "2026-09-21T12:35:24",
+    "addedAt": "2026-12-16",
+    "updatedAt": "2026-12-16",
+    "market": "resale",
+    "propertyType": "apartment",
+    "city": "Torrevieja",
+    "district": "Playa del Cura",
+    "builtArea": null,
+    "bedrooms": 2,
+    "bathrooms": null,
+    "previousPrice": null,
+    "priceReduction": null,
+    "priceReductionPercent": null,
+    "href": "/pl/property/?category=resale&slug=6-09-001",
+    "shortIntro": "Dwie sypialnie, oddzielny salon i kuchnia, balkon oraz loggia.",
+    "seoTitle": "Odnowione mieszkanie blisko Playa del Cura | Costa Blanca Invest",
+    "seoDescription": "Dwie sypialnie, oddzielny salon i kuchnia, balkon oraz loggia. Mieszkanie po generalnym remoncie znajduje się na czwartym, nie ostatnim piętrze budynku z…",
+    "seoDescriptionMultilang": {
+      "pl": "Dwie sypialnie, oddzielny salon i kuchnia, balkon oraz loggia. Mieszkanie po generalnym remoncie znajduje się na czwartym, nie ostatnim piętrze budynku z…",
+      "es": "Dos dormitorios, salón y cocina independientes, balcón y galería. Vivienda totalmente reformada en la cuarta planta, no última, con ascensor, en un…",
+      "en": "Two bedrooms, separate living room and kitchen, balcony and enclosed loggia. Fully renovated fourth-floor apartment, not on the top floor, with lift…",
+      "ru": "Две спальни, отдельные гостиная и кухня, балкон и лоджия. Полностью отремонтированная квартира на четвёртом, не последнем этаже дома с лифтом, в закрытом…",
+      "uk": "Дві спальні, окремі вітальня та кухня, балкон і лоджія. Повністю відремонтована квартира на четвертому, не останньому поверсі будинку з ліфтом, у…"
+    },
+    "shortIntroMultilang": {
+      "pl": "Dwie sypialnie, oddzielny salon i kuchnia, balkon oraz loggia.",
+      "es": "Dos dormitorios, salón y cocina independientes, balcón y galería.",
+      "en": "Two bedrooms, separate living room and kitchen, balcony and enclosed loggia.",
+      "ru": "Две спальни, отдельные гостиная и кухня, балкон и лоджия.",
+      "uk": "Дві спальні, окремі вітальня та кухня, балкон і лоджія."
+    },
+    "keywords": [
+      "Odnowione mieszkanie blisko Playa del Cura",
+      "Torrevieja",
+      "Playa del Cura"
+    ],
+    "media": {
+      "mainImage": "/pl/resale/images/6-09-001/1.jpg",
+      "images": [
+        "/pl/resale/images/6-09-001/1.jpg",
+        "/pl/resale/images/6-09-001/2.jpg",
+        "/pl/resale/images/6-09-001/3.jpg",
+        "/pl/resale/images/6-09-001/4.jpg",
+        "/pl/resale/images/6-09-001/5.jpg",
+        "/pl/resale/images/6-09-001/6.jpg",
+        "/pl/resale/images/6-09-001/7.jpg",
+        "/pl/resale/images/6-09-001/8.jpg",
+        "/pl/resale/images/6-09-001/9.jpg"
+      ]
+    },
+    "floor": 4,
+    "elevator": true
+  },
+  {
+    "id": "6-09-002",
+    "objectCode": "6-09-002",
+    "publicCode": "6-09-002",
+    "slug": "6-09-002",
+    "category": "resale",
+    "status": "draft",
+    "title": "Bungalow z dużym tarasem 150 m od plaży La Mata",
+    "price": "285 000 €",
+    "priceValue": 285000,
+    "filterLocation": "torrevieja",
+    "image": "/pl/resale/images/6-09-002/1.jpg",
+    "images": [
+      "/pl/resale/images/6-09-002/1.jpg",
+      "/pl/resale/images/6-09-002/2.jpg",
+      "/pl/resale/images/6-09-002/3.jpg",
+      "/pl/resale/images/6-09-002/4.jpg",
+      "/pl/resale/images/6-09-002/5.jpg",
+      "/pl/resale/images/6-09-002/6.jpg",
+      "/pl/resale/images/6-09-002/7.jpg",
+      "/pl/resale/images/6-09-002/8.jpg",
+      "/pl/resale/images/6-09-002/9.jpg",
+      "/pl/resale/images/6-09-002/10.jpg"
+    ],
+    "desc": "Gruntownie odnowiony bungalow na parterze o powierzchni 76,15 m² z prywatnym tarasem 54,23 m².",
+    "translations": {
+      "pl": {
+        "title": "Bungalow z dużym tarasem 150 m od plaży La Mata",
+        "pageDescription": "Gruntownie odnowiony bungalow na parterze o powierzchni 76,15 m² z prywatnym tarasem 54,23 m². Dwie sypialnie, łazienka i salon z otwartą kuchnią. Południowo-zachodnia orientacja, ogrzewanie podłogowe we wszystkich pomieszczeniach, podwójne szyby i pełne umeblowanie. Do plaży La Mata zaledwie 150 m.",
+        "desc": "Gruntownie odnowiony bungalow na parterze o powierzchni 76,15 m² z prywatnym tarasem 54,23 m².",
+        "shortIntro": "Gruntownie odnowiony bungalow na parterze o powierzchni 76,15 m² z prywatnym tarasem 54,23 m².",
+        "seoTitle": "Bungalow z dużym tarasem 150 m od plaży La Mata | Costa Blanca Invest",
+        "seoDescription": "Gruntownie odnowiony bungalow na parterze o powierzchni 76,15 m² z prywatnym tarasem 54,23 m². Dwie sypialnie, łazienka i salon z otwartą kuchnią.…",
+        "metaDescription": "Gruntownie odnowiony bungalow na parterze o powierzchni 76,15 m² z prywatnym tarasem 54,23 m². Dwie sypialnie, łazienka i salon z otwartą kuchnią.…",
+        "h1": "Bungalow z dużym tarasem 150 m od plaży La Mata",
+        "keywords": [
+          "Bungalow z dużym tarasem 150 m od plaży La Mata",
+          "Torrevieja",
+          "La Mata"
+        ]
+      },
+      "es": {
+        "title": "Bungalow con gran terraza a 150 m de la playa de La Mata",
+        "pageDescription": "Bungalow en planta baja totalmente reformado de 76,15 m² con terraza privada de 54,23 m². Dos dormitorios, un baño y salón con cocina abierta. Orientación suroeste, suelo radiante en todas las estancias, doble acristalamiento y mobiliario completo. A solo 150 m de la playa de La Mata.",
+        "desc": "Bungalow en planta baja totalmente reformado de 76,15 m² con terraza privada de 54,23 m².",
+        "shortIntro": "Bungalow en planta baja totalmente reformado de 76,15 m² con terraza privada de 54,23 m².",
+        "seoTitle": "Bungalow con gran terraza a 150 m de la playa de La Mata | Costa Blanca Invest",
+        "seoDescription": "Bungalow en planta baja totalmente reformado de 76,15 m² con terraza privada de 54,23 m². Dos dormitorios, un baño y salón con cocina abierta. Orientación…",
+        "metaDescription": "Bungalow en planta baja totalmente reformado de 76,15 m² con terraza privada de 54,23 m². Dos dormitorios, un baño y salón con cocina abierta. Orientación…",
+        "h1": "Bungalow con gran terraza a 150 m de la playa de La Mata",
+        "keywords": [
+          "Bungalow con gran terraza a 150 m de la playa de La Mata",
+          "Torrevieja",
+          "La Mata"
+        ]
+      },
+      "en": {
+        "title": "Bungalow with spacious terrace 150 m from La Mata beach",
+        "pageDescription": "Fully renovated ground-floor bungalow of 76.15 m² with a 54.23 m² private terrace. Two bedrooms, one bathroom and an open-plan kitchen and living room. South-west facing, underfloor heating throughout, double glazing and fully furnished. Just 150 m from La Mata beach.",
+        "desc": "Fully renovated ground-floor bungalow of 76.15 m² with a 54.23 m² private terrace.",
+        "shortIntro": "Fully renovated ground-floor bungalow of 76.15 m² with a 54.23 m² private terrace.",
+        "seoTitle": "Bungalow with spacious terrace 150 m from La Mata beach | Costa Blanca Invest",
+        "seoDescription": "Fully renovated ground-floor bungalow of 76.15 m² with a 54.23 m² private terrace. Two bedrooms, one bathroom and an open-plan kitchen and living room.…",
+        "metaDescription": "Fully renovated ground-floor bungalow of 76.15 m² with a 54.23 m² private terrace. Two bedrooms, one bathroom and an open-plan kitchen and living room.…",
+        "h1": "Bungalow with spacious terrace 150 m from La Mata beach",
+        "keywords": [
+          "Bungalow with spacious terrace 150 m from La Mata beach",
+          "Torrevieja",
+          "La Mata"
+        ]
+      },
+      "ru": {
+        "title": "Бунгало с большой террасой в 150 м от пляжа La Mata",
+        "pageDescription": "Полностью обновлённое бунгало на нижнем этаже площадью 76,15 м² с частной террасой 54,23 м². Две спальни, санузел и кухня-гостиная. Юго-западная ориентация, тёплые полы во всех помещениях, двойное остекление и полная меблировка. До пляжа La Mata всего 150 м.",
+        "desc": "Полностью обновлённое бунгало на нижнем этаже площадью 76,15 м² с частной террасой 54,23 м².",
+        "shortIntro": "Полностью обновлённое бунгало на нижнем этаже площадью 76,15 м² с частной террасой 54,23 м².",
+        "seoTitle": "Бунгало с большой террасой в 150 м от пляжа La Mata | Costa Blanca Invest",
+        "seoDescription": "Полностью обновлённое бунгало на нижнем этаже площадью 76,15 м² с частной террасой 54,23 м². Две спальни, санузел и кухня-гостиная. Юго-западная…",
+        "metaDescription": "Полностью обновлённое бунгало на нижнем этаже площадью 76,15 м² с частной террасой 54,23 м². Две спальни, санузел и кухня-гостиная. Юго-западная…",
+        "h1": "Бунгало с большой террасой в 150 м от пляжа La Mata",
+        "keywords": [
+          "Бунгало с большой террасой в 150 м от пляжа La Mata",
+          "Torrevieja",
+          "La Mata"
+        ]
+      },
+      "uk": {
+        "title": "Бунгало з великою терасою за 150 м від пляжу La Mata",
+        "pageDescription": "Повністю оновлене бунгало на нижньому поверсі площею 76,15 м² із приватною терасою 54,23 м². Дві спальні, санвузол і кухня-вітальня. Південно-західна орієнтація, тепла підлога в усіх приміщеннях, подвійне скління та повне меблювання. До пляжу La Mata лише 150 м.",
+        "desc": "Повністю оновлене бунгало на нижньому поверсі площею 76,15 м² із приватною терасою 54,23 м².",
+        "shortIntro": "Повністю оновлене бунгало на нижньому поверсі площею 76,15 м² із приватною терасою 54,23 м².",
+        "seoTitle": "Бунгало з великою терасою за 150 м від пляжу La Mata | Costa Blanca Invest",
+        "seoDescription": "Повністю оновлене бунгало на нижньому поверсі площею 76,15 м² із приватною терасою 54,23 м². Дві спальні, санвузол і кухня-вітальня. Південно-західна…",
+        "metaDescription": "Повністю оновлене бунгало на нижньому поверсі площею 76,15 м² із приватною терасою 54,23 м². Дві спальні, санвузол і кухня-вітальня. Південно-західна…",
+        "h1": "Бунгало з великою терасою за 150 м від пляжу La Mata",
+        "keywords": [
+          "Бунгало з великою терасою за 150 м від пляжу La Mata",
+          "Torrevieja",
+          "La Mata"
+        ]
+      }
+    },
+    "location": {
+      "city": "Torrevieja",
+      "country": "Spain",
+      "district": "La Mata"
+    },
+    "pricing": {
+      "price": 285000,
+      "currency": "EUR"
+    },
+    "specs": {
+      "builtArea": 76.15,
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "terraceArea": 54.23,
+      "seaDistance": 150,
+      "orientation": "southwest",
+      "floor": 0
+    },
+    "dataQuality": {
+      "availabilityVerified": false,
+      "photoRightsVerified": true
+    },
+    "canonicalSlug": "6-09-002",
+    "shareSlug": "6-09-002",
+    "publishedAt": "2026-09-30T16:08:14",
+    "addedAt": "2026-12-16",
+    "updatedAt": "2026-12-16",
+    "market": "resale",
+    "propertyType": "bungalow",
+    "city": "Torrevieja",
+    "district": "La Mata",
+    "builtArea": 76.15,
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "previousPrice": null,
+    "priceReduction": null,
+    "priceReductionPercent": null,
+    "href": "/pl/property/?category=resale&slug=6-09-002",
+    "shortIntro": "Gruntownie odnowiony bungalow na parterze o powierzchni 76,15 m² z prywatnym tarasem 54,23 m².",
+    "seoTitle": "Bungalow z dużym tarasem 150 m od plaży La Mata | Costa Blanca Invest",
+    "seoDescription": "Gruntownie odnowiony bungalow na parterze o powierzchni 76,15 m² z prywatnym tarasem 54,23 m². Dwie sypialnie, łazienka i salon z otwartą kuchnią.…",
+    "seoDescriptionMultilang": {
+      "pl": "Gruntownie odnowiony bungalow na parterze o powierzchni 76,15 m² z prywatnym tarasem 54,23 m². Dwie sypialnie, łazienka i salon z otwartą kuchnią.…",
+      "es": "Bungalow en planta baja totalmente reformado de 76,15 m² con terraza privada de 54,23 m². Dos dormitorios, un baño y salón con cocina abierta. Orientación…",
+      "en": "Fully renovated ground-floor bungalow of 76.15 m² with a 54.23 m² private terrace. Two bedrooms, one bathroom and an open-plan kitchen and living room.…",
+      "ru": "Полностью обновлённое бунгало на нижнем этаже площадью 76,15 м² с частной террасой 54,23 м². Две спальни, санузел и кухня-гостиная. Юго-западная…",
+      "uk": "Повністю оновлене бунгало на нижньому поверсі площею 76,15 м² із приватною терасою 54,23 м². Дві спальні, санвузол і кухня-вітальня. Південно-західна…"
+    },
+    "shortIntroMultilang": {
+      "pl": "Gruntownie odnowiony bungalow na parterze o powierzchni 76,15 m² z prywatnym tarasem 54,23 m².",
+      "es": "Bungalow en planta baja totalmente reformado de 76,15 m² con terraza privada de 54,23 m².",
+      "en": "Fully renovated ground-floor bungalow of 76.15 m² with a 54.23 m² private terrace.",
+      "ru": "Полностью обновлённое бунгало на нижнем этаже площадью 76,15 м² с частной террасой 54,23 м².",
+      "uk": "Повністю оновлене бунгало на нижньому поверсі площею 76,15 м² із приватною терасою 54,23 м²."
+    },
+    "keywords": [
+      "Bungalow z dużym tarasem 150 m od plaży La Mata",
+      "Torrevieja",
+      "La Mata"
+    ],
+    "media": {
+      "mainImage": "/pl/resale/images/6-09-002/1.jpg",
+      "images": [
+        "/pl/resale/images/6-09-002/1.jpg",
+        "/pl/resale/images/6-09-002/2.jpg",
+        "/pl/resale/images/6-09-002/3.jpg",
+        "/pl/resale/images/6-09-002/4.jpg",
+        "/pl/resale/images/6-09-002/5.jpg",
+        "/pl/resale/images/6-09-002/6.jpg",
+        "/pl/resale/images/6-09-002/7.jpg",
+        "/pl/resale/images/6-09-002/8.jpg",
+        "/pl/resale/images/6-09-002/9.jpg",
+        "/pl/resale/images/6-09-002/10.jpg"
+      ]
+    },
+    "terraceArea": 54.23,
+    "seaDistance": 150,
+    "orientation": "southwest",
+    "floor": 0
+  }
+
 ]
