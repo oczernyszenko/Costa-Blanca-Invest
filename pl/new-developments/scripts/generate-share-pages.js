@@ -164,100 +164,49 @@ async function generateOne(p, category) {
 
   const buffer = await downloadImage(image);
 
-  const svg = `<svg xmlns="http://www.w3.org/2000/svg"
-    width="1200" height="630">
-    <defs>
-      <linearGradient id="g"
-        x1="0%" y1="0%" x2="0%" y2="100%">
-        <stop offset="0%" stop-color="#000" stop-opacity=".35"/>
-        <stop offset="35%" stop-color="#000" stop-opacity="0"/>
-        <stop offset="100%" stop-color="#000" stop-opacity=".78"/>
-      </linearGradient>
-    </defs>
+  const ready = p.readyToMove === true;
+  const last = p.lastUnit === true;
+  const badges = [
+    hot ? 'GORĄCA OFERTA' : '',
+    ready ? 'GOTOWE DO ZAMIESZKANIA' : '',
+    last ? 'OSTATNI LOKAL' : ''
+  ].filter(Boolean);
 
-    <rect width="1200" height="630" fill="url(#g)"/>
-
+  const marketingTitle = p.translations?.pl?.marketingTitle || p.marketingTitle || title;
+  const words = String(marketingTitle).split(/\s+/);
+  const lines = [''];
+  for (const word of words) {
+    const i = lines.length - 1;
+    if (lines[i] && (lines[i] + ' ' + word).length > 32 && i === 0) lines.push(word);
+    else lines[i] += (lines[i] ? ' ' : '') + word;
+  }
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630">
     <g font-family="DejaVu Sans, sans-serif">
-
-      ${hot ? `
-        <rect x="40" y="35"
-          width="345" height="66"
-          rx="12" fill="#dc2626"/>
-
-        <path
-          d="M75 48 C80 62 68 64 77 73
-             C83 67 85 61 85 57
-             C101 72 96 88 82 90
-             C66 92 59 81 63 69
-             C66 61 72 57 75 48 Z"
-          fill="#ffffff"/>
-
-        <text x="110" y="78"
-          font-size="29"
-          font-weight="700"
-          fill="white">GORĄCA OFERTA</text>
-      ` : ''}
-
-      <text
-        x="${hot ? 1140 : 60}"
-        y="75"
-        text-anchor="${hot ? 'end' : 'start'}"
-        font-size="26"
-        fill="white">COSTA BLANCA INVEST</text>
-
-      <text
-        x="60"
-        y="${reduced ? 385 : 440}"
-        font-size="${fontSize(title,56,22)}"
-        fill="white"
-        font-weight="700">${esc(title)}</text>
-
-      ${reduced ? `
-        <text x="60" y="440"
-          font-size="32"
-          fill="#ffffff"
-          text-decoration="line-through">${esc(oldPrice)}</text>
-
-        <rect x="850" y="402"
-          width="290" height="54"
-          rx="10" fill="#dc2626"/>
-
-        <text x="995" y="438"
-          text-anchor="middle"
-          font-size="25"
-          font-weight="700"
-          fill="white">−${esc(discount)}%</text>
-      ` : ''}
-
-      <text x="60" y="510"
-        font-size="${fontSize(price,48,22)}"
-        fill="#D9B56D"
-        font-weight="700">${esc(price)}</text>
-
-      ${negotiable ? `
-        <text x="60" y="550"
-          font-size="23"
-          fill="white">Cena do uzgodnienia przy szybkiej transakcji</text>
-      ` : ''}
-
-      <text
-        x="60"
-        y="${negotiable ? 590 : 565}"
-        font-size="28"
-        fill="white">${esc(location)}</text>
-
+      ${badges.map((label,i) => `<rect x="32" y="${28+i*49}" width="${Math.max(240,label.length*15+32)}" height="42" fill="${i===0 && hot ? '#82333d' : '#92774d'}"/>
+      <text x="48" y="${56+i*49}" font-size="21" font-weight="700" fill="#ffffff">${esc(label)}</text>`).join('')}
+      <rect y="425" width="1200" height="205" fill="#FAF9F6"/>
+      <rect y="425" width="1200" height="3" fill="#B49A70"/>
+      <text x="36" y="457" font-size="17" letter-spacing="3" fill="#78664b">COSTA BLANCA INVEST</text>
+      ${lines.map((line,i) => `<text x="36" y="${496+i*38}" font-size="${Math.min(36,Math.floor(1000/Math.max(1,line.length)))}" font-weight="700" fill="#202020">${esc(line)}</text>`).join('')}
+      <text x="36" y="584" font-size="23" fill="#555555">${esc(location)}</text>
+      ${negotiable ? '<text x="36" y="612" font-size="17" fill="#555555">Cena do uzgodnienia</text>' : ''}
+      ${reduced ? `<text x="1164" y="490" text-anchor="end" font-size="24" fill="#777777" text-decoration="line-through">${esc(oldPrice)}</text>
+      <text x="1164" y="522" text-anchor="end" font-size="23" fill="#82333d">−${esc(discount)}%</text>` : ''}
+      <text x="1164" y="575" text-anchor="end" font-size="${Math.min(48,Math.floor(650/Math.max(1,price.length)))}" font-weight="700" fill="#92774d">${esc(price)}</text>
+      <text x="1164" y="610" text-anchor="end" font-size="17" fill="#555555">ZOBACZ OFERTĘ ›</text>
     </g>
   </svg>`;
 
-  const jpg = await sharp(buffer)
-    .rotate()
-    .resize(1200, 630, {
-      fit: 'cover',
-      position: 'centre'
-    })
-    .composite([{input: Buffer.from(svg)}])
-    .jpeg({quality: 92})
-    .toBuffer();
+  const photo = await sharp(buffer).rotate().resize(1200,425,{
+    fit:'cover', position:'centre'
+  }).png().toBuffer();
+
+  const jpg = await sharp({
+    create:{width:1200,height:630,channels:3,background:'#FAF9F6'}
+  }).composite([
+    {input:photo,top:0,left:0},
+    {input:Buffer.from(svg),top:0,left:0}
+  ]).jpeg({quality:92}).toBuffer();
 
   const hash = crypto
     .createHash('sha256')
@@ -275,8 +224,8 @@ async function generateOne(p, category) {
     `${SITE}/pl/property/?category=${category}&slug=${encodeURIComponent(slug)}`;
 
   const shareTitle = hot
-    ? `🔥 Gorąca oferta — ${title}`
-    : title;
+    ? `🔥 Gorąca oferta — ${marketingTitle}`
+    : marketingTitle;
 
   const description = [
     hot ? 'Gorąca oferta' : '',
@@ -375,7 +324,7 @@ a{
 <body>
 <main class="card">
   <img src="${esc(ogImage)}" alt="${esc(shareTitle)}">
-  <h1>${esc(title)}</h1>
+  <h1>${esc(marketingTitle)}</h1>
 
   ${reduced ? `
     <div class="old-price">${esc(oldPrice)}</div>
