@@ -513,6 +513,8 @@ function esc(value){return String(value ?? '').replace(/[&<>"']/g,ch=>({'&':'&am
 
     function localizeValue(value,label=''){
       let text=String(value ?? '');
+      const typeLabels={"apartment": ["Apartament", "Apartamento", "Apartment", "Квартира", "Квартира"], "villa": ["Willa", "Villa", "Villa", "Вилла", "Вілла"], "bungalow": ["Bungalow", "Bungalow", "Bungalow", "Бунгало", "Бунгало"], "townhouse": ["Dom szeregowy", "Adosado", "Townhouse", "Таунхаус", "Таунхаус"], "studio": ["Studio", "Estudio", "Studio", "Студия", "Студія"], "house": ["Dom", "Casa", "House", "Дом", "Будинок"], "finca": ["Finca", "Finca", "Finca", "Финка", "Фінка"]};
+      if(typeLabels[text.toLowerCase()]) return typeLabels[text.toLowerCase()][SUPPORTED_LANGS.indexOf(currentLang)];
       if(currentLang==='pl') return text;
 
       const key=getParamKey(label);
@@ -1169,7 +1171,249 @@ function sectionTitle(key){
     }
 
     function finalSpecs(item){
- const fields = [["builtArea", "Powierzchnia", "Superficie", "Area", "Площадь", "m²"], ["interiorArea", "Powierzchnia użytkowa", "Superficie útil", "Interior area", "Жилая площадь", "m²"], ["bedrooms", "Sypialnie", "Dormitorios", "Bedrooms", "Спальни", ""], ["bathrooms", "Łazienki", "Baños", "Bathrooms", "Санузлы", ""], ["plotArea", "Działka", "Parcela", "Plot", "Участок", "m²"], ["plotAreaApprox", "Działka (około)", "Parcela (aprox.)", "Plot (approx.)", "Участок (около)", "m²"], ["terraceArea", "Taras", "Terraza", "Terrace", "Терраса", "m²"], ["solariumArea", "Solarium", "Solárium", "Solarium", "Солярий", "m²"], ["extensionArea", "Dobudowa", "Ampliación", "Extension", "Пристройка", "m²"], ["terraceCount", "Liczba tarasów", "Número de terrazas", "Terraces", "Количество террас", ""], ["floor", "Piętro", "Planta", "Floor", "Этаж", ""], ["yearBuilt", "Rok budowy", "Año de construcción", "Year built", "Год постройки", ""], ["condition", "Stan", "Estado", "Condition", "Состояние", ""], ["orientation", "Orientacja", "Orientación", "Orientation", "Ориентация", ""], ["seaDistance", "Odległość od morza", "Distancia al mar", "Distance to sea", "До моря", "m"], ["ibiAnnual", "IBI rocznie", "IBI anual", "Annual IBI", "IBI в год", "€"], ["pool", "Basen", "Piscina", "Pool", "Бассейн", ""], ["parking", "Parking", "Aparcamiento", "Parking", "Парковка", ""], ["garage", "Garaż", "Garaje", "Garage", "Гараж", ""], ["lift", "Winda", "Ascensor", "Lift", "Лифт", ""], ["furnished", "Umeblowanie", "Amueblado", "Furnished", "Мебель", ""], ["airConditioning", "Klimatyzacja", "Aire acondicionado", "Air conditioning", "Кондиционер", ""], ["balcony", "Balkon", "Balcón", "Balcony", "Балкон", ""], ["terrace", "Taras", "Terraza", "Terrace", "Терраса", ""], ["solarium", "Solarium", "Solárium", "Solarium", "Солярий", ""], ["seaView", "Widok na morze", "Vistas al mar", "Sea view", "Вид на море", ""], ["solarPanels", "Panele słoneczne", "Paneles solares", "Solar panels", "Солнечные панели", ""], ["touristLicenceVerified", "Licencja turystyczna potwierdzona", "Licencia turística verificada", "Tourist licence verified", "Туристическая лицензия подтверждена", ""], ["propertyType", "Typ", "Tipo", "Type", "Тип", ""], ["availableUnits", "Dostępne lokale", "Unidades disponibles", "Available units", "Доступные квартиры", ""]];
+ const fields = [
+  [
+    "builtArea",
+    "Powierzchnia",
+    "Superficie",
+    "Area",
+    "Площадь",
+    "m²"
+  ],
+  [
+    "interiorArea",
+    "Powierzchnia użytkowa",
+    "Superficie útil",
+    "Interior area",
+    "Жилая площадь",
+    "m²"
+  ],
+  [
+    "bedrooms",
+    "Sypialnie",
+    "Dormitorios",
+    "Bedrooms",
+    "Спальни",
+    ""
+  ],
+  [
+    "bathrooms",
+    "Łazienki",
+    "Baños",
+    "Bathrooms",
+    "Санузлы",
+    ""
+  ],
+  [
+    "plotArea",
+    "Działka",
+    "Parcela",
+    "Plot",
+    "Участок",
+    "m²"
+  ],
+  [
+    "plotAreaApprox",
+    "Działka (około)",
+    "Parcela (aprox.)",
+    "Plot (approx.)",
+    "Участок (около)",
+    "m²"
+  ],
+  [
+    "terraceArea",
+    "Taras",
+    "Terraza",
+    "Terrace",
+    "Терраса",
+    "m²"
+  ],
+  [
+    "solariumArea",
+    "Solarium",
+    "Solárium",
+    "Solarium",
+    "Солярий",
+    "m²"
+  ],
+  [
+    "extensionArea",
+    "Dobudowa",
+    "Ampliación",
+    "Extension",
+    "Пристройка",
+    "m²"
+  ],
+  [
+    "terraceCount",
+    "Liczba tarasów",
+    "Número de terrazas",
+    "Terraces",
+    "Количество террас",
+    ""
+  ],
+  [
+    "floor",
+    "Piętro",
+    "Planta",
+    "Floor",
+    "Этаж",
+    ""
+  ],
+  [
+    "yearBuilt",
+    "Rok budowy",
+    "Año de construcción",
+    "Year built",
+    "Год постройки",
+    ""
+  ],
+  [
+    "condition",
+    "Stan",
+    "Estado",
+    "Condition",
+    "Состояние",
+    ""
+  ],
+  [
+    "orientation",
+    "Orientacja",
+    "Orientación",
+    "Orientation",
+    "Ориентация",
+    ""
+  ],
+  [
+    "seaDistance",
+    "Odległość od morza",
+    "Distancia al mar",
+    "Distance to sea",
+    "До моря",
+    "m"
+  ],
+  [
+    "ibiAnnual",
+    "IBI rocznie",
+    "IBI anual",
+    "Annual IBI",
+    "IBI в год",
+    "€"
+  ],
+  [
+    "pool",
+    "Basen",
+    "Piscina",
+    "Pool",
+    "Бассейн",
+    ""
+  ],
+  [
+    "parking",
+    "Parking",
+    "Aparcamiento",
+    "Parking",
+    "Парковка",
+    ""
+  ],
+  [
+    "garage",
+    "Garaż",
+    "Garaje",
+    "Garage",
+    "Гараж",
+    ""
+  ],
+  [
+    "lift",
+    "Winda",
+    "Ascensor",
+    "Lift",
+    "Лифт",
+    ""
+  ],
+  [
+    "furnished",
+    "Umeblowanie",
+    "Amueblado",
+    "Furnished",
+    "Мебель",
+    ""
+  ],
+  [
+    "airConditioning",
+    "Klimatyzacja",
+    "Aire acondicionado",
+    "Air conditioning",
+    "Кондиционер",
+    ""
+  ],
+  [
+    "balcony",
+    "Balkon",
+    "Balcón",
+    "Balcony",
+    "Балкон",
+    ""
+  ],
+  [
+    "terrace",
+    "Taras",
+    "Terraza",
+    "Terrace",
+    "Терраса",
+    ""
+  ],
+  [
+    "solarium",
+    "Solarium",
+    "Solárium",
+    "Solarium",
+    "Солярий",
+    ""
+  ],
+  [
+    "seaView",
+    "Widok na morze",
+    "Vistas al mar",
+    "Sea view",
+    "Вид на море",
+    ""
+  ],
+  [
+    "solarPanels",
+    "Panele słoneczne",
+    "Paneles solares",
+    "Solar panels",
+    "Солнечные панели",
+    ""
+  ],
+  [
+    "touristLicenceVerified",
+    "Licencja turystyczna potwierdzona",
+    "Licencia turística verificada",
+    "Tourist licence verified",
+    "Туристическая лицензия подтверждена",
+    ""
+  ],
+  [
+    "propertyType",
+    "Typ",
+    "Tipo",
+    "Type",
+    "Тип",
+    ""
+  ],
+  [
+    "availableUnits",
+    "Dostępne lokale",
+    "Unidades disponibles",
+    "Available units",
+    "Доступные квартиры",
+    ""
+  ]
+];
+ const ukLabels={"builtArea": "Площа", "interiorArea": "Житлова площа", "bedrooms": "Спальні", "bathrooms": "Санвузли", "plotArea": "Ділянка", "plotAreaApprox": "Ділянка (приблизно)", "terraceArea": "Тераса", "solariumArea": "Солярій", "extensionArea": "Прибудова", "terraceCount": "Кількість терас", "floor": "Поверх", "yearBuilt": "Рік будівництва", "condition": "Стан", "orientation": "Орієнтація", "seaDistance": "До моря", "ibiAnnual": "IBI на рік", "pool": "Басейн", "parking": "Паркування", "garage": "Гараж", "lift": "Ліфт", "furnished": "Меблі", "airConditioning": "Кондиціонер", "balcony": "Балкон", "terrace": "Тераса", "solarium": "Солярій", "seaView": "Вид на море", "solarPanels": "Сонячні панелі", "touristLicenceVerified": "Туристична ліцензія підтверджена", "propertyType": "Тип", "availableUnits": "Доступні квартири"};
  const langIndex={pl:1,es:2,en:3,ru:4}[currentLang]||1;
  const useful=v=>v!==null&&v!==undefined&&v!==''&&typeof v!=='object';
  const values={...item,...item.specs};
@@ -1183,7 +1427,7 @@ function sectionTitle(key){
  if(key==='availableUnits'&&category==='resale')continue;
  if(typeof v==='boolean')v=({pl:['Nie','Tak'],es:['No','Sí'],en:['No','Yes'],ru:['Нет','Да'],uk:['Ні','Так']}[currentLang])[Number(v)];
  else if(typeof v==='number'&&row[5])v=`${v} ${row[5]}`;
- list.push({label:row[langIndex],value:localizeValue(String(v))});}
+ list.push({label:currentLang==='uk'?ukLabels[key]:row[langIndex],value:localizeValue(String(v))});}
  return list;
  }
 
@@ -1607,7 +1851,7 @@ function sectionTitle(key){
     }
 
     function getRelatedCards(currentSlug){
-      return allProjects.filter(p=>p && p.slug && p.slug!==currentSlug && !p.isComingSoon).sort((a,b)=>rankProperty(a)-rankProperty(b)||(a.sortOrder??999)-(b.sortOrder??999)).slice(0,3).map(project=>{
+      return allProjects.filter(p=>p && p.slug && p.slug!==currentSlug && !p.isComingSoon && !['inactive','archived','sold','reserved'].includes(p.status) && (p.status!=='draft'||params.get('preview')==='1')).sort((a,b)=>rankProperty(a)-rankProperty(b)||(a.sortOrder??999)-(b.sortOrder??999)).slice(0,3).map(project=>{
         const tr=project?.translations?.[currentLang]||project?.translations?.pl||{};
         const title=tr.title||project.title||project.slug;
         const meta=tr.meta||tr.subtitle||project.meta||safeLocation(project.location)||'';
@@ -1707,7 +1951,9 @@ function sectionTitle(key){
   } catch (e) {}
 
   // fallback — всегда в каталог
-  window.location.href = LIVE_CATEGORY_PATH+(currentLang==='pl'?'':`?lang=${currentLang}`);
+  const q=new URLSearchParams({lang:currentLang});
+  if(params.get('preview')==='1')q.set('preview','1');
+  window.location.href=LIVE_CATEGORY_PATH+'?'+q;
 });
     syncLanguageUI();
     renderPersistentContact();
