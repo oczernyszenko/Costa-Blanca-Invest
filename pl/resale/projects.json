@@ -4832,5 +4832,1732 @@
     "ibiAnnual": 260,
     "communityFeeMonthly": 40
   }
+,
+{
+  "id": "6-09-005",
+  "objectCode": "6-09-005",
+  "publicCode": "6-09-005",
+  "slug": "6-09-005",
+  "category": "resale",
+  "status": "draft",
+  "title": "Apartament 180 m od plaży – Torrevieja",
+  "price": "110 000 €",
+  "priceValue": 110000,
+  "filterLocation": "torrevieja",
+  "image": "/pl/resale/images/6-09-005/1.jpg",
+  "images": [
+    "/pl/resale/images/6-09-005/1.jpg",
+    "/pl/resale/images/6-09-005/2.jpg",
+    "/pl/resale/images/6-09-005/3.jpg",
+    "/pl/resale/images/6-09-005/4.jpg",
+    "/pl/resale/images/6-09-005/5.jpg",
+    "/pl/resale/images/6-09-005/6.jpg",
+    "/pl/resale/images/6-09-005/7.jpg",
+    "/pl/resale/images/6-09-005/8.jpg"
+  ],
+  "desc": "Nowy budynek, nowoczesne wykończenie, ogrzewanie podłogowe w łazience, wentylacja mechaniczna i automatyczna klimatyzacja.",
+  "translations": {
+    "pl": {
+      "title": "Apartament 180 m od plaży – Torrevieja",
+      "pageDescription": "Nowy budynek, nowoczesne wykończenie, ogrzewanie podłogowe w łazience, wentylacja mechaniczna i automatyczna klimatyzacja. Niewielu sąsiadów, wysoka efektywność energetyczna. Plaże Acequión i Náufragos, sklepy i kawiarnie w zasięgu spaceru. Deklarowana licencja turystyczna wymaga sprawdzenia.",
+      "desc": "Nowy budynek, nowoczesne wykończenie, ogrzewanie podłogowe w łazience, wentylacja mechaniczna i automatyczna klimatyzacja.",
+      "shortIntro": "Nowy budynek, nowoczesne wykończenie, ogrzewanie podłogowe w łazience, wentylacja mechaniczna i automatyczna klimatyzacja.",
+      "seoTitle": "Apartament 180 m od plaży – Torrevieja | Costa Blanca Invest",
+      "seoDescription": "Nowy budynek, nowoczesne wykończenie, ogrzewanie podłogowe w łazience, wentylacja mechaniczna i automatyczna klimatyzacja. Niewielu sąsiadów, wysoka…",
+      "metaDescription": "Nowy budynek, nowoczesne wykończenie, ogrzewanie podłogowe w łazience, wentylacja mechaniczna i automatyczna klimatyzacja. Niewielu sąsiadów, wysoka…",
+      "h1": "Apartament 180 m od plaży – Torrevieja",
+      "keywords": [
+        "Apartament 180 m od plaży – Torrevieja",
+        "Torrevieja",
+        "Acequión"
+      ]
+    },
+    "es": {
+      "title": "Apartamento a 180 m de la playa – Torrevieja",
+      "pageDescription": "Edificio nuevo, acabados modernos, suelo radiante en el baño, ventilación mecánica y climatización automática. Pocos vecinos y alta eficiencia energética. Playas Acequión y Náufragos, tiendas y cafeterías a pie. Licencia turística anunciada pendiente de verificar.",
+      "desc": "Edificio nuevo, acabados modernos, suelo radiante en el baño, ventilación mecánica y climatización automática.",
+      "shortIntro": "Edificio nuevo, acabados modernos, suelo radiante en el baño, ventilación mecánica y climatización automática.",
+      "seoTitle": "Apartamento a 180 m de la playa – Torrevieja | Costa Blanca Invest",
+      "seoDescription": "Edificio nuevo, acabados modernos, suelo radiante en el baño, ventilación mecánica y climatización automática. Pocos vecinos y alta eficiencia…",
+      "metaDescription": "Edificio nuevo, acabados modernos, suelo radiante en el baño, ventilación mecánica y climatización automática. Pocos vecinos y alta eficiencia…",
+      "h1": "Apartamento a 180 m de la playa – Torrevieja",
+      "keywords": [
+        "Apartamento a 180 m de la playa – Torrevieja",
+        "Torrevieja",
+        "Acequión"
+      ]
+    },
+    "en": {
+      "title": "Apartment 180 m from the beach – Torrevieja",
+      "pageDescription": "New building with modern finishes, bathroom underfloor heating, mechanical ventilation and automatic air conditioning. Few neighbours and high energy efficiency. Acequión and Náufragos beaches, shops and cafés within walking distance. Advertised tourist licence subject to verification.",
+      "desc": "New building with modern finishes, bathroom underfloor heating, mechanical ventilation and automatic air conditioning.",
+      "shortIntro": "New building with modern finishes, bathroom underfloor heating, mechanical ventilation and automatic air conditioning.",
+      "seoTitle": "Apartment 180 m from the beach – Torrevieja | Costa Blanca Invest",
+      "seoDescription": "New building with modern finishes, bathroom underfloor heating, mechanical ventilation and automatic air conditioning. Few neighbours and high energy…",
+      "metaDescription": "New building with modern finishes, bathroom underfloor heating, mechanical ventilation and automatic air conditioning. Few neighbours and high energy…",
+      "h1": "Apartment 180 m from the beach – Torrevieja",
+      "keywords": [
+        "Apartment 180 m from the beach – Torrevieja",
+        "Torrevieja",
+        "Acequión"
+      ]
+    },
+    "ru": {
+      "title": "Квартира в 180 м от пляжа – Torrevieja",
+      "pageDescription": "Новый дом, современный ремонт, тёплый пол в санузле, принудительная вентиляция и автоматическое кондиционирование. Мало соседей, высокая энергоэффективность. Пляжи Асекьон и Науфрагос, магазины и кафе в пешей доступности. Заявленная туристическая лицензия требует проверки.",
+      "desc": "Новый дом, современный ремонт, тёплый пол в санузле, принудительная вентиляция и автоматическое кондиционирование.",
+      "shortIntro": "Новый дом, современный ремонт, тёплый пол в санузле, принудительная вентиляция и автоматическое кондиционирование.",
+      "seoTitle": "Квартира в 180 м от пляжа – Torrevieja | Costa Blanca Invest",
+      "seoDescription": "Новый дом, современный ремонт, тёплый пол в санузле, принудительная вентиляция и автоматическое кондиционирование. Мало соседей, высокая…",
+      "metaDescription": "Новый дом, современный ремонт, тёплый пол в санузле, принудительная вентиляция и автоматическое кондиционирование. Мало соседей, высокая…",
+      "h1": "Квартира в 180 м от пляжа – Torrevieja",
+      "keywords": [
+        "Квартира в 180 м от пляжа – Torrevieja",
+        "Torrevieja",
+        "Acequión"
+      ]
+    },
+    "uk": {
+      "title": "Квартира за 180 м від пляжу – Torrevieja",
+      "pageDescription": "Новий будинок, сучасний ремонт, підігрів підлоги у ванній, примусова вентиляція й автоматичне кондиціонування. Мало сусідів, висока енергоефективність. Пляжі Асекьон і Науфрагос, магазини та кафе поруч. Заявлена туристична ліцензія потребує перевірки.",
+      "desc": "Новий будинок, сучасний ремонт, підігрів підлоги у ванній, примусова вентиляція й автоматичне кондиціонування.",
+      "shortIntro": "Новий будинок, сучасний ремонт, підігрів підлоги у ванній, примусова вентиляція й автоматичне кондиціонування.",
+      "seoTitle": "Квартира за 180 м від пляжу – Torrevieja | Costa Blanca Invest",
+      "seoDescription": "Новий будинок, сучасний ремонт, підігрів підлоги у ванній, примусова вентиляція й автоматичне кондиціонування. Мало сусідів, висока енергоефективність.…",
+      "metaDescription": "Новий будинок, сучасний ремонт, підігрів підлоги у ванній, примусова вентиляція й автоматичне кондиціонування. Мало сусідів, висока енергоефективність.…",
+      "h1": "Квартира за 180 м від пляжу – Torrevieja",
+      "keywords": [
+        "Квартира за 180 м від пляжу – Torrevieja",
+        "Torrevieja",
+        "Acequión"
+      ]
+    }
+  },
+  "location": {
+    "city": "Torrevieja",
+    "country": "Spain",
+    "district": "Acequión"
+  },
+  "pricing": {
+    "price": 110000,
+    "currency": "EUR"
+  },
+  "specs": {
+    "seaDistance": 180
+  },
+  "dataQuality": {
+    "availabilityVerified": false,
+    "photoRightsVerified": true
+  },
+  "canonicalSlug": "6-09-005",
+  "shareSlug": "6-09-005",
+  "publishedAt": "2026-09-04T16:57:37",
+  "addedAt": "2026-12-16",
+  "updatedAt": "2026-12-16",
+  "market": "resale",
+  "propertyType": "apartment",
+  "city": "Torrevieja",
+  "district": "Acequión",
+  "builtArea": null,
+  "bedrooms": null,
+  "bathrooms": null,
+  "previousPrice": null,
+  "priceReduction": null,
+  "priceReductionPercent": null,
+  "href": "/pl/property/?category=resale&slug=6-09-005",
+  "shortIntro": "Nowy budynek, nowoczesne wykończenie, ogrzewanie podłogowe w łazience, wentylacja mechaniczna i automatyczna klimatyzacja.",
+  "seoTitle": "Apartament 180 m od plaży – Torrevieja | Costa Blanca Invest",
+  "seoDescription": "Nowy budynek, nowoczesne wykończenie, ogrzewanie podłogowe w łazience, wentylacja mechaniczna i automatyczna klimatyzacja. Niewielu sąsiadów, wysoka…",
+  "seoDescriptionMultilang": {
+    "pl": "Nowy budynek, nowoczesne wykończenie, ogrzewanie podłogowe w łazience, wentylacja mechaniczna i automatyczna klimatyzacja. Niewielu sąsiadów, wysoka…",
+    "es": "Edificio nuevo, acabados modernos, suelo radiante en el baño, ventilación mecánica y climatización automática. Pocos vecinos y alta eficiencia…",
+    "en": "New building with modern finishes, bathroom underfloor heating, mechanical ventilation and automatic air conditioning. Few neighbours and high energy…",
+    "ru": "Новый дом, современный ремонт, тёплый пол в санузле, принудительная вентиляция и автоматическое кондиционирование. Мало соседей, высокая…",
+    "uk": "Новий будинок, сучасний ремонт, підігрів підлоги у ванній, примусова вентиляція й автоматичне кондиціонування. Мало сусідів, висока енергоефективність.…"
+  },
+  "shortIntroMultilang": {
+    "pl": "Nowy budynek, nowoczesne wykończenie, ogrzewanie podłogowe w łazience, wentylacja mechaniczna i automatyczna klimatyzacja.",
+    "es": "Edificio nuevo, acabados modernos, suelo radiante en el baño, ventilación mecánica y climatización automática.",
+    "en": "New building with modern finishes, bathroom underfloor heating, mechanical ventilation and automatic air conditioning.",
+    "ru": "Новый дом, современный ремонт, тёплый пол в санузле, принудительная вентиляция и автоматическое кондиционирование.",
+    "uk": "Новий будинок, сучасний ремонт, підігрів підлоги у ванній, примусова вентиляція й автоматичне кондиціонування."
+  },
+  "keywords": [
+    "Apartament 180 m od plaży – Torrevieja",
+    "Torrevieja",
+    "Acequión"
+  ],
+  "media": {
+    "mainImage": "/pl/resale/images/6-09-005/1.jpg",
+    "images": [
+      "/pl/resale/images/6-09-005/1.jpg",
+      "/pl/resale/images/6-09-005/2.jpg",
+      "/pl/resale/images/6-09-005/3.jpg",
+      "/pl/resale/images/6-09-005/4.jpg",
+      "/pl/resale/images/6-09-005/5.jpg",
+      "/pl/resale/images/6-09-005/6.jpg",
+      "/pl/resale/images/6-09-005/7.jpg",
+      "/pl/resale/images/6-09-005/8.jpg"
+    ]
+  },
+  "seaDistance": 180
+},
+{
+  "id": "6-09-006",
+  "objectCode": "6-09-006",
+  "publicCode": "6-09-006",
+  "slug": "6-09-006",
+  "category": "resale",
+  "status": "draft",
+  "title": "Śródziemnomorski dom blisko plaży – Orihuela Costa",
+  "price": "250 000 €",
+  "priceValue": 250000,
+  "filterLocation": "orihuela-costa",
+  "image": "/pl/resale/images/6-09-006/1.jpg",
+  "images": [
+    "/pl/resale/images/6-09-006/1.jpg",
+    "/pl/resale/images/6-09-006/2.jpg",
+    "/pl/resale/images/6-09-006/3.jpg",
+    "/pl/resale/images/6-09-006/4.jpg",
+    "/pl/resale/images/6-09-006/5.jpg",
+    "/pl/resale/images/6-09-006/6.jpg",
+    "/pl/resale/images/6-09-006/7.jpg",
+    "/pl/resale/images/6-09-006/8.jpg",
+    "/pl/resale/images/6-09-006/9.jpg"
+  ],
+  "desc": "Dom 100 m² w spokojnej urbanizacji, trzy sypialnie, dwie łazienki i dwa tarasy.",
+  "translations": {
+    "pl": {
+      "title": "Śródziemnomorski dom blisko plaży – Orihuela Costa",
+      "pageDescription": "Dom 100 m² w spokojnej urbanizacji, trzy sypialnie, dwie łazienki i dwa tarasy. Basen 30 sekund od domu, plaża 900 m, Mercadona 5 minut pieszo, Zenia Boulevard 5 minut samochodem.",
+      "desc": "Dom 100 m² w spokojnej urbanizacji, trzy sypialnie, dwie łazienki i dwa tarasy.",
+      "shortIntro": "Dom 100 m² w spokojnej urbanizacji, trzy sypialnie, dwie łazienki i dwa tarasy.",
+      "seoTitle": "Śródziemnomorski dom blisko plaży – Orihuela Costa | Costa Blanca Invest",
+      "seoDescription": "Dom 100 m² w spokojnej urbanizacji, trzy sypialnie, dwie łazienki i dwa tarasy. Basen 30 sekund od domu, plaża 900 m, Mercadona 5 minut pieszo, Zenia…",
+      "metaDescription": "Dom 100 m² w spokojnej urbanizacji, trzy sypialnie, dwie łazienki i dwa tarasy. Basen 30 sekund od domu, plaża 900 m, Mercadona 5 minut pieszo, Zenia…",
+      "h1": "Śródziemnomorski dom blisko plaży – Orihuela Costa",
+      "keywords": [
+        "Śródziemnomorski dom blisko plaży – Orihuela Costa",
+        "Orihuela Costa"
+      ]
+    },
+    "es": {
+      "title": "Casa mediterránea cerca de la playa – Orihuela Costa",
+      "pageDescription": "Casa de 100 m² en urbanización tranquila, tres dormitorios, dos baños y dos terrazas. Piscina a 30 segundos, playa a 900 m, Mercadona a 5 minutos a pie y Zenia Boulevard a 5 minutos en coche.",
+      "desc": "Casa de 100 m² en urbanización tranquila, tres dormitorios, dos baños y dos terrazas.",
+      "shortIntro": "Casa de 100 m² en urbanización tranquila, tres dormitorios, dos baños y dos terrazas.",
+      "seoTitle": "Casa mediterránea cerca de la playa – Orihuela Costa | Costa Blanca Invest",
+      "seoDescription": "Casa de 100 m² en urbanización tranquila, tres dormitorios, dos baños y dos terrazas. Piscina a 30 segundos, playa a 900 m, Mercadona a 5 minutos a pie…",
+      "metaDescription": "Casa de 100 m² en urbanización tranquila, tres dormitorios, dos baños y dos terrazas. Piscina a 30 segundos, playa a 900 m, Mercadona a 5 minutos a pie…",
+      "h1": "Casa mediterránea cerca de la playa – Orihuela Costa",
+      "keywords": [
+        "Casa mediterránea cerca de la playa – Orihuela Costa",
+        "Orihuela Costa"
+      ]
+    },
+    "en": {
+      "title": "Mediterranean home near the beach – Orihuela Costa",
+      "pageDescription": "100 m² home in a quiet residential complex, three bedrooms, two bathrooms and two terraces. Pool 30 seconds away, beach 900 m, Mercadona five minutes on foot and Zenia Boulevard five minutes by car.",
+      "desc": "100 m² home in a quiet residential complex, three bedrooms, two bathrooms and two terraces.",
+      "shortIntro": "100 m² home in a quiet residential complex, three bedrooms, two bathrooms and two terraces.",
+      "seoTitle": "Mediterranean home near the beach – Orihuela Costa | Costa Blanca Invest",
+      "seoDescription": "100 m² home in a quiet residential complex, three bedrooms, two bathrooms and two terraces. Pool 30 seconds away, beach 900 m, Mercadona five minutes…",
+      "metaDescription": "100 m² home in a quiet residential complex, three bedrooms, two bathrooms and two terraces. Pool 30 seconds away, beach 900 m, Mercadona five minutes…",
+      "h1": "Mediterranean home near the beach – Orihuela Costa",
+      "keywords": [
+        "Mediterranean home near the beach – Orihuela Costa",
+        "Orihuela Costa"
+      ]
+    },
+    "ru": {
+      "title": "Средиземноморский дом рядом с пляжем – Orihuela Costa",
+      "pageDescription": "Дом 100 м² в тихой урбанизации, три спальни, два санузла и две террасы. Бассейн в 30 секундах, пляж в 900 м, Mercadona в пяти минутах пешком, Zenia Boulevard в пяти минутах на машине.",
+      "desc": "Дом 100 м² в тихой урбанизации, три спальни, два санузла и две террасы.",
+      "shortIntro": "Дом 100 м² в тихой урбанизации, три спальни, два санузла и две террасы.",
+      "seoTitle": "Средиземноморский дом рядом с пляжем – Orihuela Costa | Costa Blanca Invest",
+      "seoDescription": "Дом 100 м² в тихой урбанизации, три спальни, два санузла и две террасы. Бассейн в 30 секундах, пляж в 900 м, Mercadona в пяти минутах пешком, Zenia…",
+      "metaDescription": "Дом 100 м² в тихой урбанизации, три спальни, два санузла и две террасы. Бассейн в 30 секундах, пляж в 900 м, Mercadona в пяти минутах пешком, Zenia…",
+      "h1": "Средиземноморский дом рядом с пляжем – Orihuela Costa",
+      "keywords": [
+        "Средиземноморский дом рядом с пляжем – Orihuela Costa",
+        "Orihuela Costa"
+      ]
+    },
+    "uk": {
+      "title": "Середземноморський будинок біля пляжу – Orihuela Costa",
+      "pageDescription": "Будинок 100 м² у тихій урбанізації, три спальні, два санвузли та дві тераси. Басейн за 30 секунд, пляж за 900 м, Mercadona за п’ять хвилин пішки, Zenia Boulevard за п’ять хвилин автомобілем.",
+      "desc": "Будинок 100 м² у тихій урбанізації, три спальні, два санвузли та дві тераси.",
+      "shortIntro": "Будинок 100 м² у тихій урбанізації, три спальні, два санвузли та дві тераси.",
+      "seoTitle": "Середземноморський будинок біля пляжу – Orihuela Costa | Costa Blanca Invest",
+      "seoDescription": "Будинок 100 м² у тихій урбанізації, три спальні, два санвузли та дві тераси. Басейн за 30 секунд, пляж за 900 м, Mercadona за п’ять хвилин пішки, Zenia…",
+      "metaDescription": "Будинок 100 м² у тихій урбанізації, три спальні, два санвузли та дві тераси. Басейн за 30 секунд, пляж за 900 м, Mercadona за п’ять хвилин пішки, Zenia…",
+      "h1": "Середземноморський будинок біля пляжу – Orihuela Costa",
+      "keywords": [
+        "Середземноморський будинок біля пляжу – Orihuela Costa",
+        "Orihuela Costa"
+      ]
+    }
+  },
+  "location": {
+    "city": "Orihuela Costa",
+    "country": "Spain",
+    "district": null
+  },
+  "pricing": {
+    "price": 250000,
+    "currency": "EUR"
+  },
+  "specs": {
+    "builtArea": 100,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "terraceCount": 2,
+    "pool": true,
+    "seaDistance": 900
+  },
+  "dataQuality": {
+    "availabilityVerified": false,
+    "photoRightsVerified": true
+  },
+  "canonicalSlug": "6-09-006",
+  "shareSlug": "6-09-006",
+  "publishedAt": "2026-09-15T11:48:14",
+  "addedAt": "2026-12-16",
+  "updatedAt": "2026-12-16",
+  "market": "resale",
+  "propertyType": "house",
+  "city": "Orihuela Costa",
+  "district": null,
+  "builtArea": 100,
+  "bedrooms": 3,
+  "bathrooms": 2,
+  "previousPrice": null,
+  "priceReduction": null,
+  "priceReductionPercent": null,
+  "href": "/pl/property/?category=resale&slug=6-09-006",
+  "shortIntro": "Dom 100 m² w spokojnej urbanizacji, trzy sypialnie, dwie łazienki i dwa tarasy.",
+  "seoTitle": "Śródziemnomorski dom blisko plaży – Orihuela Costa | Costa Blanca Invest",
+  "seoDescription": "Dom 100 m² w spokojnej urbanizacji, trzy sypialnie, dwie łazienki i dwa tarasy. Basen 30 sekund od domu, plaża 900 m, Mercadona 5 minut pieszo, Zenia…",
+  "seoDescriptionMultilang": {
+    "pl": "Dom 100 m² w spokojnej urbanizacji, trzy sypialnie, dwie łazienki i dwa tarasy. Basen 30 sekund od domu, plaża 900 m, Mercadona 5 minut pieszo, Zenia…",
+    "es": "Casa de 100 m² en urbanización tranquila, tres dormitorios, dos baños y dos terrazas. Piscina a 30 segundos, playa a 900 m, Mercadona a 5 minutos a pie…",
+    "en": "100 m² home in a quiet residential complex, three bedrooms, two bathrooms and two terraces. Pool 30 seconds away, beach 900 m, Mercadona five minutes…",
+    "ru": "Дом 100 м² в тихой урбанизации, три спальни, два санузла и две террасы. Бассейн в 30 секундах, пляж в 900 м, Mercadona в пяти минутах пешком, Zenia…",
+    "uk": "Будинок 100 м² у тихій урбанізації, три спальні, два санвузли та дві тераси. Басейн за 30 секунд, пляж за 900 м, Mercadona за п’ять хвилин пішки, Zenia…"
+  },
+  "shortIntroMultilang": {
+    "pl": "Dom 100 m² w spokojnej urbanizacji, trzy sypialnie, dwie łazienki i dwa tarasy.",
+    "es": "Casa de 100 m² en urbanización tranquila, tres dormitorios, dos baños y dos terrazas.",
+    "en": "100 m² home in a quiet residential complex, three bedrooms, two bathrooms and two terraces.",
+    "ru": "Дом 100 м² в тихой урбанизации, три спальни, два санузла и две террасы.",
+    "uk": "Будинок 100 м² у тихій урбанізації, три спальні, два санвузли та дві тераси."
+  },
+  "keywords": [
+    "Śródziemnomorski dom blisko plaży – Orihuela Costa",
+    "Orihuela Costa"
+  ],
+  "media": {
+    "mainImage": "/pl/resale/images/6-09-006/1.jpg",
+    "images": [
+      "/pl/resale/images/6-09-006/1.jpg",
+      "/pl/resale/images/6-09-006/2.jpg",
+      "/pl/resale/images/6-09-006/3.jpg",
+      "/pl/resale/images/6-09-006/4.jpg",
+      "/pl/resale/images/6-09-006/5.jpg",
+      "/pl/resale/images/6-09-006/6.jpg",
+      "/pl/resale/images/6-09-006/7.jpg",
+      "/pl/resale/images/6-09-006/8.jpg",
+      "/pl/resale/images/6-09-006/9.jpg"
+    ]
+  },
+  "terraceCount": 2,
+  "pool": true,
+  "seaDistance": 900
+},
+{
+  "id": "6-09-007",
+  "objectCode": "6-09-007",
+  "publicCode": "6-09-007",
+  "slug": "6-09-007",
+  "category": "resale",
+  "status": "draft",
+  "title": "Odnowiony dom z widokiem na jezioro i góry – Orihuela Costa",
+  "price": "440 000 €",
+  "priceValue": 440000,
+  "filterLocation": "orihuela-costa",
+  "image": "/pl/resale/images/6-09-007/1.jpg",
+  "images": [
+    "/pl/resale/images/6-09-007/1.jpg",
+    "/pl/resale/images/6-09-007/2.jpg",
+    "/pl/resale/images/6-09-007/3.jpg",
+    "/pl/resale/images/6-09-007/4.jpg",
+    "/pl/resale/images/6-09-007/5.jpg",
+    "/pl/resale/images/6-09-007/6.jpg",
+    "/pl/resale/images/6-09-007/7.jpg",
+    "/pl/resale/images/6-09-007/8.jpg",
+    "/pl/resale/images/6-09-007/9.jpg"
+  ],
+  "desc": "207 m², cztery sypialnie, trzy łazienki, prywatna działka i osobna strefa gościnna na dolnym poziomie.",
+  "translations": {
+    "pl": {
+      "title": "Odnowiony dom z widokiem na jezioro i góry – Orihuela Costa",
+      "pageDescription": "207 m², cztery sypialnie, trzy łazienki, prywatna działka i osobna strefa gościnna na dolnym poziomie. Zamknięta urbanizacja 11 domów, basen w pobliżu, panele słoneczne. Gaje oliwne, trasa rowerowa i sklepy niedaleko.",
+      "desc": "207 m², cztery sypialnie, trzy łazienki, prywatna działka i osobna strefa gościnna na dolnym poziomie.",
+      "shortIntro": "207 m², cztery sypialnie, trzy łazienki, prywatna działka i osobna strefa gościnna na dolnym poziomie.",
+      "seoTitle": "Odnowiony dom z widokiem na jezioro i góry – Orihuela Costa | Costa Blanca Invest",
+      "seoDescription": "207 m², cztery sypialnie, trzy łazienki, prywatna działka i osobna strefa gościnna na dolnym poziomie. Zamknięta urbanizacja 11 domów, basen w pobliżu,…",
+      "metaDescription": "207 m², cztery sypialnie, trzy łazienki, prywatna działka i osobna strefa gościnna na dolnym poziomie. Zamknięta urbanizacja 11 domów, basen w pobliżu,…",
+      "h1": "Odnowiony dom z widokiem na jezioro i góry – Orihuela Costa",
+      "keywords": [
+        "Odnowiony dom z widokiem na jezioro i góry – Orihuela Costa",
+        "Orihuela Costa"
+      ]
+    },
+    "es": {
+      "title": "Casa reformada con vistas al lago y las montañas – Orihuela Costa",
+      "pageDescription": "207 m², cuatro dormitorios, tres baños, parcela privada y zona independiente para invitados en planta inferior. Urbanización cerrada de 11 casas, piscina cercana y paneles solares. Olivares, carril bici y comercios próximos.",
+      "desc": "207 m², cuatro dormitorios, tres baños, parcela privada y zona independiente para invitados en planta inferior.",
+      "shortIntro": "207 m², cuatro dormitorios, tres baños, parcela privada y zona independiente para invitados en planta inferior.",
+      "seoTitle": "Casa reformada con vistas al lago y las montañas – Orihuela Costa | Costa Blanca Invest",
+      "seoDescription": "207 m², cuatro dormitorios, tres baños, parcela privada y zona independiente para invitados en planta inferior. Urbanización cerrada de 11 casas,…",
+      "metaDescription": "207 m², cuatro dormitorios, tres baños, parcela privada y zona independiente para invitados en planta inferior. Urbanización cerrada de 11 casas,…",
+      "h1": "Casa reformada con vistas al lago y las montañas – Orihuela Costa",
+      "keywords": [
+        "Casa reformada con vistas al lago y las montañas – Orihuela Costa",
+        "Orihuela Costa"
+      ]
+    },
+    "en": {
+      "title": "Renovated home overlooking the lake and mountains – Orihuela Costa",
+      "pageDescription": "207 m², four bedrooms, three bathrooms, private plot and separate guest area downstairs. Gated community of 11 homes, nearby pool and solar panels. Olive groves, cycle route and shops nearby.",
+      "desc": "207 m², four bedrooms, three bathrooms, private plot and separate guest area downstairs.",
+      "shortIntro": "207 m², four bedrooms, three bathrooms, private plot and separate guest area downstairs.",
+      "seoTitle": "Renovated home overlooking the lake and mountains – Orihuela Costa | Costa Blanca Invest",
+      "seoDescription": "207 m², four bedrooms, three bathrooms, private plot and separate guest area downstairs. Gated community of 11 homes, nearby pool and solar panels.…",
+      "metaDescription": "207 m², four bedrooms, three bathrooms, private plot and separate guest area downstairs. Gated community of 11 homes, nearby pool and solar panels.…",
+      "h1": "Renovated home overlooking the lake and mountains – Orihuela Costa",
+      "keywords": [
+        "Renovated home overlooking the lake and mountains – Orihuela Costa",
+        "Orihuela Costa"
+      ]
+    },
+    "ru": {
+      "title": "Дом после ремонта с видом на озеро и горы – Orihuela Costa",
+      "pageDescription": "207 м², четыре спальни, три санузла, частный участок и отдельная гостевая зона на нижнем этаже. Закрытая урбанизация из 11 домов, бассейн рядом, солнечные панели. Поблизости оливковые рощи, велотрасса и магазины.",
+      "desc": "207 м², четыре спальни, три санузла, частный участок и отдельная гостевая зона на нижнем этаже.",
+      "shortIntro": "207 м², четыре спальни, три санузла, частный участок и отдельная гостевая зона на нижнем этаже.",
+      "seoTitle": "Дом после ремонта с видом на озеро и горы – Orihuela Costa | Costa Blanca Invest",
+      "seoDescription": "207 м², четыре спальни, три санузла, частный участок и отдельная гостевая зона на нижнем этаже. Закрытая урбанизация из 11 домов, бассейн рядом,…",
+      "metaDescription": "207 м², четыре спальни, три санузла, частный участок и отдельная гостевая зона на нижнем этаже. Закрытая урбанизация из 11 домов, бассейн рядом,…",
+      "h1": "Дом после ремонта с видом на озеро и горы – Orihuela Costa",
+      "keywords": [
+        "Дом после ремонта с видом на озеро и горы – Orihuela Costa",
+        "Orihuela Costa"
+      ]
+    },
+    "uk": {
+      "title": "Будинок після ремонту з видом на озеро й гори – Orihuela Costa",
+      "pageDescription": "207 м², чотири спальні, три санвузли, приватна ділянка й окрема гостьова зона на нижньому поверсі. Закрита урбанізація з 11 будинків, басейн поруч, сонячні панелі. Поблизу оливкові гаї, веломаршрут і магазини.",
+      "desc": "207 м², чотири спальні, три санвузли, приватна ділянка й окрема гостьова зона на нижньому поверсі.",
+      "shortIntro": "207 м², чотири спальні, три санвузли, приватна ділянка й окрема гостьова зона на нижньому поверсі.",
+      "seoTitle": "Будинок після ремонту з видом на озеро й гори – Orihuela Costa | Costa Blanca Invest",
+      "seoDescription": "207 м², чотири спальні, три санвузли, приватна ділянка й окрема гостьова зона на нижньому поверсі. Закрита урбанізація з 11 будинків, басейн поруч,…",
+      "metaDescription": "207 м², чотири спальні, три санвузли, приватна ділянка й окрема гостьова зона на нижньому поверсі. Закрита урбанізація з 11 будинків, басейн поруч,…",
+      "h1": "Будинок після ремонту з видом на озеро й гори – Orihuela Costa",
+      "keywords": [
+        "Будинок після ремонту з видом на озеро й гори – Orihuela Costa",
+        "Orihuela Costa"
+      ]
+    }
+  },
+  "location": {
+    "city": "Orihuela Costa",
+    "country": "Spain",
+    "district": null
+  },
+  "pricing": {
+    "price": 440000,
+    "currency": "EUR"
+  },
+  "specs": {
+    "builtArea": 207,
+    "bedrooms": 4,
+    "bathrooms": 3,
+    "pool": true
+  },
+  "dataQuality": {
+    "availabilityVerified": false,
+    "photoRightsVerified": true
+  },
+  "canonicalSlug": "6-09-007",
+  "shareSlug": "6-09-007",
+  "publishedAt": "2026-09-17T14:08:02",
+  "addedAt": "2026-12-16",
+  "updatedAt": "2026-12-16",
+  "market": "resale",
+  "propertyType": "house",
+  "city": "Orihuela Costa",
+  "district": null,
+  "builtArea": 207,
+  "bedrooms": 4,
+  "bathrooms": 3,
+  "previousPrice": null,
+  "priceReduction": null,
+  "priceReductionPercent": null,
+  "href": "/pl/property/?category=resale&slug=6-09-007",
+  "shortIntro": "207 m², cztery sypialnie, trzy łazienki, prywatna działka i osobna strefa gościnna na dolnym poziomie.",
+  "seoTitle": "Odnowiony dom z widokiem na jezioro i góry – Orihuela Costa | Costa Blanca Invest",
+  "seoDescription": "207 m², cztery sypialnie, trzy łazienki, prywatna działka i osobna strefa gościnna na dolnym poziomie. Zamknięta urbanizacja 11 domów, basen w pobliżu,…",
+  "seoDescriptionMultilang": {
+    "pl": "207 m², cztery sypialnie, trzy łazienki, prywatna działka i osobna strefa gościnna na dolnym poziomie. Zamknięta urbanizacja 11 domów, basen w pobliżu,…",
+    "es": "207 m², cuatro dormitorios, tres baños, parcela privada y zona independiente para invitados en planta inferior. Urbanización cerrada de 11 casas,…",
+    "en": "207 m², four bedrooms, three bathrooms, private plot and separate guest area downstairs. Gated community of 11 homes, nearby pool and solar panels.…",
+    "ru": "207 м², четыре спальни, три санузла, частный участок и отдельная гостевая зона на нижнем этаже. Закрытая урбанизация из 11 домов, бассейн рядом,…",
+    "uk": "207 м², чотири спальні, три санвузли, приватна ділянка й окрема гостьова зона на нижньому поверсі. Закрита урбанізація з 11 будинків, басейн поруч,…"
+  },
+  "shortIntroMultilang": {
+    "pl": "207 m², cztery sypialnie, trzy łazienki, prywatna działka i osobna strefa gościnna na dolnym poziomie.",
+    "es": "207 m², cuatro dormitorios, tres baños, parcela privada y zona independiente para invitados en planta inferior.",
+    "en": "207 m², four bedrooms, three bathrooms, private plot and separate guest area downstairs.",
+    "ru": "207 м², четыре спальни, три санузла, частный участок и отдельная гостевая зона на нижнем этаже.",
+    "uk": "207 м², чотири спальні, три санвузли, приватна ділянка й окрема гостьова зона на нижньому поверсі."
+  },
+  "keywords": [
+    "Odnowiony dom z widokiem na jezioro i góry – Orihuela Costa",
+    "Orihuela Costa"
+  ],
+  "media": {
+    "mainImage": "/pl/resale/images/6-09-007/1.jpg",
+    "images": [
+      "/pl/resale/images/6-09-007/1.jpg",
+      "/pl/resale/images/6-09-007/2.jpg",
+      "/pl/resale/images/6-09-007/3.jpg",
+      "/pl/resale/images/6-09-007/4.jpg",
+      "/pl/resale/images/6-09-007/5.jpg",
+      "/pl/resale/images/6-09-007/6.jpg",
+      "/pl/resale/images/6-09-007/7.jpg",
+      "/pl/resale/images/6-09-007/8.jpg",
+      "/pl/resale/images/6-09-007/9.jpg"
+    ]
+  },
+  "pool": true
+},
+{
+  "id": "6-09-008",
+  "objectCode": "6-09-008",
+  "publicCode": "6-09-008",
+  "slug": "6-09-008",
+  "category": "resale",
+  "status": "draft",
+  "title": "Apartament z parkingiem 50 m od morza – Torrevieja",
+  "price": "150 000 €",
+  "priceValue": 150000,
+  "filterLocation": "torrevieja",
+  "image": "/pl/resale/images/6-09-008/1.jpg",
+  "images": [
+    "/pl/resale/images/6-09-008/1.jpg",
+    "/pl/resale/images/6-09-008/2.jpg",
+    "/pl/resale/images/6-09-008/3.jpg"
+  ],
+  "desc": "70 m² przy Calle La Sal, dwie sypialnie, dwie łazienki, salon z kuchnią, okna na dwie strony.",
+  "translations": {
+    "pl": {
+      "title": "Apartament z parkingiem 50 m od morza – Torrevieja",
+      "pageDescription": "70 m² przy Calle La Sal, dwie sypialnie, dwie łazienki, salon z kuchnią, okna na dwie strony. Pierwsze piętro, winda, budynek z 1997 r. Parking w cenie. 150 m do promenady Playa del Cura.",
+      "desc": "70 m² przy Calle La Sal, dwie sypialnie, dwie łazienki, salon z kuchnią, okna na dwie strony.",
+      "shortIntro": "70 m² przy Calle La Sal, dwie sypialnie, dwie łazienki, salon z kuchnią, okna na dwie strony.",
+      "seoTitle": "Apartament z parkingiem 50 m od morza – Torrevieja | Costa Blanca Invest",
+      "seoDescription": "70 m² przy Calle La Sal, dwie sypialnie, dwie łazienki, salon z kuchnią, okna na dwie strony. Pierwsze piętro, winda, budynek z 1997 r. Parking w…",
+      "metaDescription": "70 m² przy Calle La Sal, dwie sypialnie, dwie łazienki, salon z kuchnią, okna na dwie strony. Pierwsze piętro, winda, budynek z 1997 r. Parking w…",
+      "h1": "Apartament z parkingiem 50 m od morza – Torrevieja",
+      "keywords": [
+        "Apartament z parkingiem 50 m od morza – Torrevieja",
+        "Torrevieja",
+        "Playa del Cura"
+      ]
+    },
+    "es": {
+      "title": "Apartamento con garaje a 50 m del mar – Torrevieja",
+      "pageDescription": "70 m² en Calle La Sal, dos dormitorios, dos baños, salón con cocina y ventanas a dos orientaciones. Primera planta con ascensor, edificio de 1997. Plaza de aparcamiento incluida. Paseo de Playa del Cura a 150 m.",
+      "desc": "70 m² en Calle La Sal, dos dormitorios, dos baños, salón con cocina y ventanas a dos orientaciones.",
+      "shortIntro": "70 m² en Calle La Sal, dos dormitorios, dos baños, salón con cocina y ventanas a dos orientaciones.",
+      "seoTitle": "Apartamento con garaje a 50 m del mar – Torrevieja | Costa Blanca Invest",
+      "seoDescription": "70 m² en Calle La Sal, dos dormitorios, dos baños, salón con cocina y ventanas a dos orientaciones. Primera planta con ascensor, edificio de 1997.…",
+      "metaDescription": "70 m² en Calle La Sal, dos dormitorios, dos baños, salón con cocina y ventanas a dos orientaciones. Primera planta con ascensor, edificio de 1997.…",
+      "h1": "Apartamento con garaje a 50 m del mar – Torrevieja",
+      "keywords": [
+        "Apartamento con garaje a 50 m del mar – Torrevieja",
+        "Torrevieja",
+        "Playa del Cura"
+      ]
+    },
+    "en": {
+      "title": "Apartment with parking 50 m from the sea – Torrevieja",
+      "pageDescription": "70 m² on Calle La Sal, two bedrooms, two bathrooms, living room with kitchen and dual-aspect windows. First floor with lift, building from 1997. Parking included. Playa del Cura promenade 150 m away.",
+      "desc": "70 m² on Calle La Sal, two bedrooms, two bathrooms, living room with kitchen and dual-aspect windows.",
+      "shortIntro": "70 m² on Calle La Sal, two bedrooms, two bathrooms, living room with kitchen and dual-aspect windows.",
+      "seoTitle": "Apartment with parking 50 m from the sea – Torrevieja | Costa Blanca Invest",
+      "seoDescription": "70 m² on Calle La Sal, two bedrooms, two bathrooms, living room with kitchen and dual-aspect windows. First floor with lift, building from 1997.…",
+      "metaDescription": "70 m² on Calle La Sal, two bedrooms, two bathrooms, living room with kitchen and dual-aspect windows. First floor with lift, building from 1997.…",
+      "h1": "Apartment with parking 50 m from the sea – Torrevieja",
+      "keywords": [
+        "Apartment with parking 50 m from the sea – Torrevieja",
+        "Torrevieja",
+        "Playa del Cura"
+      ]
+    },
+    "ru": {
+      "title": "Квартира с парковкой в 50 м от моря – Torrevieja",
+      "pageDescription": "70 м² на Calle La Sal, две спальни, два санузла, гостиная с кухней, окна на две стороны. Первый этаж над землёй, лифт, дом 1997 года. Парковка включена. До набережной Playa del Cura 150 м.",
+      "desc": "70 м² на Calle La Sal, две спальни, два санузла, гостиная с кухней, окна на две стороны.",
+      "shortIntro": "70 м² на Calle La Sal, две спальни, два санузла, гостиная с кухней, окна на две стороны.",
+      "seoTitle": "Квартира с парковкой в 50 м от моря – Torrevieja | Costa Blanca Invest",
+      "seoDescription": "70 м² на Calle La Sal, две спальни, два санузла, гостиная с кухней, окна на две стороны. Первый этаж над землёй, лифт, дом 1997 года. Парковка…",
+      "metaDescription": "70 м² на Calle La Sal, две спальни, два санузла, гостиная с кухней, окна на две стороны. Первый этаж над землёй, лифт, дом 1997 года. Парковка…",
+      "h1": "Квартира с парковкой в 50 м от моря – Torrevieja",
+      "keywords": [
+        "Квартира с парковкой в 50 м от моря – Torrevieja",
+        "Torrevieja",
+        "Playa del Cura"
+      ]
+    },
+    "uk": {
+      "title": "Квартира з паркуванням за 50 м від моря – Torrevieja",
+      "pageDescription": "70 м² на Calle La Sal, дві спальні, два санвузли, вітальня з кухнею, вікна на дві сторони. Перший поверх над землею, ліфт, будинок 1997 року. Паркування включено. До набережної Playa del Cura 150 м.",
+      "desc": "70 м² на Calle La Sal, дві спальні, два санвузли, вітальня з кухнею, вікна на дві сторони.",
+      "shortIntro": "70 м² на Calle La Sal, дві спальні, два санвузли, вітальня з кухнею, вікна на дві сторони.",
+      "seoTitle": "Квартира з паркуванням за 50 м від моря – Torrevieja | Costa Blanca Invest",
+      "seoDescription": "70 м² на Calle La Sal, дві спальні, два санвузли, вітальня з кухнею, вікна на дві сторони. Перший поверх над землею, ліфт, будинок 1997 року.…",
+      "metaDescription": "70 м² на Calle La Sal, дві спальні, два санвузли, вітальня з кухнею, вікна на дві сторони. Перший поверх над землею, ліфт, будинок 1997 року.…",
+      "h1": "Квартира з паркуванням за 50 м від моря – Torrevieja",
+      "keywords": [
+        "Квартира з паркуванням за 50 м від моря – Torrevieja",
+        "Torrevieja",
+        "Playa del Cura"
+      ]
+    }
+  },
+  "location": {
+    "city": "Torrevieja",
+    "country": "Spain",
+    "district": "Playa del Cura"
+  },
+  "pricing": {
+    "price": 150000,
+    "currency": "EUR"
+  },
+  "specs": {
+    "builtArea": 70,
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "floor": 1,
+    "lift": true,
+    "parking": true,
+    "seaDistance": 50,
+    "yearBuilt": 1997
+  },
+  "dataQuality": {
+    "availabilityVerified": false,
+    "photoRightsVerified": true
+  },
+  "canonicalSlug": "6-09-008",
+  "shareSlug": "6-09-008",
+  "publishedAt": "2026-09-23T16:31:33",
+  "addedAt": "2026-12-16",
+  "updatedAt": "2026-12-16",
+  "market": "resale",
+  "propertyType": "apartment",
+  "city": "Torrevieja",
+  "district": "Playa del Cura",
+  "builtArea": 70,
+  "bedrooms": 2,
+  "bathrooms": 2,
+  "previousPrice": null,
+  "priceReduction": null,
+  "priceReductionPercent": null,
+  "href": "/pl/property/?category=resale&slug=6-09-008",
+  "shortIntro": "70 m² przy Calle La Sal, dwie sypialnie, dwie łazienki, salon z kuchnią, okna na dwie strony.",
+  "seoTitle": "Apartament z parkingiem 50 m od morza – Torrevieja | Costa Blanca Invest",
+  "seoDescription": "70 m² przy Calle La Sal, dwie sypialnie, dwie łazienki, salon z kuchnią, okna na dwie strony. Pierwsze piętro, winda, budynek z 1997 r. Parking w…",
+  "seoDescriptionMultilang": {
+    "pl": "70 m² przy Calle La Sal, dwie sypialnie, dwie łazienki, salon z kuchnią, okna na dwie strony. Pierwsze piętro, winda, budynek z 1997 r. Parking w…",
+    "es": "70 m² en Calle La Sal, dos dormitorios, dos baños, salón con cocina y ventanas a dos orientaciones. Primera planta con ascensor, edificio de 1997.…",
+    "en": "70 m² on Calle La Sal, two bedrooms, two bathrooms, living room with kitchen and dual-aspect windows. First floor with lift, building from 1997.…",
+    "ru": "70 м² на Calle La Sal, две спальни, два санузла, гостиная с кухней, окна на две стороны. Первый этаж над землёй, лифт, дом 1997 года. Парковка…",
+    "uk": "70 м² на Calle La Sal, дві спальні, два санвузли, вітальня з кухнею, вікна на дві сторони. Перший поверх над землею, ліфт, будинок 1997 року.…"
+  },
+  "shortIntroMultilang": {
+    "pl": "70 m² przy Calle La Sal, dwie sypialnie, dwie łazienki, salon z kuchnią, okna na dwie strony.",
+    "es": "70 m² en Calle La Sal, dos dormitorios, dos baños, salón con cocina y ventanas a dos orientaciones.",
+    "en": "70 m² on Calle La Sal, two bedrooms, two bathrooms, living room with kitchen and dual-aspect windows.",
+    "ru": "70 м² на Calle La Sal, две спальни, два санузла, гостиная с кухней, окна на две стороны.",
+    "uk": "70 м² на Calle La Sal, дві спальні, два санвузли, вітальня з кухнею, вікна на дві сторони."
+  },
+  "keywords": [
+    "Apartament z parkingiem 50 m od morza – Torrevieja",
+    "Torrevieja",
+    "Playa del Cura"
+  ],
+  "media": {
+    "mainImage": "/pl/resale/images/6-09-008/1.jpg",
+    "images": [
+      "/pl/resale/images/6-09-008/1.jpg",
+      "/pl/resale/images/6-09-008/2.jpg",
+      "/pl/resale/images/6-09-008/3.jpg"
+    ]
+  },
+  "floor": 1,
+  "lift": true,
+  "parking": true,
+  "seaDistance": 50,
+  "yearBuilt": 1997
+},
+{
+  "id": "6-09-009",
+  "objectCode": "6-09-009",
+  "publicCode": "6-09-009",
+  "slug": "6-09-009",
+  "category": "resale",
+  "status": "draft",
+  "title": "Nowoczesny bungalow 250 m od Las Higuericas – Pilar de la Horadada",
+  "price": "260 000 €",
+  "priceValue": 260000,
+  "filterLocation": "pilar-de-la-horadada",
+  "image": "/pl/resale/images/6-09-009/1.jpg",
+  "images": [
+    "/pl/resale/images/6-09-009/1.jpg",
+    "/pl/resale/images/6-09-009/2.jpg",
+    "/pl/resale/images/6-09-009/3.jpg",
+    "/pl/resale/images/6-09-009/4.jpg",
+    "/pl/resale/images/6-09-009/5.jpg",
+    "/pl/resale/images/6-09-009/6.jpg",
+    "/pl/resale/images/6-09-009/7.jpg",
+    "/pl/resale/images/6-09-009/8.jpg",
+    "/pl/resale/images/6-09-009/9.jpg",
+    "/pl/resale/images/6-09-009/10.jpg"
+  ],
+  "desc": "Parterowy bungalow z 2019 r., 65,44 m², dwie sypialnie i dwie łazienki, salon z kuchnią.",
+  "translations": {
+    "pl": {
+      "title": "Nowoczesny bungalow 250 m od Las Higuericas – Pilar de la Horadada",
+      "pageDescription": "Parterowy bungalow z 2019 r., 65,44 m², dwie sypialnie i dwie łazienki, salon z kuchnią. Taras około 26 m² i prywatne patio około 12 m². Zamknięty kompleks z dwoma basenami i placem zabaw.",
+      "desc": "Parterowy bungalow z 2019 r., 65,44 m², dwie sypialnie i dwie łazienki, salon z kuchnią.",
+      "shortIntro": "Parterowy bungalow z 2019 r., 65,44 m², dwie sypialnie i dwie łazienki, salon z kuchnią.",
+      "seoTitle": "Nowoczesny bungalow 250 m od Las Higuericas – Pilar de la Horadada | Costa Blanca Invest",
+      "seoDescription": "Parterowy bungalow z 2019 r., 65,44 m², dwie sypialnie i dwie łazienki, salon z kuchnią. Taras około 26 m² i prywatne patio około 12 m². Zamknięty…",
+      "metaDescription": "Parterowy bungalow z 2019 r., 65,44 m², dwie sypialnie i dwie łazienki, salon z kuchnią. Taras około 26 m² i prywatne patio około 12 m². Zamknięty…",
+      "h1": "Nowoczesny bungalow 250 m od Las Higuericas – Pilar de la Horadada",
+      "keywords": [
+        "Nowoczesny bungalow 250 m od Las Higuericas – Pilar de la Horadada",
+        "Pilar de la Horadada",
+        "Las Higuericas"
+      ]
+    },
+    "es": {
+      "title": "Bungalow moderno a 250 m de Las Higuericas – Pilar de la Horadada",
+      "pageDescription": "Bungalow en planta baja de 2019, 65,44 m², dos dormitorios y dos baños, salón con cocina. Terraza de unos 26 m² y patio privado de unos 12 m². Complejo cerrado con dos piscinas y zona infantil.",
+      "desc": "Bungalow en planta baja de 2019, 65,44 m², dos dormitorios y dos baños, salón con cocina.",
+      "shortIntro": "Bungalow en planta baja de 2019, 65,44 m², dos dormitorios y dos baños, salón con cocina.",
+      "seoTitle": "Bungalow moderno a 250 m de Las Higuericas – Pilar de la Horadada | Costa Blanca Invest",
+      "seoDescription": "Bungalow en planta baja de 2019, 65,44 m², dos dormitorios y dos baños, salón con cocina. Terraza de unos 26 m² y patio privado de unos 12 m². Complejo…",
+      "metaDescription": "Bungalow en planta baja de 2019, 65,44 m², dos dormitorios y dos baños, salón con cocina. Terraza de unos 26 m² y patio privado de unos 12 m². Complejo…",
+      "h1": "Bungalow moderno a 250 m de Las Higuericas – Pilar de la Horadada",
+      "keywords": [
+        "Bungalow moderno a 250 m de Las Higuericas – Pilar de la Horadada",
+        "Pilar de la Horadada",
+        "Las Higuericas"
+      ]
+    },
+    "en": {
+      "title": "Modern bungalow 250 m from Las Higuericas – Pilar de la Horadada",
+      "pageDescription": "Ground-floor bungalow built in 2019, 65.44 m², two bedrooms and two bathrooms, living room with kitchen. Approx. 26 m² front terrace and 12 m² private rear patio. Gated complex with two pools and playground.",
+      "desc": "Ground-floor bungalow built in 2019, 65.44 m², two bedrooms and two bathrooms, living room with kitchen.",
+      "shortIntro": "Ground-floor bungalow built in 2019, 65.44 m², two bedrooms and two bathrooms, living room with kitchen.",
+      "seoTitle": "Modern bungalow 250 m from Las Higuericas – Pilar de la Horadada | Costa Blanca Invest",
+      "seoDescription": "Ground-floor bungalow built in 2019, 65.44 m², two bedrooms and two bathrooms, living room with kitchen. Approx. 26 m² front terrace and 12 m² private…",
+      "metaDescription": "Ground-floor bungalow built in 2019, 65.44 m², two bedrooms and two bathrooms, living room with kitchen. Approx. 26 m² front terrace and 12 m² private…",
+      "h1": "Modern bungalow 250 m from Las Higuericas – Pilar de la Horadada",
+      "keywords": [
+        "Modern bungalow 250 m from Las Higuericas – Pilar de la Horadada",
+        "Pilar de la Horadada",
+        "Las Higuericas"
+      ]
+    },
+    "ru": {
+      "title": "Современное бунгало в 250 м от Las Higuericas – Pilar de la Horadada",
+      "pageDescription": "Бунгало на нижнем этаже 2019 года, 65,44 м², две спальни и два санузла, гостиная с кухней. Передняя терраса около 26 м², частное заднее патио около 12 м². Закрытый комплекс с двумя бассейнами и детской площадкой.",
+      "desc": "Бунгало на нижнем этаже 2019 года, 65,44 м², две спальни и два санузла, гостиная с кухней.",
+      "shortIntro": "Бунгало на нижнем этаже 2019 года, 65,44 м², две спальни и два санузла, гостиная с кухней.",
+      "seoTitle": "Современное бунгало в 250 м от Las Higuericas – Pilar de la Horadada | Costa Blanca Invest",
+      "seoDescription": "Бунгало на нижнем этаже 2019 года, 65,44 м², две спальни и два санузла, гостиная с кухней. Передняя терраса около 26 м², частное заднее патио около 12…",
+      "metaDescription": "Бунгало на нижнем этаже 2019 года, 65,44 м², две спальни и два санузла, гостиная с кухней. Передняя терраса около 26 м², частное заднее патио около 12…",
+      "h1": "Современное бунгало в 250 м от Las Higuericas – Pilar de la Horadada",
+      "keywords": [
+        "Современное бунгало в 250 м от Las Higuericas – Pilar de la Horadada",
+        "Pilar de la Horadada",
+        "Las Higuericas"
+      ]
+    },
+    "uk": {
+      "title": "Сучасне бунгало за 250 м від Las Higuericas – Pilar de la Horadada",
+      "pageDescription": "Бунгало на нижньому поверсі 2019 року, 65,44 м², дві спальні й два санвузли, вітальня з кухнею. Передня тераса близько 26 м², приватне заднє патіо близько 12 м². Закритий комплекс із двома басейнами та дитячим майданчиком.",
+      "desc": "Бунгало на нижньому поверсі 2019 року, 65,44 м², дві спальні й два санвузли, вітальня з кухнею.",
+      "shortIntro": "Бунгало на нижньому поверсі 2019 року, 65,44 м², дві спальні й два санвузли, вітальня з кухнею.",
+      "seoTitle": "Сучасне бунгало за 250 м від Las Higuericas – Pilar de la Horadada | Costa Blanca Invest",
+      "seoDescription": "Бунгало на нижньому поверсі 2019 року, 65,44 м², дві спальні й два санвузли, вітальня з кухнею. Передня тераса близько 26 м², приватне заднє патіо…",
+      "metaDescription": "Бунгало на нижньому поверсі 2019 року, 65,44 м², дві спальні й два санвузли, вітальня з кухнею. Передня тераса близько 26 м², приватне заднє патіо…",
+      "h1": "Сучасне бунгало за 250 м від Las Higuericas – Pilar de la Horadada",
+      "keywords": [
+        "Сучасне бунгало за 250 м від Las Higuericas – Pilar de la Horadada",
+        "Pilar de la Horadada",
+        "Las Higuericas"
+      ]
+    }
+  },
+  "location": {
+    "city": "Pilar de la Horadada",
+    "country": "Spain",
+    "district": "Las Higuericas"
+  },
+  "pricing": {
+    "price": 260000,
+    "currency": "EUR"
+  },
+  "specs": {
+    "builtArea": 65.44,
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "floor": 0,
+    "yearBuilt": 2019,
+    "pool": true,
+    "seaDistance": 250
+  },
+  "dataQuality": {
+    "availabilityVerified": false,
+    "photoRightsVerified": true
+  },
+  "canonicalSlug": "6-09-009",
+  "shareSlug": "6-09-009",
+  "publishedAt": "2026-09-30T19:56:58",
+  "addedAt": "2026-12-16",
+  "updatedAt": "2026-12-16",
+  "market": "resale",
+  "propertyType": "bungalow",
+  "city": "Pilar de la Horadada",
+  "district": "Las Higuericas",
+  "builtArea": 65.44,
+  "bedrooms": 2,
+  "bathrooms": 2,
+  "previousPrice": null,
+  "priceReduction": null,
+  "priceReductionPercent": null,
+  "href": "/pl/property/?category=resale&slug=6-09-009",
+  "shortIntro": "Parterowy bungalow z 2019 r., 65,44 m², dwie sypialnie i dwie łazienki, salon z kuchnią.",
+  "seoTitle": "Nowoczesny bungalow 250 m od Las Higuericas – Pilar de la Horadada | Costa Blanca Invest",
+  "seoDescription": "Parterowy bungalow z 2019 r., 65,44 m², dwie sypialnie i dwie łazienki, salon z kuchnią. Taras około 26 m² i prywatne patio około 12 m². Zamknięty…",
+  "seoDescriptionMultilang": {
+    "pl": "Parterowy bungalow z 2019 r., 65,44 m², dwie sypialnie i dwie łazienki, salon z kuchnią. Taras około 26 m² i prywatne patio około 12 m². Zamknięty…",
+    "es": "Bungalow en planta baja de 2019, 65,44 m², dos dormitorios y dos baños, salón con cocina. Terraza de unos 26 m² y patio privado de unos 12 m². Complejo…",
+    "en": "Ground-floor bungalow built in 2019, 65.44 m², two bedrooms and two bathrooms, living room with kitchen. Approx. 26 m² front terrace and 12 m² private…",
+    "ru": "Бунгало на нижнем этаже 2019 года, 65,44 м², две спальни и два санузла, гостиная с кухней. Передняя терраса около 26 м², частное заднее патио около 12…",
+    "uk": "Бунгало на нижньому поверсі 2019 року, 65,44 м², дві спальні й два санвузли, вітальня з кухнею. Передня тераса близько 26 м², приватне заднє патіо…"
+  },
+  "shortIntroMultilang": {
+    "pl": "Parterowy bungalow z 2019 r., 65,44 m², dwie sypialnie i dwie łazienki, salon z kuchnią.",
+    "es": "Bungalow en planta baja de 2019, 65,44 m², dos dormitorios y dos baños, salón con cocina.",
+    "en": "Ground-floor bungalow built in 2019, 65.44 m², two bedrooms and two bathrooms, living room with kitchen.",
+    "ru": "Бунгало на нижнем этаже 2019 года, 65,44 м², две спальни и два санузла, гостиная с кухней.",
+    "uk": "Бунгало на нижньому поверсі 2019 року, 65,44 м², дві спальні й два санвузли, вітальня з кухнею."
+  },
+  "keywords": [
+    "Nowoczesny bungalow 250 m od Las Higuericas – Pilar de la Horadada",
+    "Pilar de la Horadada",
+    "Las Higuericas"
+  ],
+  "media": {
+    "mainImage": "/pl/resale/images/6-09-009/1.jpg",
+    "images": [
+      "/pl/resale/images/6-09-009/1.jpg",
+      "/pl/resale/images/6-09-009/2.jpg",
+      "/pl/resale/images/6-09-009/3.jpg",
+      "/pl/resale/images/6-09-009/4.jpg",
+      "/pl/resale/images/6-09-009/5.jpg",
+      "/pl/resale/images/6-09-009/6.jpg",
+      "/pl/resale/images/6-09-009/7.jpg",
+      "/pl/resale/images/6-09-009/8.jpg",
+      "/pl/resale/images/6-09-009/9.jpg",
+      "/pl/resale/images/6-09-009/10.jpg"
+    ]
+  },
+  "floor": 0,
+  "yearBuilt": 2019,
+  "pool": true,
+  "seaDistance": 250
+},
+
+{
+  "id": "6-10-001",
+  "objectCode": "6-10-001",
+  "publicCode": "6-10-001",
+  "slug": "6-10-001",
+  "category": "resale",
+  "status": "draft",
+  "title": "Przestronne mieszkanie do remontu blisko portu – Torrevieja",
+  "price": "109 999 €",
+  "priceValue": 109999,
+  "filterLocation": "torrevieja",
+  "image": "/pl/resale/images/6-10-001/1.jpg",
+  "images": [
+    "/pl/resale/images/6-10-001/1.jpg",
+    "/pl/resale/images/6-10-001/2.jpg",
+    "/pl/resale/images/6-10-001/3.jpg",
+    "/pl/resale/images/6-10-001/4.jpg",
+    "/pl/resale/images/6-10-001/5.jpg",
+    "/pl/resale/images/6-10-001/6.jpg",
+    "/pl/resale/images/6-10-001/7.jpg",
+    "/pl/resale/images/6-10-001/8.jpg",
+    "/pl/resale/images/6-10-001/9.jpg"
+  ],
+  "desc": "114 m², trzy sypialnie, dwie łazienki i balkon 14 m² wzdłuż mieszkania.",
+  "translations": {
+    "pl": {
+      "title": "Przestronne mieszkanie do remontu blisko portu – Torrevieja",
+      "pageDescription": "114 m², trzy sypialnie, dwie łazienki i balkon 14 m² wzdłuż mieszkania. Wszystkie pokoje z oknami na zewnątrz. Trzecie piętro bez windy, 1 km od portu, blisko centrum handlowego.",
+      "desc": "114 m², trzy sypialnie, dwie łazienki i balkon 14 m² wzdłuż mieszkania.",
+      "shortIntro": "114 m², trzy sypialnie, dwie łazienki i balkon 14 m² wzdłuż mieszkania.",
+      "seoTitle": "Przestronne mieszkanie do remontu blisko portu – Torrevieja | Costa Blanca Invest",
+      "seoDescription": "114 m², trzy sypialnie, dwie łazienki i balkon 14 m² wzdłuż mieszkania. Wszystkie pokoje z oknami na zewnątrz. Trzecie piętro bez windy, 1 km od portu,…",
+      "metaDescription": "114 m², trzy sypialnie, dwie łazienki i balkon 14 m² wzdłuż mieszkania. Wszystkie pokoje z oknami na zewnątrz. Trzecie piętro bez windy, 1 km od portu,…",
+      "h1": "Przestronne mieszkanie do remontu blisko portu – Torrevieja",
+      "keywords": [
+        "Przestronne mieszkanie do remontu blisko portu – Torrevieja",
+        "Torrevieja"
+      ]
+    },
+    "es": {
+      "title": "Amplio piso para reformar cerca del puerto – Torrevieja",
+      "pageDescription": "114 m², tres dormitorios, dos baños y balcón de 14 m² a lo largo de la vivienda. Todas las habitaciones exteriores. Tercera planta sin ascensor, a 1 km del puerto y cerca de centro comercial.",
+      "desc": "114 m², tres dormitorios, dos baños y balcón de 14 m² a lo largo de la vivienda.",
+      "shortIntro": "114 m², tres dormitorios, dos baños y balcón de 14 m² a lo largo de la vivienda.",
+      "seoTitle": "Amplio piso para reformar cerca del puerto – Torrevieja | Costa Blanca Invest",
+      "seoDescription": "114 m², tres dormitorios, dos baños y balcón de 14 m² a lo largo de la vivienda. Todas las habitaciones exteriores. Tercera planta sin ascensor, a 1 km…",
+      "metaDescription": "114 m², tres dormitorios, dos baños y balcón de 14 m² a lo largo de la vivienda. Todas las habitaciones exteriores. Tercera planta sin ascensor, a 1 km…",
+      "h1": "Amplio piso para reformar cerca del puerto – Torrevieja",
+      "keywords": [
+        "Amplio piso para reformar cerca del puerto – Torrevieja",
+        "Torrevieja"
+      ]
+    },
+    "en": {
+      "title": "Spacious renovation opportunity near the port – Torrevieja",
+      "pageDescription": "114 m², three bedrooms, two bathrooms and a 14 m² balcony along the apartment. All rooms face outside. Third floor without lift, 1 km from the port and near a shopping centre.",
+      "desc": "114 m², three bedrooms, two bathrooms and a 14 m² balcony along the apartment.",
+      "shortIntro": "114 m², three bedrooms, two bathrooms and a 14 m² balcony along the apartment.",
+      "seoTitle": "Spacious renovation opportunity near the port – Torrevieja | Costa Blanca Invest",
+      "seoDescription": "114 m², three bedrooms, two bathrooms and a 14 m² balcony along the apartment. All rooms face outside. Third floor without lift, 1 km from the port and…",
+      "metaDescription": "114 m², three bedrooms, two bathrooms and a 14 m² balcony along the apartment. All rooms face outside. Third floor without lift, 1 km from the port and…",
+      "h1": "Spacious renovation opportunity near the port – Torrevieja",
+      "keywords": [
+        "Spacious renovation opportunity near the port – Torrevieja",
+        "Torrevieja"
+      ]
+    },
+    "ru": {
+      "title": "Просторная квартира под ремонт рядом с портом – Torrevieja",
+      "pageDescription": "114 м², три спальни, два санузла и балкон 14 м² вдоль квартиры. Все комнаты с окнами наружу. Третий этаж без лифта, 1 км от порта, рядом торговый центр.",
+      "desc": "114 м², три спальни, два санузла и балкон 14 м² вдоль квартиры.",
+      "shortIntro": "114 м², три спальни, два санузла и балкон 14 м² вдоль квартиры.",
+      "seoTitle": "Просторная квартира под ремонт рядом с портом – Torrevieja | Costa Blanca Invest",
+      "seoDescription": "114 м², три спальни, два санузла и балкон 14 м² вдоль квартиры. Все комнаты с окнами наружу. Третий этаж без лифта, 1 км от порта, рядом торговый центр.",
+      "metaDescription": "114 м², три спальни, два санузла и балкон 14 м² вдоль квартиры. Все комнаты с окнами наружу. Третий этаж без лифта, 1 км от порта, рядом торговый центр.",
+      "h1": "Просторная квартира под ремонт рядом с портом – Torrevieja",
+      "keywords": [
+        "Просторная квартира под ремонт рядом с портом – Torrevieja",
+        "Torrevieja"
+      ]
+    },
+    "uk": {
+      "title": "Простора квартира під ремонт біля порту – Torrevieja",
+      "pageDescription": "114 м², три спальні, два санвузли й балкон 14 м² уздовж квартири. Усі кімнати з вікнами назовні. Третій поверх без ліфта, 1 км від порту, поруч торговий центр.",
+      "desc": "114 м², три спальні, два санвузли й балкон 14 м² уздовж квартири.",
+      "shortIntro": "114 м², три спальні, два санвузли й балкон 14 м² уздовж квартири.",
+      "seoTitle": "Простора квартира під ремонт біля порту – Torrevieja | Costa Blanca Invest",
+      "seoDescription": "114 м², три спальні, два санвузли й балкон 14 м² уздовж квартири. Усі кімнати з вікнами назовні. Третій поверх без ліфта, 1 км від порту, поруч…",
+      "metaDescription": "114 м², три спальні, два санвузли й балкон 14 м² уздовж квартири. Усі кімнати з вікнами назовні. Третій поверх без ліфта, 1 км від порту, поруч…",
+      "h1": "Простора квартира під ремонт біля порту – Torrevieja",
+      "keywords": [
+        "Простора квартира під ремонт біля порту – Torrevieja",
+        "Torrevieja"
+      ]
+    }
+  },
+  "location": {
+    "city": "Torrevieja",
+    "country": "Spain",
+    "district": null
+  },
+  "pricing": {
+    "price": 109999,
+    "currency": "EUR"
+  },
+  "specs": {
+    "builtArea": 114,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "floor": 3,
+    "lift": false,
+    "balconyArea": 14
+  },
+  "dataQuality": {
+    "availabilityVerified": false,
+    "photoRightsVerified": true
+  },
+  "canonicalSlug": "6-10-001",
+  "shareSlug": "6-10-001",
+  "publishedAt": "2026-10-01T11:24:22",
+  "addedAt": "2026-12-16",
+  "updatedAt": "2026-12-16",
+  "market": "resale",
+  "propertyType": "apartment",
+  "city": "Torrevieja",
+  "district": null,
+  "builtArea": 114,
+  "bedrooms": 3,
+  "bathrooms": 2,
+  "previousPrice": null,
+  "priceReduction": null,
+  "priceReductionPercent": null,
+  "href": "/pl/property/?category=resale&slug=6-10-001",
+  "shortIntro": "114 m², trzy sypialnie, dwie łazienki i balkon 14 m² wzdłuż mieszkania.",
+  "seoTitle": "Przestronne mieszkanie do remontu blisko portu – Torrevieja | Costa Blanca Invest",
+  "seoDescription": "114 m², trzy sypialnie, dwie łazienki i balkon 14 m² wzdłuż mieszkania. Wszystkie pokoje z oknami na zewnątrz. Trzecie piętro bez windy, 1 km od portu,…",
+  "seoDescriptionMultilang": {
+    "pl": "114 m², trzy sypialnie, dwie łazienki i balkon 14 m² wzdłuż mieszkania. Wszystkie pokoje z oknami na zewnątrz. Trzecie piętro bez windy, 1 km od portu,…",
+    "es": "114 m², tres dormitorios, dos baños y balcón de 14 m² a lo largo de la vivienda. Todas las habitaciones exteriores. Tercera planta sin ascensor, a 1 km…",
+    "en": "114 m², three bedrooms, two bathrooms and a 14 m² balcony along the apartment. All rooms face outside. Third floor without lift, 1 km from the port and…",
+    "ru": "114 м², три спальни, два санузла и балкон 14 м² вдоль квартиры. Все комнаты с окнами наружу. Третий этаж без лифта, 1 км от порта, рядом торговый центр.",
+    "uk": "114 м², три спальні, два санвузли й балкон 14 м² уздовж квартири. Усі кімнати з вікнами назовні. Третій поверх без ліфта, 1 км від порту, поруч…"
+  },
+  "shortIntroMultilang": {
+    "pl": "114 m², trzy sypialnie, dwie łazienki i balkon 14 m² wzdłuż mieszkania.",
+    "es": "114 m², tres dormitorios, dos baños y balcón de 14 m² a lo largo de la vivienda.",
+    "en": "114 m², three bedrooms, two bathrooms and a 14 m² balcony along the apartment.",
+    "ru": "114 м², три спальни, два санузла и балкон 14 м² вдоль квартиры.",
+    "uk": "114 м², три спальні, два санвузли й балкон 14 м² уздовж квартири."
+  },
+  "keywords": [
+    "Przestronne mieszkanie do remontu blisko portu – Torrevieja",
+    "Torrevieja"
+  ],
+  "media": {
+    "mainImage": "/pl/resale/images/6-10-001/1.jpg",
+    "images": [
+      "/pl/resale/images/6-10-001/1.jpg",
+      "/pl/resale/images/6-10-001/2.jpg",
+      "/pl/resale/images/6-10-001/3.jpg",
+      "/pl/resale/images/6-10-001/4.jpg",
+      "/pl/resale/images/6-10-001/5.jpg",
+      "/pl/resale/images/6-10-001/6.jpg",
+      "/pl/resale/images/6-10-001/7.jpg",
+      "/pl/resale/images/6-10-001/8.jpg",
+      "/pl/resale/images/6-10-001/9.jpg"
+    ]
+  },
+  "floor": 3,
+  "lift": false,
+  "balconyArea": 14
+},
+{
+  "id": "6-10-002",
+  "objectCode": "6-10-002",
+  "publicCode": "6-10-002",
+  "slug": "6-10-002",
+  "category": "resale",
+  "status": "draft",
+  "title": "Apartament z panoramicznym widokiem na pole golfowe – Alicante",
+  "price": "420 000 €",
+  "priceValue": 420000,
+  "filterLocation": "alicante",
+  "image": "/pl/resale/images/6-10-002/1.jpg",
+  "images": [
+    "/pl/resale/images/6-10-002/1.jpg",
+    "/pl/resale/images/6-10-002/2.jpg",
+    "/pl/resale/images/6-10-002/3.jpg",
+    "/pl/resale/images/6-10-002/4.jpg",
+    "/pl/resale/images/6-10-002/5.jpg",
+    "/pl/resale/images/6-10-002/6.jpg",
+    "/pl/resale/images/6-10-002/7.jpg",
+    "/pl/resale/images/6-10-002/8.jpg",
+    "/pl/resale/images/6-10-002/9.jpg",
+    "/pl/resale/images/6-10-002/10.jpg"
+  ],
+  "desc": "94 m², 78 m² użytkowych, trzy sypialnie, dwie łazienki i taras około 15 m².",
+  "translations": {
+    "pl": {
+      "title": "Apartament z panoramicznym widokiem na pole golfowe – Alicante",
+      "pageDescription": "94 m², 78 m² użytkowych, trzy sypialnie, dwie łazienki i taras około 15 m². Designerskie wnętrze, klimatyzacja i ogrzewanie. Zamknięta urbanizacja z portierem, basenem, kortem tenisowym, siłownią i ogrodem.",
+      "desc": "94 m², 78 m² użytkowych, trzy sypialnie, dwie łazienki i taras około 15 m².",
+      "shortIntro": "94 m², 78 m² użytkowych, trzy sypialnie, dwie łazienki i taras około 15 m².",
+      "seoTitle": "Apartament z panoramicznym widokiem na pole golfowe – Alicante | Costa Blanca Invest",
+      "seoDescription": "94 m², 78 m² użytkowych, trzy sypialnie, dwie łazienki i taras około 15 m². Designerskie wnętrze, klimatyzacja i ogrzewanie. Zamknięta urbanizacja z…",
+      "metaDescription": "94 m², 78 m² użytkowych, trzy sypialnie, dwie łazienki i taras około 15 m². Designerskie wnętrze, klimatyzacja i ogrzewanie. Zamknięta urbanizacja z…",
+      "h1": "Apartament z panoramicznym widokiem na pole golfowe – Alicante",
+      "keywords": [
+        "Apartament z panoramicznym widokiem na pole golfowe – Alicante",
+        "Alicante"
+      ]
+    },
+    "es": {
+      "title": "Apartamento de diseño con vistas al golf – Alicante",
+      "pageDescription": "94 m² construidos, 78 m² útiles, tres dormitorios, dos baños y terraza de unos 15 m². Reforma de diseño, climatización y calefacción. Urbanización cerrada con conserje, piscina, pista de tenis, gimnasio y jardín.",
+      "desc": "94 m² construidos, 78 m² útiles, tres dormitorios, dos baños y terraza de unos 15 m².",
+      "shortIntro": "94 m² construidos, 78 m² útiles, tres dormitorios, dos baños y terraza de unos 15 m².",
+      "seoTitle": "Apartamento de diseño con vistas al golf – Alicante | Costa Blanca Invest",
+      "seoDescription": "94 m² construidos, 78 m² útiles, tres dormitorios, dos baños y terraza de unos 15 m². Reforma de diseño, climatización y calefacción. Urbanización…",
+      "metaDescription": "94 m² construidos, 78 m² útiles, tres dormitorios, dos baños y terraza de unos 15 m². Reforma de diseño, climatización y calefacción. Urbanización…",
+      "h1": "Apartamento de diseño con vistas al golf – Alicante",
+      "keywords": [
+        "Apartamento de diseño con vistas al golf – Alicante",
+        "Alicante"
+      ]
+    },
+    "en": {
+      "title": "Designer apartment with panoramic golf views – Alicante",
+      "pageDescription": "94 m² total, 78 m² usable, three bedrooms, two bathrooms and approx. 15 m² terrace. Designer renovation, air conditioning and heating. Gated community with concierge, pool, tennis court, gym and garden.",
+      "desc": "94 m² total, 78 m² usable, three bedrooms, two bathrooms and approx.",
+      "shortIntro": "94 m² total, 78 m² usable, three bedrooms, two bathrooms and approx.",
+      "seoTitle": "Designer apartment with panoramic golf views – Alicante | Costa Blanca Invest",
+      "seoDescription": "94 m² total, 78 m² usable, three bedrooms, two bathrooms and approx. 15 m² terrace. Designer renovation, air conditioning and heating. Gated community…",
+      "metaDescription": "94 m² total, 78 m² usable, three bedrooms, two bathrooms and approx. 15 m² terrace. Designer renovation, air conditioning and heating. Gated community…",
+      "h1": "Designer apartment with panoramic golf views – Alicante",
+      "keywords": [
+        "Designer apartment with panoramic golf views – Alicante",
+        "Alicante"
+      ]
+    },
+    "ru": {
+      "title": "Дизайнерская квартира с панорамным видом на гольф – Alicante",
+      "pageDescription": "94 м² общей и 78 м² полезной площади, три спальни, два санузла, терраса около 15 м². Дизайнерский ремонт, кондиционер и отопление. Закрытая урбанизация с консьержем, бассейном, теннисным кортом, спортзалом и садом.",
+      "desc": "94 м² общей и 78 м² полезной площади, три спальни, два санузла, терраса около 15 м².",
+      "shortIntro": "94 м² общей и 78 м² полезной площади, три спальни, два санузла, терраса около 15 м².",
+      "seoTitle": "Дизайнерская квартира с панорамным видом на гольф – Alicante | Costa Blanca Invest",
+      "seoDescription": "94 м² общей и 78 м² полезной площади, три спальни, два санузла, терраса около 15 м². Дизайнерский ремонт, кондиционер и отопление. Закрытая урбанизация…",
+      "metaDescription": "94 м² общей и 78 м² полезной площади, три спальни, два санузла, терраса около 15 м². Дизайнерский ремонт, кондиционер и отопление. Закрытая урбанизация…",
+      "h1": "Дизайнерская квартира с панорамным видом на гольф – Alicante",
+      "keywords": [
+        "Дизайнерская квартира с панорамным видом на гольф – Alicante",
+        "Alicante"
+      ]
+    },
+    "uk": {
+      "title": "Дизайнерська квартира з панорамним видом на гольф – Alicante",
+      "pageDescription": "94 м² загальної та 78 м² корисної площі, три спальні, два санвузли, тераса близько 15 м². Дизайнерський ремонт, кондиціонер і опалення. Закрита урбанізація з консьєржем, басейном, тенісним кортом, спортзалом і садом.",
+      "desc": "94 м² загальної та 78 м² корисної площі, три спальні, два санвузли, тераса близько 15 м².",
+      "shortIntro": "94 м² загальної та 78 м² корисної площі, три спальні, два санвузли, тераса близько 15 м².",
+      "seoTitle": "Дизайнерська квартира з панорамним видом на гольф – Alicante | Costa Blanca Invest",
+      "seoDescription": "94 м² загальної та 78 м² корисної площі, три спальні, два санвузли, тераса близько 15 м². Дизайнерський ремонт, кондиціонер і опалення. Закрита…",
+      "metaDescription": "94 м² загальної та 78 м² корисної площі, три спальні, два санвузли, тераса близько 15 м². Дизайнерський ремонт, кондиціонер і опалення. Закрита…",
+      "h1": "Дизайнерська квартира з панорамним видом на гольф – Alicante",
+      "keywords": [
+        "Дизайнерська квартира з панорамним видом на гольф – Alicante",
+        "Alicante"
+      ]
+    }
+  },
+  "location": {
+    "city": "Alicante",
+    "country": "Spain",
+    "district": null
+  },
+  "pricing": {
+    "price": 420000,
+    "currency": "EUR"
+  },
+  "specs": {
+    "builtArea": 94,
+    "usableArea": 78,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "terraceArea": 15,
+    "pool": true,
+    "lift": true,
+    "airConditioning": true
+  },
+  "dataQuality": {
+    "availabilityVerified": false,
+    "photoRightsVerified": true
+  },
+  "canonicalSlug": "6-10-002",
+  "shareSlug": "6-10-002",
+  "publishedAt": "2026-10-03T11:59:36",
+  "addedAt": "2026-12-16",
+  "updatedAt": "2026-12-16",
+  "market": "resale",
+  "propertyType": "apartment",
+  "city": "Alicante",
+  "district": null,
+  "builtArea": 94,
+  "bedrooms": 3,
+  "bathrooms": 2,
+  "previousPrice": null,
+  "priceReduction": null,
+  "priceReductionPercent": null,
+  "href": "/pl/property/?category=resale&slug=6-10-002",
+  "shortIntro": "94 m², 78 m² użytkowych, trzy sypialnie, dwie łazienki i taras około 15 m².",
+  "seoTitle": "Apartament z panoramicznym widokiem na pole golfowe – Alicante | Costa Blanca Invest",
+  "seoDescription": "94 m², 78 m² użytkowych, trzy sypialnie, dwie łazienki i taras około 15 m². Designerskie wnętrze, klimatyzacja i ogrzewanie. Zamknięta urbanizacja z…",
+  "seoDescriptionMultilang": {
+    "pl": "94 m², 78 m² użytkowych, trzy sypialnie, dwie łazienki i taras około 15 m². Designerskie wnętrze, klimatyzacja i ogrzewanie. Zamknięta urbanizacja z…",
+    "es": "94 m² construidos, 78 m² útiles, tres dormitorios, dos baños y terraza de unos 15 m². Reforma de diseño, climatización y calefacción. Urbanización…",
+    "en": "94 m² total, 78 m² usable, three bedrooms, two bathrooms and approx. 15 m² terrace. Designer renovation, air conditioning and heating. Gated community…",
+    "ru": "94 м² общей и 78 м² полезной площади, три спальни, два санузла, терраса около 15 м². Дизайнерский ремонт, кондиционер и отопление. Закрытая урбанизация…",
+    "uk": "94 м² загальної та 78 м² корисної площі, три спальні, два санвузли, тераса близько 15 м². Дизайнерський ремонт, кондиціонер і опалення. Закрита…"
+  },
+  "shortIntroMultilang": {
+    "pl": "94 m², 78 m² użytkowych, trzy sypialnie, dwie łazienki i taras około 15 m².",
+    "es": "94 m² construidos, 78 m² útiles, tres dormitorios, dos baños y terraza de unos 15 m².",
+    "en": "94 m² total, 78 m² usable, three bedrooms, two bathrooms and approx.",
+    "ru": "94 м² общей и 78 м² полезной площади, три спальни, два санузла, терраса около 15 м².",
+    "uk": "94 м² загальної та 78 м² корисної площі, три спальні, два санвузли, тераса близько 15 м²."
+  },
+  "keywords": [
+    "Apartament z panoramicznym widokiem na pole golfowe – Alicante",
+    "Alicante"
+  ],
+  "media": {
+    "mainImage": "/pl/resale/images/6-10-002/1.jpg",
+    "images": [
+      "/pl/resale/images/6-10-002/1.jpg",
+      "/pl/resale/images/6-10-002/2.jpg",
+      "/pl/resale/images/6-10-002/3.jpg",
+      "/pl/resale/images/6-10-002/4.jpg",
+      "/pl/resale/images/6-10-002/5.jpg",
+      "/pl/resale/images/6-10-002/6.jpg",
+      "/pl/resale/images/6-10-002/7.jpg",
+      "/pl/resale/images/6-10-002/8.jpg",
+      "/pl/resale/images/6-10-002/9.jpg",
+      "/pl/resale/images/6-10-002/10.jpg"
+    ]
+  },
+  "usableArea": 78,
+  "terraceArea": 15,
+  "pool": true,
+  "lift": true,
+  "airConditioning": true
+},
+{
+  "id": "6-10-003",
+  "objectCode": "6-10-003",
+  "publicCode": "6-10-003",
+  "slug": "6-10-003",
+  "category": "resale",
+  "status": "draft",
+  "title": "Narożny dom szeregowy z basenem w Playa Flamenca – Orihuela Costa",
+  "price": "234 999 €",
+  "priceValue": 234999,
+  "filterLocation": "orihuela-costa",
+  "image": "/pl/resale/images/6-10-003/1.jpg",
+  "images": [
+    "/pl/resale/images/6-10-003/1.jpg",
+    "/pl/resale/images/6-10-003/2.jpg",
+    "/pl/resale/images/6-10-003/3.jpg",
+    "/pl/resale/images/6-10-003/4.jpg",
+    "/pl/resale/images/6-10-003/5.jpg",
+    "/pl/resale/images/6-10-003/6.jpg",
+    "/pl/resale/images/6-10-003/7.jpg",
+    "/pl/resale/images/6-10-003/8.jpg",
+    "/pl/resale/images/6-10-003/9.jpg"
+  ],
+  "desc": "100 m², dwie sypialnie, dwie łazienki, trzy balkony, dwa schowki i oddzielna kuchnia.",
+  "translations": {
+    "pl": {
+      "title": "Narożny dom szeregowy z basenem w Playa Flamenca – Orihuela Costa",
+      "pageDescription": "100 m², dwie sypialnie, dwie łazienki, trzy balkony, dwa schowki i oddzielna kuchnia. Prywatny wjazd, wspólny basen, budynek z 2000 r. Zenia Boulevard 900 m, plaże około 2 km, w pobliżu szkoły i sport.",
+      "desc": "100 m², dwie sypialnie, dwie łazienki, trzy balkony, dwa schowki i oddzielna kuchnia.",
+      "shortIntro": "100 m², dwie sypialnie, dwie łazienki, trzy balkony, dwa schowki i oddzielna kuchnia.",
+      "seoTitle": "Narożny dom szeregowy z basenem w Playa Flamenca – Orihuela Costa | Costa Blanca Invest",
+      "seoDescription": "100 m², dwie sypialnie, dwie łazienki, trzy balkony, dwa schowki i oddzielna kuchnia. Prywatny wjazd, wspólny basen, budynek z 2000 r. Zenia Boulevard…",
+      "metaDescription": "100 m², dwie sypialnie, dwie łazienki, trzy balkony, dwa schowki i oddzielna kuchnia. Prywatny wjazd, wspólny basen, budynek z 2000 r. Zenia Boulevard…",
+      "h1": "Narożny dom szeregowy z basenem w Playa Flamenca – Orihuela Costa",
+      "keywords": [
+        "Narożny dom szeregowy z basenem w Playa Flamenca – Orihuela Costa",
+        "Orihuela Costa",
+        "Playa Flamenca"
+      ]
+    },
+    "es": {
+      "title": "Adosado de esquina con piscina en Playa Flamenca – Orihuela Costa",
+      "pageDescription": "100 m², dos dormitorios, dos baños, tres balcones, dos trasteros y cocina independiente. Entrada privada, piscina comunitaria, año 2000. Zenia Boulevard a 900 m, playas a unos 2 km, colegios y deporte cerca.",
+      "desc": "100 m², dos dormitorios, dos baños, tres balcones, dos trasteros y cocina independiente.",
+      "shortIntro": "100 m², dos dormitorios, dos baños, tres balcones, dos trasteros y cocina independiente.",
+      "seoTitle": "Adosado de esquina con piscina en Playa Flamenca – Orihuela Costa | Costa Blanca Invest",
+      "seoDescription": "100 m², dos dormitorios, dos baños, tres balcones, dos trasteros y cocina independiente. Entrada privada, piscina comunitaria, año 2000. Zenia…",
+      "metaDescription": "100 m², dos dormitorios, dos baños, tres balcones, dos trasteros y cocina independiente. Entrada privada, piscina comunitaria, año 2000. Zenia…",
+      "h1": "Adosado de esquina con piscina en Playa Flamenca – Orihuela Costa",
+      "keywords": [
+        "Adosado de esquina con piscina en Playa Flamenca – Orihuela Costa",
+        "Orihuela Costa",
+        "Playa Flamenca"
+      ]
+    },
+    "en": {
+      "title": "Corner townhouse with pool in Playa Flamenca – Orihuela Costa",
+      "pageDescription": "100 m², two bedrooms, two bathrooms, three balconies, two storage rooms and separate kitchen. Private driveway, communal pool, built in 2000. Zenia Boulevard 900 m, beaches approx. 2 km, schools and sports nearby.",
+      "desc": "100 m², two bedrooms, two bathrooms, three balconies, two storage rooms and separate kitchen.",
+      "shortIntro": "100 m², two bedrooms, two bathrooms, three balconies, two storage rooms and separate kitchen.",
+      "seoTitle": "Corner townhouse with pool in Playa Flamenca – Orihuela Costa | Costa Blanca Invest",
+      "seoDescription": "100 m², two bedrooms, two bathrooms, three balconies, two storage rooms and separate kitchen. Private driveway, communal pool, built in 2000. Zenia…",
+      "metaDescription": "100 m², two bedrooms, two bathrooms, three balconies, two storage rooms and separate kitchen. Private driveway, communal pool, built in 2000. Zenia…",
+      "h1": "Corner townhouse with pool in Playa Flamenca – Orihuela Costa",
+      "keywords": [
+        "Corner townhouse with pool in Playa Flamenca – Orihuela Costa",
+        "Orihuela Costa",
+        "Playa Flamenca"
+      ]
+    },
+    "ru": {
+      "title": "Угловой таунхаус с бассейном в Playa Flamenca – Orihuela Costa",
+      "pageDescription": "100 м², две спальни, два санузла, три балкона, две кладовые и отдельная кухня. Частный въезд, общий бассейн, дом 2000 года. Zenia Boulevard в 900 м, пляжи примерно в 2 км, рядом школы и спорт.",
+      "desc": "100 м², две спальни, два санузла, три балкона, две кладовые и отдельная кухня.",
+      "shortIntro": "100 м², две спальни, два санузла, три балкона, две кладовые и отдельная кухня.",
+      "seoTitle": "Угловой таунхаус с бассейном в Playa Flamenca – Orihuela Costa | Costa Blanca Invest",
+      "seoDescription": "100 м², две спальни, два санузла, три балкона, две кладовые и отдельная кухня. Частный въезд, общий бассейн, дом 2000 года. Zenia Boulevard в 900 м,…",
+      "metaDescription": "100 м², две спальни, два санузла, три балкона, две кладовые и отдельная кухня. Частный въезд, общий бассейн, дом 2000 года. Zenia Boulevard в 900 м,…",
+      "h1": "Угловой таунхаус с бассейном в Playa Flamenca – Orihuela Costa",
+      "keywords": [
+        "Угловой таунхаус с бассейном в Playa Flamenca – Orihuela Costa",
+        "Orihuela Costa",
+        "Playa Flamenca"
+      ]
+    },
+    "uk": {
+      "title": "Кутовий таунхаус із басейном у Playa Flamenca – Orihuela Costa",
+      "pageDescription": "100 м², дві спальні, два санвузли, три балкони, дві комори й окрема кухня. Приватний в’їзд, спільний басейн, будинок 2000 року. Zenia Boulevard за 900 м, пляжі приблизно за 2 км, поруч школи та спорт.",
+      "desc": "100 м², дві спальні, два санвузли, три балкони, дві комори й окрема кухня.",
+      "shortIntro": "100 м², дві спальні, два санвузли, три балкони, дві комори й окрема кухня.",
+      "seoTitle": "Кутовий таунхаус із басейном у Playa Flamenca – Orihuela Costa | Costa Blanca Invest",
+      "seoDescription": "100 м², дві спальні, два санвузли, три балкони, дві комори й окрема кухня. Приватний в’їзд, спільний басейн, будинок 2000 року. Zenia Boulevard за 900…",
+      "metaDescription": "100 м², дві спальні, два санвузли, три балкони, дві комори й окрема кухня. Приватний в’їзд, спільний басейн, будинок 2000 року. Zenia Boulevard за 900…",
+      "h1": "Кутовий таунхаус із басейном у Playa Flamenca – Orihuela Costa",
+      "keywords": [
+        "Кутовий таунхаус із басейном у Playa Flamenca – Orihuela Costa",
+        "Orihuela Costa",
+        "Playa Flamenca"
+      ]
+    }
+  },
+  "location": {
+    "city": "Orihuela Costa",
+    "country": "Spain",
+    "district": "Playa Flamenca"
+  },
+  "pricing": {
+    "price": 234999,
+    "currency": "EUR"
+  },
+  "specs": {
+    "builtArea": 100,
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "pool": true,
+    "parking": true,
+    "yearBuilt": 2000,
+    "seaDistance": 2000
+  },
+  "dataQuality": {
+    "availabilityVerified": false,
+    "photoRightsVerified": true
+  },
+  "canonicalSlug": "6-10-003",
+  "shareSlug": "6-10-003",
+  "publishedAt": "2026-10-04T14:56:19",
+  "addedAt": "2026-12-16",
+  "updatedAt": "2026-12-16",
+  "market": "resale",
+  "propertyType": "townhouse",
+  "city": "Orihuela Costa",
+  "district": "Playa Flamenca",
+  "builtArea": 100,
+  "bedrooms": 2,
+  "bathrooms": 2,
+  "previousPrice": null,
+  "priceReduction": null,
+  "priceReductionPercent": null,
+  "href": "/pl/property/?category=resale&slug=6-10-003",
+  "shortIntro": "100 m², dwie sypialnie, dwie łazienki, trzy balkony, dwa schowki i oddzielna kuchnia.",
+  "seoTitle": "Narożny dom szeregowy z basenem w Playa Flamenca – Orihuela Costa | Costa Blanca Invest",
+  "seoDescription": "100 m², dwie sypialnie, dwie łazienki, trzy balkony, dwa schowki i oddzielna kuchnia. Prywatny wjazd, wspólny basen, budynek z 2000 r. Zenia Boulevard…",
+  "seoDescriptionMultilang": {
+    "pl": "100 m², dwie sypialnie, dwie łazienki, trzy balkony, dwa schowki i oddzielna kuchnia. Prywatny wjazd, wspólny basen, budynek z 2000 r. Zenia Boulevard…",
+    "es": "100 m², dos dormitorios, dos baños, tres balcones, dos trasteros y cocina independiente. Entrada privada, piscina comunitaria, año 2000. Zenia…",
+    "en": "100 m², two bedrooms, two bathrooms, three balconies, two storage rooms and separate kitchen. Private driveway, communal pool, built in 2000. Zenia…",
+    "ru": "100 м², две спальни, два санузла, три балкона, две кладовые и отдельная кухня. Частный въезд, общий бассейн, дом 2000 года. Zenia Boulevard в 900 м,…",
+    "uk": "100 м², дві спальні, два санвузли, три балкони, дві комори й окрема кухня. Приватний в’їзд, спільний басейн, будинок 2000 року. Zenia Boulevard за 900…"
+  },
+  "shortIntroMultilang": {
+    "pl": "100 m², dwie sypialnie, dwie łazienki, trzy balkony, dwa schowki i oddzielna kuchnia.",
+    "es": "100 m², dos dormitorios, dos baños, tres balcones, dos trasteros y cocina independiente.",
+    "en": "100 m², two bedrooms, two bathrooms, three balconies, two storage rooms and separate kitchen.",
+    "ru": "100 м², две спальни, два санузла, три балкона, две кладовые и отдельная кухня.",
+    "uk": "100 м², дві спальні, два санвузли, три балкони, дві комори й окрема кухня."
+  },
+  "keywords": [
+    "Narożny dom szeregowy z basenem w Playa Flamenca – Orihuela Costa",
+    "Orihuela Costa",
+    "Playa Flamenca"
+  ],
+  "media": {
+    "mainImage": "/pl/resale/images/6-10-003/1.jpg",
+    "images": [
+      "/pl/resale/images/6-10-003/1.jpg",
+      "/pl/resale/images/6-10-003/2.jpg",
+      "/pl/resale/images/6-10-003/3.jpg",
+      "/pl/resale/images/6-10-003/4.jpg",
+      "/pl/resale/images/6-10-003/5.jpg",
+      "/pl/resale/images/6-10-003/6.jpg",
+      "/pl/resale/images/6-10-003/7.jpg",
+      "/pl/resale/images/6-10-003/8.jpg",
+      "/pl/resale/images/6-10-003/9.jpg"
+    ]
+  },
+  "pool": true,
+  "parking": true,
+  "yearBuilt": 2000,
+  "seaDistance": 2000
+},
+{
+  "id": "6-10-004",
+  "objectCode": "6-10-004",
+  "publicCode": "6-10-004",
+  "slug": "6-10-004",
+  "category": "resale",
+  "status": "draft",
+  "title": "Nowoczesny dupleks z widokiem na słone jeziora – Orihuela Costa",
+  "price": "339 000 €",
+  "priceValue": 339000,
+  "filterLocation": "orihuela-costa",
+  "image": "/pl/resale/images/6-10-004/1.jpg",
+  "images": [
+    "/pl/resale/images/6-10-004/1.jpg",
+    "/pl/resale/images/6-10-004/2.jpg",
+    "/pl/resale/images/6-10-004/3.jpg",
+    "/pl/resale/images/6-10-004/4.jpg",
+    "/pl/resale/images/6-10-004/5.jpg",
+    "/pl/resale/images/6-10-004/6.jpg",
+    "/pl/resale/images/6-10-004/7.jpg",
+    "/pl/resale/images/6-10-004/8.jpg",
+    "/pl/resale/images/6-10-004/9.jpg",
+    "/pl/resale/images/6-10-004/10.jpg"
+  ],
+  "desc": "138 m², tarasy 49 m², trzy sypialnie i trzy łazienki.",
+  "translations": {
+    "pl": {
+      "title": "Nowoczesny dupleks z widokiem na słone jeziora – Orihuela Costa",
+      "pageDescription": "138 m², tarasy 49 m², trzy sypialnie i trzy łazienki. Prywatne miejsce w garażu podziemnym. Gotowy do zamieszkania, meble do uzgodnienia. Supermarket 1 km, golf około 10 km, lotnisko Alicante około 40 minut.",
+      "desc": "138 m², tarasy 49 m², trzy sypialnie i trzy łazienki.",
+      "shortIntro": "138 m², tarasy 49 m², trzy sypialnie i trzy łazienki.",
+      "seoTitle": "Nowoczesny dupleks z widokiem na słone jeziora – Orihuela Costa | Costa Blanca Invest",
+      "seoDescription": "138 m², tarasy 49 m², trzy sypialnie i trzy łazienki. Prywatne miejsce w garażu podziemnym. Gotowy do zamieszkania, meble do uzgodnienia. Supermarket 1…",
+      "metaDescription": "138 m², tarasy 49 m², trzy sypialnie i trzy łazienki. Prywatne miejsce w garażu podziemnym. Gotowy do zamieszkania, meble do uzgodnienia. Supermarket 1…",
+      "h1": "Nowoczesny dupleks z widokiem na słone jeziora – Orihuela Costa",
+      "keywords": [
+        "Nowoczesny dupleks z widokiem na słone jeziora – Orihuela Costa",
+        "Orihuela Costa"
+      ]
+    },
+    "es": {
+      "title": "Dúplex moderno con vistas a las salinas – Orihuela Costa",
+      "pageDescription": "138 m², terrazas de 49 m², tres dormitorios y tres baños. Plaza privada en garaje subterráneo. Listo para vivir, muebles negociables. Supermercado a 1 km, golf a unos 10 km, aeropuerto de Alicante a unos 40 minutos.",
+      "desc": "138 m², terrazas de 49 m², tres dormitorios y tres baños.",
+      "shortIntro": "138 m², terrazas de 49 m², tres dormitorios y tres baños.",
+      "seoTitle": "Dúplex moderno con vistas a las salinas – Orihuela Costa | Costa Blanca Invest",
+      "seoDescription": "138 m², terrazas de 49 m², tres dormitorios y tres baños. Plaza privada en garaje subterráneo. Listo para vivir, muebles negociables. Supermercado a 1…",
+      "metaDescription": "138 m², terrazas de 49 m², tres dormitorios y tres baños. Plaza privada en garaje subterráneo. Listo para vivir, muebles negociables. Supermercado a 1…",
+      "h1": "Dúplex moderno con vistas a las salinas – Orihuela Costa",
+      "keywords": [
+        "Dúplex moderno con vistas a las salinas – Orihuela Costa",
+        "Orihuela Costa"
+      ]
+    },
+    "en": {
+      "title": "Modern duplex overlooking the salt lakes – Orihuela Costa",
+      "pageDescription": "138 m², 49 m² of terraces, three bedrooms and three bathrooms. Private underground parking. Ready to move in, furniture negotiable. Supermarket 1 km, golf approx. 10 km, Alicante airport approx. 40 minutes.",
+      "desc": "138 m², 49 m² of terraces, three bedrooms and three bathrooms.",
+      "shortIntro": "138 m², 49 m² of terraces, three bedrooms and three bathrooms.",
+      "seoTitle": "Modern duplex overlooking the salt lakes – Orihuela Costa | Costa Blanca Invest",
+      "seoDescription": "138 m², 49 m² of terraces, three bedrooms and three bathrooms. Private underground parking. Ready to move in, furniture negotiable. Supermarket 1 km,…",
+      "metaDescription": "138 m², 49 m² of terraces, three bedrooms and three bathrooms. Private underground parking. Ready to move in, furniture negotiable. Supermarket 1 km,…",
+      "h1": "Modern duplex overlooking the salt lakes – Orihuela Costa",
+      "keywords": [
+        "Modern duplex overlooking the salt lakes – Orihuela Costa",
+        "Orihuela Costa"
+      ]
+    },
+    "ru": {
+      "title": "Современный дуплекс с видом на солёные озёра – Orihuela Costa",
+      "pageDescription": "138 м², террасы 49 м², три спальни и три санузла. Частное место в подземном гараже. Готов к проживанию, мебель по договорённости. Супермаркет в 1 км, гольф около 10 км, аэропорт Аликанте около 40 минут.",
+      "desc": "138 м², террасы 49 м², три спальни и три санузла.",
+      "shortIntro": "138 м², террасы 49 м², три спальни и три санузла.",
+      "seoTitle": "Современный дуплекс с видом на солёные озёра – Orihuela Costa | Costa Blanca Invest",
+      "seoDescription": "138 м², террасы 49 м², три спальни и три санузла. Частное место в подземном гараже. Готов к проживанию, мебель по договорённости. Супермаркет в 1 км,…",
+      "metaDescription": "138 м², террасы 49 м², три спальни и три санузла. Частное место в подземном гараже. Готов к проживанию, мебель по договорённости. Супермаркет в 1 км,…",
+      "h1": "Современный дуплекс с видом на солёные озёра – Orihuela Costa",
+      "keywords": [
+        "Современный дуплекс с видом на солёные озёра – Orihuela Costa",
+        "Orihuela Costa"
+      ]
+    },
+    "uk": {
+      "title": "Сучасний дуплекс із видом на солоні озера – Orihuela Costa",
+      "pageDescription": "138 м², тераси 49 м², три спальні й три санвузли. Приватне місце в підземному гаражі. Готовий до проживання, меблі за домовленістю. Супермаркет за 1 км, гольф близько 10 км, аеропорт Аліканте близько 40 хвилин.",
+      "desc": "138 м², тераси 49 м², три спальні й три санвузли.",
+      "shortIntro": "138 м², тераси 49 м², три спальні й три санвузли.",
+      "seoTitle": "Сучасний дуплекс із видом на солоні озера – Orihuela Costa | Costa Blanca Invest",
+      "seoDescription": "138 м², тераси 49 м², три спальні й три санвузли. Приватне місце в підземному гаражі. Готовий до проживання, меблі за домовленістю. Супермаркет за 1…",
+      "metaDescription": "138 м², тераси 49 м², три спальні й три санвузли. Приватне місце в підземному гаражі. Готовий до проживання, меблі за домовленістю. Супермаркет за 1…",
+      "h1": "Сучасний дуплекс із видом на солоні озера – Orihuela Costa",
+      "keywords": [
+        "Сучасний дуплекс із видом на солоні озера – Orihuela Costa",
+        "Orihuela Costa"
+      ]
+    }
+  },
+  "location": {
+    "city": "Orihuela Costa",
+    "country": "Spain",
+    "district": null
+  },
+  "pricing": {
+    "price": 339000,
+    "currency": "EUR"
+  },
+  "specs": {
+    "builtArea": 138,
+    "bedrooms": 3,
+    "bathrooms": 3,
+    "terraceArea": 49,
+    "parking": true
+  },
+  "dataQuality": {
+    "availabilityVerified": false,
+    "photoRightsVerified": true
+  },
+  "canonicalSlug": "6-10-004",
+  "shareSlug": "6-10-004",
+  "publishedAt": "2026-10-05T14:46:18",
+  "addedAt": "2026-12-16",
+  "updatedAt": "2026-12-16",
+  "market": "resale",
+  "propertyType": "duplex",
+  "city": "Orihuela Costa",
+  "district": null,
+  "builtArea": 138,
+  "bedrooms": 3,
+  "bathrooms": 3,
+  "previousPrice": null,
+  "priceReduction": null,
+  "priceReductionPercent": null,
+  "href": "/pl/property/?category=resale&slug=6-10-004",
+  "shortIntro": "138 m², tarasy 49 m², trzy sypialnie i trzy łazienki.",
+  "seoTitle": "Nowoczesny dupleks z widokiem na słone jeziora – Orihuela Costa | Costa Blanca Invest",
+  "seoDescription": "138 m², tarasy 49 m², trzy sypialnie i trzy łazienki. Prywatne miejsce w garażu podziemnym. Gotowy do zamieszkania, meble do uzgodnienia. Supermarket 1…",
+  "seoDescriptionMultilang": {
+    "pl": "138 m², tarasy 49 m², trzy sypialnie i trzy łazienki. Prywatne miejsce w garażu podziemnym. Gotowy do zamieszkania, meble do uzgodnienia. Supermarket 1…",
+    "es": "138 m², terrazas de 49 m², tres dormitorios y tres baños. Plaza privada en garaje subterráneo. Listo para vivir, muebles negociables. Supermercado a 1…",
+    "en": "138 m², 49 m² of terraces, three bedrooms and three bathrooms. Private underground parking. Ready to move in, furniture negotiable. Supermarket 1 km,…",
+    "ru": "138 м², террасы 49 м², три спальни и три санузла. Частное место в подземном гараже. Готов к проживанию, мебель по договорённости. Супермаркет в 1 км,…",
+    "uk": "138 м², тераси 49 м², три спальні й три санвузли. Приватне місце в підземному гаражі. Готовий до проживання, меблі за домовленістю. Супермаркет за 1…"
+  },
+  "shortIntroMultilang": {
+    "pl": "138 m², tarasy 49 m², trzy sypialnie i trzy łazienki.",
+    "es": "138 m², terrazas de 49 m², tres dormitorios y tres baños.",
+    "en": "138 m², 49 m² of terraces, three bedrooms and three bathrooms.",
+    "ru": "138 м², террасы 49 м², три спальни и три санузла.",
+    "uk": "138 м², тераси 49 м², три спальні й три санвузли."
+  },
+  "keywords": [
+    "Nowoczesny dupleks z widokiem na słone jeziora – Orihuela Costa",
+    "Orihuela Costa"
+  ],
+  "media": {
+    "mainImage": "/pl/resale/images/6-10-004/1.jpg",
+    "images": [
+      "/pl/resale/images/6-10-004/1.jpg",
+      "/pl/resale/images/6-10-004/2.jpg",
+      "/pl/resale/images/6-10-004/3.jpg",
+      "/pl/resale/images/6-10-004/4.jpg",
+      "/pl/resale/images/6-10-004/5.jpg",
+      "/pl/resale/images/6-10-004/6.jpg",
+      "/pl/resale/images/6-10-004/7.jpg",
+      "/pl/resale/images/6-10-004/8.jpg",
+      "/pl/resale/images/6-10-004/9.jpg",
+      "/pl/resale/images/6-10-004/10.jpg"
+    ]
+  },
+  "terraceArea": 49,
+  "parking": true
+},
+{
+  "id": "6-10-005",
+  "objectCode": "6-10-005",
+  "publicCode": "6-10-005",
+  "slug": "6-10-005",
+  "category": "resale",
+  "status": "draft",
+  "title": "Apartament w pierwszej linii morza w Punta Prima",
+  "price": "259 700 €",
+  "priceValue": 259700,
+  "filterLocation": "punta-prima",
+  "image": "/pl/resale/images/6-10-005/1.jpg",
+  "images": [
+    "/pl/resale/images/6-10-005/1.jpg",
+    "/pl/resale/images/6-10-005/2.jpg",
+    "/pl/resale/images/6-10-005/3.jpg",
+    "/pl/resale/images/6-10-005/4.jpg",
+    "/pl/resale/images/6-10-005/5.jpg",
+    "/pl/resale/images/6-10-005/6.jpg"
+  ],
+  "desc": "80 m², trzy sypialnie, dwie łazienki, nowoczesne wykończenie i duży taras z bezpośrednim widokiem na morze i basen.",
+  "translations": {
+    "pl": {
+      "title": "Apartament w pierwszej linii morza w Punta Prima",
+      "pageDescription": "80 m², trzy sypialnie, dwie łazienki, nowoczesne wykończenie i duży taras z bezpośrednim widokiem na morze i basen. Okolica restauracji Nautilus. Cena obniżona o 35 000 €.",
+      "desc": "80 m², trzy sypialnie, dwie łazienki, nowoczesne wykończenie i duży taras z bezpośrednim widokiem na morze i basen.",
+      "shortIntro": "80 m², trzy sypialnie, dwie łazienki, nowoczesne wykończenie i duży taras z bezpośrednim widokiem na morze i basen.",
+      "seoTitle": "Apartament w pierwszej linii morza w Punta Prima | Costa Blanca Invest",
+      "seoDescription": "80 m², trzy sypialnie, dwie łazienki, nowoczesne wykończenie i duży taras z bezpośrednim widokiem na morze i basen. Okolica restauracji Nautilus. Cena…",
+      "metaDescription": "80 m², trzy sypialnie, dwie łazienki, nowoczesne wykończenie i duży taras z bezpośrednim widokiem na morze i basen. Okolica restauracji Nautilus. Cena…",
+      "h1": "Apartament w pierwszej linii morza w Punta Prima",
+      "keywords": [
+        "Apartament w pierwszej linii morza w Punta Prima",
+        "Punta Prima"
+      ]
+    },
+    "es": {
+      "title": "Apartamento en primera línea de mar en Punta Prima",
+      "pageDescription": "80 m², tres dormitorios, dos baños, reforma moderna y gran terraza con vistas directas al mar y a la piscina. Zona del restaurante Nautilus. Precio rebajado en 35 000 €.",
+      "desc": "80 m², tres dormitorios, dos baños, reforma moderna y gran terraza con vistas directas al mar y a la piscina.",
+      "shortIntro": "80 m², tres dormitorios, dos baños, reforma moderna y gran terraza con vistas directas al mar y a la piscina.",
+      "seoTitle": "Apartamento en primera línea de mar en Punta Prima | Costa Blanca Invest",
+      "seoDescription": "80 m², tres dormitorios, dos baños, reforma moderna y gran terraza con vistas directas al mar y a la piscina. Zona del restaurante Nautilus. Precio…",
+      "metaDescription": "80 m², tres dormitorios, dos baños, reforma moderna y gran terraza con vistas directas al mar y a la piscina. Zona del restaurante Nautilus. Precio…",
+      "h1": "Apartamento en primera línea de mar en Punta Prima",
+      "keywords": [
+        "Apartamento en primera línea de mar en Punta Prima",
+        "Punta Prima"
+      ]
+    },
+    "en": {
+      "title": "Frontline sea-view apartment in Punta Prima",
+      "pageDescription": "80 m², three bedrooms, two bathrooms, modern renovation and large terrace with direct sea and pool views. Near Nautilus restaurant. Price reduced by €35,000.",
+      "desc": "80 m², three bedrooms, two bathrooms, modern renovation and large terrace with direct sea and pool views.",
+      "shortIntro": "80 m², three bedrooms, two bathrooms, modern renovation and large terrace with direct sea and pool views.",
+      "seoTitle": "Frontline sea-view apartment in Punta Prima | Costa Blanca Invest",
+      "seoDescription": "80 m², three bedrooms, two bathrooms, modern renovation and large terrace with direct sea and pool views. Near Nautilus restaurant. Price reduced by…",
+      "metaDescription": "80 m², three bedrooms, two bathrooms, modern renovation and large terrace with direct sea and pool views. Near Nautilus restaurant. Price reduced by…",
+      "h1": "Frontline sea-view apartment in Punta Prima",
+      "keywords": [
+        "Frontline sea-view apartment in Punta Prima",
+        "Punta Prima"
+      ]
+    },
+    "ru": {
+      "title": "Квартира на первой линии моря в Punta Prima",
+      "pageDescription": "80 м², три спальни, два санузла, современный ремонт и большая терраса с прямым видом на море и бассейн. Район ресторана Nautilus. Цена снижена на 35 000 €.",
+      "desc": "80 м², три спальни, два санузла, современный ремонт и большая терраса с прямым видом на море и бассейн.",
+      "shortIntro": "80 м², три спальни, два санузла, современный ремонт и большая терраса с прямым видом на море и бассейн.",
+      "seoTitle": "Квартира на первой линии моря в Punta Prima | Costa Blanca Invest",
+      "seoDescription": "80 м², три спальни, два санузла, современный ремонт и большая терраса с прямым видом на море и бассейн. Район ресторана Nautilus. Цена снижена на 35 000 €.",
+      "metaDescription": "80 м², три спальни, два санузла, современный ремонт и большая терраса с прямым видом на море и бассейн. Район ресторана Nautilus. Цена снижена на 35 000 €.",
+      "h1": "Квартира на первой линии моря в Punta Prima",
+      "keywords": [
+        "Квартира на первой линии моря в Punta Prima",
+        "Punta Prima"
+      ]
+    },
+    "uk": {
+      "title": "Квартира на першій лінії моря в Punta Prima",
+      "pageDescription": "80 м², три спальні, два санвузли, сучасний ремонт і велика тераса з прямим видом на море та басейн. Район ресторану Nautilus. Ціну знижено на 35 000 €.",
+      "desc": "80 м², три спальні, два санвузли, сучасний ремонт і велика тераса з прямим видом на море та басейн.",
+      "shortIntro": "80 м², три спальні, два санвузли, сучасний ремонт і велика тераса з прямим видом на море та басейн.",
+      "seoTitle": "Квартира на першій лінії моря в Punta Prima | Costa Blanca Invest",
+      "seoDescription": "80 м², три спальні, два санвузли, сучасний ремонт і велика тераса з прямим видом на море та басейн. Район ресторану Nautilus. Ціну знижено на 35 000 €.",
+      "metaDescription": "80 м², три спальні, два санвузли, сучасний ремонт і велика тераса з прямим видом на море та басейн. Район ресторану Nautilus. Ціну знижено на 35 000 €.",
+      "h1": "Квартира на першій лінії моря в Punta Prima",
+      "keywords": [
+        "Квартира на першій лінії моря в Punta Prima",
+        "Punta Prima"
+      ]
+    }
+  },
+  "location": {
+    "city": "Punta Prima",
+    "country": "Spain",
+    "district": null
+  },
+  "pricing": {
+    "price": 259700,
+    "currency": "EUR"
+  },
+  "specs": {
+    "builtArea": 80,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "seaView": true
+  },
+  "dataQuality": {
+    "availabilityVerified": false,
+    "photoRightsVerified": true
+  },
+  "canonicalSlug": "6-10-005",
+  "shareSlug": "6-10-005",
+  "publishedAt": "2026-10-05T16:30:28",
+  "addedAt": "2026-12-16",
+  "updatedAt": "2026-12-16",
+  "market": "resale",
+  "propertyType": "apartment",
+  "city": "Punta Prima",
+  "district": null,
+  "builtArea": 80,
+  "bedrooms": 3,
+  "bathrooms": 2,
+  "previousPrice": 294700,
+  "priceReduction": 35000,
+  "priceReductionPercent": 11.88,
+  "href": "/pl/property/?category=resale&slug=6-10-005",
+  "shortIntro": "80 m², trzy sypialnie, dwie łazienki, nowoczesne wykończenie i duży taras z bezpośrednim widokiem na morze i basen.",
+  "seoTitle": "Apartament w pierwszej linii morza w Punta Prima | Costa Blanca Invest",
+  "seoDescription": "80 m², trzy sypialnie, dwie łazienki, nowoczesne wykończenie i duży taras z bezpośrednim widokiem na morze i basen. Okolica restauracji Nautilus. Cena…",
+  "seoDescriptionMultilang": {
+    "pl": "80 m², trzy sypialnie, dwie łazienki, nowoczesne wykończenie i duży taras z bezpośrednim widokiem na morze i basen. Okolica restauracji Nautilus. Cena…",
+    "es": "80 m², tres dormitorios, dos baños, reforma moderna y gran terraza con vistas directas al mar y a la piscina. Zona del restaurante Nautilus. Precio…",
+    "en": "80 m², three bedrooms, two bathrooms, modern renovation and large terrace with direct sea and pool views. Near Nautilus restaurant. Price reduced by…",
+    "ru": "80 м², три спальни, два санузла, современный ремонт и большая терраса с прямым видом на море и бассейн. Район ресторана Nautilus. Цена снижена на 35 000 €.",
+    "uk": "80 м², три спальні, два санвузли, сучасний ремонт і велика тераса з прямим видом на море та басейн. Район ресторану Nautilus. Ціну знижено на 35 000 €."
+  },
+  "shortIntroMultilang": {
+    "pl": "80 m², trzy sypialnie, dwie łazienki, nowoczesne wykończenie i duży taras z bezpośrednim widokiem na morze i basen.",
+    "es": "80 m², tres dormitorios, dos baños, reforma moderna y gran terraza con vistas directas al mar y a la piscina.",
+    "en": "80 m², three bedrooms, two bathrooms, modern renovation and large terrace with direct sea and pool views.",
+    "ru": "80 м², три спальни, два санузла, современный ремонт и большая терраса с прямым видом на море и бассейн.",
+    "uk": "80 м², три спальні, два санвузли, сучасний ремонт і велика тераса з прямим видом на море та басейн."
+  },
+  "keywords": [
+    "Apartament w pierwszej linii morza w Punta Prima",
+    "Punta Prima"
+  ],
+  "media": {
+    "mainImage": "/pl/resale/images/6-10-005/1.jpg",
+    "images": [
+      "/pl/resale/images/6-10-005/1.jpg",
+      "/pl/resale/images/6-10-005/2.jpg",
+      "/pl/resale/images/6-10-005/3.jpg",
+      "/pl/resale/images/6-10-005/4.jpg",
+      "/pl/resale/images/6-10-005/5.jpg",
+      "/pl/resale/images/6-10-005/6.jpg"
+    ]
+  },
+  "seaView": true
+}
 
 ]
