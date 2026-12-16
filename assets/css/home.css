@@ -44,12 +44,12 @@
 .sticky-contact { display: none; position: fixed; right: 14px; bottom: max(14px,env(safe-area-inset-bottom)); z-index: 1200; }
 .sticky-call { display: none; }
 /* Partner campaign — homepage teaser, not the partner page itself. */
-.partner-preview { display: block; margin-top: 28px; padding: clamp(24px,5vw,48px); border-radius: var(--radius); background: var(--primary-dark); color: #fff; text-align: center; box-shadow: var(--shadow-soft); }
-.partner-preview h2, .partner-preview p { color: #fff; }
-.partner-preview .partner-kicker { color: #ead6ab; font-size: 12px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
-.partner-preview .partner-commission { display: inline-block; margin: 12px auto; padding: 10px 20px; border: 1px solid #ead6ab; border-radius: 10px; color: #f1d49c; font-size: clamp(24px,4vw,40px); font-weight: 900; line-height: 1.2; }
-.partner-preview .partner-cta { display: inline-flex; margin-top: 12px; padding: 12px 22px; border-radius: 999px; background: #ead6ab; color: var(--primary-dark); font-weight: 800; }
-.partner-preview:hover .partner-cta { background: #fff; }
+.partner-preview { display: block; margin-top: 28px; padding: clamp(24px,5vw,48px); border-radius: var(--radius); background: #fff; color: var(--primary-dark); text-align: center; box-shadow: var(--shadow-soft); border: 1px solid var(--line); }
+.partner-preview h2, .partner-preview p { color: var(--primary-dark); }
+.partner-preview .partner-kicker { color: var(--primary-dark); font-size: 12px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+.partner-preview .partner-commission { display: inline-block; margin: 12px auto; padding: 10px 20px; border: 1px solid #ead6ab; border-radius: 10px; color: #80612e; font-size: clamp(24px,4vw,40px); font-weight: 900; line-height: 1.2; }
+.partner-preview .partner-cta { display: inline-flex; margin-top: 12px; padding: 12px 22px; border-radius: 999px; background: var(--primary-dark); color: #fff; font-weight: 800; }
+.partner-preview:hover .partner-cta { background: var(--primary); }
 @media (max-width: 1100px) { .stats-grid, .benefits-grid, .process-grid { grid-template-columns: 1fr; } }
 @media (max-width: 768px) {
   .page { padding: 14px 0 56px; }
