@@ -84,6 +84,7 @@ function priceOf(p) {
 
 function imageOf(p) {
   const candidates = [
+    p.media?.mainImage,
     p.image,
     ...(Array.isArray(p.images) ? p.images : []),
     ...(Array.isArray(p.media?.images) ? p.media.images : [])
@@ -112,7 +113,18 @@ function fontSize(s, max, min) {
   );
 }
 
-async function generateOne(p, category) {
+const languages = {
+ pl: ['pl_PL','GORĄCA OFERTA','GOTOWE DO ZAMIESZKANIA','OSTATNI LOKAL','Cena do uzgodnienia','Cena początkowa','ZOBACZ OFERTĘ','Otwórz ofertę'],
+ es: ['es_ES','OFERTA DESTACADA','LISTO PARA ENTRAR A VIVIR','ÚLTIMA UNIDAD','Precio negociable','Precio anterior','VER OFERTA','Ver propiedad'],
+ en: ['en_GB','HOT OFFER','READY TO MOVE IN','LAST UNIT','Negotiable price','Previous price','VIEW OFFER','View property'],
+ ru: ['ru_RU','ГОРЯЧЕЕ ПРЕДЛОЖЕНИЕ','ГОТОВ К ЗАСЕЛЕНИЮ','ПОСЛЕДНИЙ ОБЪЕКТ','Цена обсуждается','Прежняя цена','СМОТРЕТЬ ОБЪЕКТ','Открыть объект'],
+ uk: ['uk_UA','ГАРЯЧА ПРОПОЗИЦІЯ','ГОТОВИЙ ДО ЗАСЕЛЕННЯ','ОСТАННІЙ ОБ’ЄКТ','Ціна договірна','Попередня ціна','ПЕРЕГЛЯНУТИ ОБ’ЄКТ','Відкрити об’єкт']
+};
+async function generateOne(p, category, lang, buffer) {
+  const t = languages[lang];
+  const tr = p.translations?.[lang] || (lang === 'uk' ? p.translations?.ua : undefined);
+  if (!tr && lang !== 'pl') return;
+  const suffix = lang === 'pl' ? '' : '-' + lang;
   const slug = p.slug;
 
   if (!/^[a-zA-Z0-9_-]+$/.test(slug || '')) {
@@ -124,13 +136,13 @@ async function generateOne(p, category) {
   const imagesDir = path.join(base, 'share-images');
 
   const title =
-    p.translations?.pl?.title ||
+    tr?.title ||
     p.title ||
     'Costa Blanca Invest';
 
-  const price = priceOf(p);
+  const price = tr?.price || priceOf(p);
   const location = locationOf(p);
-  const image = imageOf(p);
+
 
   const hot = p.hotOffer === true;
   const negotiable = p.priceNegotiable === true;
@@ -162,17 +174,17 @@ async function generateOne(p, category) {
       }).format(savings / previousPrice * 100)
     : '';
 
-  const buffer = await downloadImage(image);
+
 
   const ready = p.readyToMove === true;
   const last = p.lastUnit === true;
   const badges = [
-    hot ? 'GORĄCA OFERTA' : '',
-    ready ? 'GOTOWE DO ZAMIESZKANIA' : '',
-    last ? 'OSTATNI LOKAL' : ''
+    hot ? t[1] : '',
+    ready ? t[2] : '',
+    last ? t[3] : ''
   ].filter(Boolean);
 
-  const marketingTitle = p.translations?.pl?.marketingTitle || p.marketingTitle || title;
+  const marketingTitle = tr?.marketingTitle || tr?.title || (lang === 'pl' ? p.marketingTitle : undefined) || title;
   const words = String(marketingTitle).split(/\s+/);
   const lines = [''];
   for (const word of words) {
@@ -182,18 +194,18 @@ async function generateOne(p, category) {
   }
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630">
     <g font-family="DejaVu Sans, sans-serif">
-      ${badges.map((label,i) => `<rect x="32" y="${28+i*49}" width="${Math.max(240,label.length*15+32)}" height="42" fill="${i===0 && hot ? '#82333d' : '#92774d'}"/>
+      ${badges.map((label,i) => `<rect x="32" y="${28+i*49}" width="${Math.min(1136,Math.max(240,label.length*15+32))}" height="42" fill="${i===0 && hot ? '#82333d' : '#92774d'}"/>
       <text x="48" y="${56+i*49}" font-size="21" font-weight="700" fill="#ffffff">${esc(label)}</text>`).join('')}
       <rect y="425" width="1200" height="205" fill="#FAF9F6"/>
       <rect y="425" width="1200" height="3" fill="#B49A70"/>
       <text x="36" y="457" font-size="17" letter-spacing="3" fill="#78664b">COSTA BLANCA INVEST</text>
-      ${lines.map((line,i) => `<text x="36" y="${496+i*38}" font-size="${Math.min(36,Math.floor(1000/Math.max(1,line.length)))}" font-weight="700" fill="#202020">${esc(line)}</text>`).join('')}
+      ${lines.map((line,i) => `<text x="36" y="${496+i*38}" font-size="${Math.min(36,Math.floor(1100/Math.max(1,line.length)))}" font-weight="700" fill="#202020">${esc(line)}</text>`).join('')}
       <text x="36" y="584" font-size="23" fill="#555555">${esc(location)}</text>
-      ${negotiable ? '<text x="36" y="612" font-size="17" fill="#555555">Cena do uzgodnienia</text>' : ''}
+      ${negotiable ? `<text x="36" y="612" font-size="17" fill="#555555">${esc(t[4])}</text>` : ''}
       ${reduced ? `<text x="1164" y="490" text-anchor="end" font-size="24" fill="#777777" text-decoration="line-through">${esc(oldPrice)}</text>
       <text x="1164" y="522" text-anchor="end" font-size="23" fill="#82333d">−${esc(discount)}%</text>` : ''}
       <text x="1164" y="575" text-anchor="end" font-size="${Math.min(48,Math.floor(650/Math.max(1,price.length)))}" font-weight="700" fill="#92774d">${esc(price)}</text>
-      <text x="1164" y="610" text-anchor="end" font-size="17" fill="#555555">ZOBACZ OFERTĘ ›</text>
+      <text x="1164" y="610" text-anchor="end" font-size="17" fill="#555555">${esc(t[6])} ›</text>
     </g>
   </svg>`;
 
@@ -215,24 +227,24 @@ async function generateOne(p, category) {
     .slice(0, 12);
 
   const ogImage =
-    `${SITE}/pl/${category}/share-images/${slug}.jpg?v=${hash}`;
+    `${SITE}/pl/${category}/share-images/${slug}${suffix}.jpg?v=${hash}`;
 
   const shareUrl =
-    `${SITE}/pl/${category}/share/${slug}.html`;
+    `${SITE}/pl/${category}/share/${slug}${suffix}.html`;
 
   const targetUrl =
-    `${SITE}/pl/property/?category=${category}&slug=${encodeURIComponent(slug)}`;
+    `${SITE}/pl/property/?category=${category}&slug=${encodeURIComponent(slug)}&lang=${lang}`;
 
   const shareTitle = hot
-    ? `🔥 Gorąca oferta — ${marketingTitle}`
+    ? `🔥 ${t[1]} — ${marketingTitle}`
     : marketingTitle;
 
   const description = [
-    hot ? 'Gorąca oferta' : '',
-    negotiable ? `Cena do uzgodnienia: ${price}` : price,
-    reduced ? `Cena początkowa: ${oldPrice}` : '',
+    hot ? t[1] : '',
+    negotiable ? `${t[4]}: ${price}` : price,
+    reduced ? `${t[5]}: ${oldPrice}` : '',
     location,
-    p.translations?.pl?.seoDescription ||
+    tr?.seoDescription || tr?.desc ||
     p.seoDescription ||
     p.desc ||
     ''
@@ -242,7 +254,7 @@ async function generateOne(p, category) {
     .slice(0, 300);
 
   const html = `<!DOCTYPE html>
-<html lang="pl">
+<html lang="${lang}">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -255,7 +267,7 @@ async function generateOne(p, category) {
 <link rel="image_src" href="${esc(ogImage)}">
 
 <meta property="og:type" content="website">
-<meta property="og:locale" content="pl_PL">
+<meta property="og:locale" content="${t[0]}">
 <meta property="og:site_name" content="Costa Blanca Invest">
 <meta property="og:url" content="${esc(shareUrl)}">
 <meta property="og:title" content="${esc(shareTitle)}">
@@ -334,11 +346,11 @@ a{
 
   ${negotiable ? `
     <p class="price-note">
-      Cena do uzgodnienia przy szybkiej transakcji
+      ${esc(t[4])}
     </p>
   ` : ''}
 
-  <a href="${esc(targetUrl)}">Otwórz ofertę</a>
+  <a href="${esc(targetUrl)}">${esc(t[7])}</a>
 </main>
 
 <script>
@@ -354,12 +366,12 @@ if (!/facebookexternalhit|Facebot|Twitterbot|LinkedInBot|WhatsApp|TelegramBot|Sl
   fs.mkdirSync(imagesDir, {recursive: true});
 
   fs.writeFileSync(
-    path.join(imagesDir, slug + '.jpg'),
+    path.join(imagesDir, slug + suffix + '.jpg'),
     jpg
   );
 
   fs.writeFileSync(
-    path.join(shareDir, slug + '.html'),
+    path.join(shareDir, slug + suffix + '.html'),
     html
   );
 
@@ -426,7 +438,7 @@ async function main() {
         .trim()
         .toLowerCase();
 
-      if (['draft', 'inactive', 'archived'].includes(status)) {
+      if (['draft', 'inactive', 'archived', 'sold', 'reserved'].includes(status)) {
         skipped++;
         console.log(`SKIP ${category}/${p.slug}: ${status}`);
         continue;
@@ -435,7 +447,10 @@ async function main() {
       total++;
 
       try {
-        await generateOne(p, category);
+        const buffer = await downloadImage(imageOf(p));
+        for (const lang of Object.keys(languages)) {
+          await generateOne(p, category, lang, buffer);
+        }
         success++;
       } catch (e) {
         const message = `${category}/${p.slug}: ${e.message}`;
