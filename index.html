@@ -164,7 +164,7 @@
 </div>
 </div>
 </div>
-</section><section class="section-card" id="featured"><h2 id="featured-title">Polecane nieruchomości w Torrevieja</h2><p class="featured-intro" id="featured-intro">Ceny bezpośrednio od dewelopera. Bez prowizji dla kupującego w wybranych ofertach.</p><div class="directions-grid" id="featured-grid"></div><p id="featured-message" role="status"></p></section><a class="partner-preview" id="partner-preview" href="/pl/partners/"><p class="partner-kicker">Costa Blanca Invest · Program partnerski</p><h2 id="partner-title">ZARABIAJ Z NAMI!</h2><p id="partner-season">Poleć klienta przed Nowym Rokiem i zostań naszym partnerem!</p><span class="partner-commission" id="partner-commission">Prowizja od 5%</span><p id="partner-terms">Dla profesjonalnych pośredników w wybranych ofertach. Indywidualne warunki dla pozostałych partnerów.</p><p id="partner-audience">Agencje · Agenci · Ambasadorzy marki</p><span class="partner-cta" id="partner-cta">Zostań naszym partnerem →</span></a>
+</section><section class="section-card" id="featured"><h2 id="featured-title">Polecane nieruchomości w Torrevieja</h2><p class="featured-intro" id="featured-intro">Ceny bezpośrednio od dewelopera. Bez prowizji dla kupującego w wybranych ofertach.</p><div class="directions-grid" id="featured-grid"></div><p id="featured-message" role="status"></p></section><a class="partner-preview" id="partner-preview" href="/pl/partners/"><img class="partner-tree" id="partner-tree" src="/images/christmas-tree.webp" alt="" width="1265" height="2048" loading="lazy" hidden/><div class="partner-copy"><p class="partner-kicker">Costa Blanca Invest · Program partnerski</p><h2 id="partner-title">ZARABIAJ Z NAMI!</h2><p id="partner-season">Poleć klienta przed Nowym Rokiem i zostań naszym partnerem!</p><span class="partner-commission" id="partner-commission">Prowizja od 5%</span><p id="partner-terms">Dla profesjonalnych pośredników w wybranych ofertach. Indywidualne warunki dla pozostałych partnerów.</p><p id="partner-audience">Agencje · Agenci · Ambasadorzy marki</p><span class="partner-cta" id="partner-cta">Zostań naszym partnerem →</span></div></a>
 <section class="section-card fade-up" id="directions">
 <h2>Nieruchomości w Hiszpanii na Costa Blanca – Torrevieja i Alicante</h2>
 <p class="center-text">Nowe inwestycje i mieszkania na sprzedaż w Torrevieja i Alicante. Pomagamy znaleźć właściwą nieruchomość w Hiszpanii.</p>
@@ -275,7 +275,7 @@
 <div class="container">
 <div class="footer-card">
 <div class="footer-brand">Costa Blanca Invest</div>
-<div class="extra-links"><h3 id="extra-title">Dodatkowe możliwości</h3><a href="/pl/build-house/" id="extra-build">Budowa domu</a></div><p class="footer-copy">Nieruchomości w Hiszpanii na Costa Blanca: nowe inwestycje od deweloperów i rynek wtórny w Torrevieja i Alicante. Apartamenty, penthouse’y, wille.</p>
+<div class="extra-links"><a href="/pl/build-house/" id="extra-build">Budowa domu</a></div><p class="footer-copy">Nieruchomości w Hiszpanii na Costa Blanca: nowe inwestycje od deweloperów i rynek wtórny w Torrevieja i Alicante. Apartamenty, penthouse’y, wille.</p>
 <div class="footer-links">
 <a href="https://costa-blanca-invest.com/">Strona główna</a>
 <a href="/pl/new-developments/">Nowe inwestycje</a>
@@ -847,6 +847,9 @@ uk:['Ціни безпосередньо від забудовника. Без �
         const l=state.currentLang,t=PAGE_TRANSLATIONS[l],p=partnerText[l];
         ['featured-intro','partner-title','partner-season','partner-commission','partner-terms','partner-audience','partner-cta'].forEach((id,i)=>document.getElementById(id).textContent=i===2 && new Date()>=new Date('2027-01-01T00:00:00+01:00')?p[7]:p[i]);
         document.getElementById('partner-preview').href=buildLangUrl('/pl/partners/',l);
+        const festive = new Date() < new Date('2027-02-01T00:00:00+01:00');
+        document.getElementById('partner-tree').hidden = !festive;
+        document.getElementById('partner-preview').classList.toggle('is-festive', festive);
         if(!featuredData)return;
         const grid=document.getElementById('featured-grid');grid.replaceChildren();
         const items=featuredData.filter(x=>['active','available','published'].includes(x.status)&&x.slug).sort((a,b)=>Number(!!b.isOwn)-Number(!!a.isOwn)||Number(!!b.featured)-Number(!!a.featured)||(a.sortOrder??9999)-(b.sortOrder??9999)).slice(0,6);
@@ -973,7 +976,7 @@ uk:['Ціни безпосередньо від забудовника. Без �
           if (footerBottom) footerBottom.textContent = t.footer_bottom;
         }
 
-        for(const [id,key] of Object.entries({'featured-title':'featured_title','bank-title':'bank_title','bank-soon':'bank_soon','extra-title':'extra_title','extra-build':'footer_build'})){document.getElementById(id).textContent=t[key];} document.getElementById('extra-build').href=buildLangUrl('/pl/build-house/',state.currentLang);renderFeatured();
+        for(const [id,key] of Object.entries({'featured-title':'featured_title','bank-title':'bank_title','bank-soon':'bank_soon','extra-build':'footer_build'})){document.getElementById(id).textContent=t[key];} document.getElementById('extra-build').href=buildLangUrl('/pl/build-house/',state.currentLang);renderFeatured();
         const shareUrl = getShareUrl();
         if (shareFacebook) {
           shareFacebook.href = `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(shareUrl)}`;
