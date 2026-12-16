@@ -368,6 +368,37 @@ if (!/facebookexternalhit|Facebot|Twitterbot|LinkedInBot|WhatsApp|TelegramBot|Sl
   );
 }
 
+async function generatePartnerPreviews() {
+  const dir = path.join(root, 'pl', 'partners', 'share-images');
+  const tree = await sharp(await downloadImage('/images/christmas-tree.webp'))
+    .rotate().resize(450, 600, {fit:'contain', background:'#ffffff'}).png().toBuffer();
+  const copies = {
+    ru: ['НОВЫЙ ГОД — НОВЫЕ ВОЗМОЖНОСТИ!', 'ЗАРАБАТЫВАЙТЕ С НАМИ!', 'КОМИССИЯ ОТ 5%', 'Агентствам недвижимости и риелторам', 'Недвижимость напрямую от застройщика', 'Для профессиональных посредников', 'по выбранным объектам', 'СТАНЬТЕ НАШИМ ПАРТНЁРОМ'],
+    pl: ['NOWY ROK — NOWE MOŻLIWOŚCI!', 'ZARABIAJ Z NAMI!', 'PROWIZJA OD 5%', 'Dla agencji i agentów nieruchomości', 'Nieruchomości prosto od dewelopera', 'Dla profesjonalnych pośredników', 'w wybranych ofertach', 'ZOSTAŃ NASZYM PARTNEREM']
+  };
+  fs.mkdirSync(dir, {recursive:true});
+  for (const [lang, t] of Object.entries(copies)) {
+    const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630">
+      <g font-family="DejaVu Sans, sans-serif" fill="#20545b">
+        <rect x="12" y="12" width="1176" height="606" rx="20" fill="none" stroke="#b49a70" stroke-width="2"/>
+        <text x="48" y="65" font-size="22" letter-spacing="2" fill="#92774d">COSTA BLANCA INVEST</text>
+        <text x="48" y="124" font-size="23" font-weight="700">${esc(t[0])}</text>
+        <text x="48" y="190" font-size="39" font-weight="700">${esc(t[1])}</text>
+        <text x="48" y="270" font-size="57" font-weight="700" fill="#92774d">${esc(t[2])}</text>
+        <text x="48" y="328" font-size="25" font-weight="700">${esc(t[3])}</text>
+        <text x="48" y="369" font-size="24">${esc(t[4])}</text>
+        <text x="48" y="419" font-size="19">${esc(t[5])}</text>
+        <text x="48" y="447" font-size="19">${esc(t[6])}</text>
+        <rect x="48" y="492" width="650" height="65" rx="32" fill="#20545b"/>
+        <text x="373" y="533" text-anchor="middle" font-size="25" font-weight="700" fill="#ffffff">${esc(t[7])} ›</text>
+      </g></svg>`;
+    await sharp({create:{width:1200,height:630,channels:3,background:'#ffffff'}})
+      .composite([{input:tree,left:730,top:15},{input:Buffer.from(svg),left:0,top:0}])
+      .jpeg({quality:92}).toFile(path.join(dir, `partners-${lang}.jpg`));
+    console.log(`OK partners/${lang}`);
+  }
+}
+
 async function main() {
   let total = 0;
   let success = 0;
@@ -417,6 +448,8 @@ async function main() {
   if (total > 0 && success === 0) {
     throw new Error('All previews failed; nothing to publish');
   }
+
+  await generatePartnerPreviews();
 
   console.log(`Generated: ${success}/${total}`);
   console.log(`Skipped by status: ${skipped}`);
