@@ -695,3 +695,26 @@ body{background:#fff!important;}
 
 .curated-luxury-grid > :only-child{grid-column:1/-1}.hero-card.single-media{grid-template-columns:1fr}.share-block:has(.share-preview:not(.open)){min-height:0}.floorplans-grid,.documents-list{grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
 .delivery-note{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding:18px 24px;margin-top:20px;border:1px solid #dce8eb;border-radius:20px;color:var(--primary);background:#f3fbfe}.delivery-note strong{font-size:20px}
+
+/* CBI — shared catalogue standard: language, promotions, availability */
+.lang-switcher{flex-wrap:wrap;gap:6px;max-width:100%}
+.lang-btn{width:auto;min-width:48px;height:36px;padding:0 8px;border-radius:999px;white-space:nowrap;font-size:12px;line-height:1;font-family:Inter,Arial,"Apple Color Emoji","Segoe UI Emoji",sans-serif}
+.lang-btn.active{outline:2px solid var(--gold-dark);outline-offset:2px}
+.lang-btn:focus-visible,.btn:focus-visible,.gallery-toggle:focus-visible{outline:2px solid var(--primary-2);outline-offset:3px}
+.cbi-promo-stack{max-width:calc(100% - 28px);gap:6px}
+.cbi-promo{display:inline-flex;align-items:center;max-width:100%;padding:7px 11px;border-radius:7px;line-height:1.35;font-size:12px;font-weight:800;white-space:normal;background:#80643b;color:#fff}
+.cbi-promo.cbi-sold{background:#555;color:#fff}
+.cbi-promo.cbi-reserved{background:#986519;color:#fff}
+.cbi-promo.cbi-investor_price,.cbi-promo.cbi-last_unit,.cbi-promo.cbi-reduced{background:#b91c1c;color:#fff}
+.cbi-promo.cbi-ready,.cbi-promo.cbi-new{background:#236447;color:#fff}
+.cbi-units{width:100%;min-width:680px;border-collapse:separate;border-spacing:0;font-size:14px;font-variant-numeric:tabular-nums;color:var(--text)}
+.section-card .cbi-units th,.section-card .cbi-units td{padding:12px 10px;text-align:left;border-bottom:1px solid #e6e2da;white-space:nowrap}
+.cbi-units th{background:var(--primary);color:#fff;font-size:12px;white-space:normal;line-height:1.4}
+.cbi-units tbody tr:nth-child(even){background:#faf9f6}
+.cbi-units tbody tr:hover{background:#f4efe5}
+.cbi-units td:nth-child(4),.cbi-units td:nth-child(5){font-weight:800;color:var(--primary)}
+.cbi-units td .cbi-promo{white-space:nowrap}
+.section-card:has(.cbi-units)>div{max-width:100%;overflow-x:auto;overscroll-behavior-inline:contain;-webkit-overflow-scrolling:touch}
+@media(max-width:768px){.top-controls{grid-template-columns:1fr!important;gap:12px}.lang-switcher{justify-content:center}.back-link{white-space:normal}.section-card:has(.cbi-units){padding:18px 12px}.cbi-units th,.cbi-units td{padding:10px 8px}.cbi-promo{font-size:11px;padding:6px 8px}}
+@media(max-width:360px){.lang-btn{min-width:43px;padding:0 5px;font-size:11px}.lang-switcher{gap:5px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero-media img,.gallery-item img,.lang-btn,.related-card{transition:none!important}}
