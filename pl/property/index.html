@@ -513,7 +513,7 @@ function esc(value){return String(value ?? '').replace(/[&<>"']/g,ch=>({'&':'&am
 
     function localizeValue(value,label=''){
       let text=String(value ?? '');
-      const typeLabels={"apartment": ["Apartament", "Apartamento", "Apartment", "Квартира", "Квартира"], "villa": ["Willa", "Villa", "Villa", "Вилла", "Вілла"], "bungalow": ["Bungalow", "Bungalow", "Bungalow", "Бунгало", "Бунгало"], "townhouse": ["Dom szeregowy", "Adosado", "Townhouse", "Таунхаус", "Таунхаус"], "studio": ["Studio", "Estudio", "Studio", "Студия", "Студія"], "house": ["Dom", "Casa", "House", "Дом", "Будинок"], "finca": ["Finca", "Finca", "Finca", "Финка", "Фінка"]};
+      const typeLabels={"penthouse": ["Penthouse", "Ático", "Penthouse", "Пентхаус", "Пентхаус"], "apartment": ["Apartament", "Apartamento", "Apartment", "Квартира", "Квартира"], "villa": ["Willa", "Villa", "Villa", "Вилла", "Вілла"], "bungalow": ["Bungalow", "Bungalow", "Bungalow", "Бунгало", "Бунгало"], "townhouse": ["Dom szeregowy", "Adosado", "Townhouse", "Таунхаус", "Таунхаус"], "studio": ["Studio", "Estudio", "Studio", "Студия", "Студія"], "house": ["Dom", "Casa", "House", "Дом", "Будинок"], "finca": ["Finca", "Finca", "Finca", "Финка", "Фінка"]};
       if(typeLabels[text.toLowerCase()]) return typeLabels[text.toLowerCase()][SUPPORTED_LANGS.indexOf(currentLang)];
       if(currentLang==='pl') return text;
 
@@ -1417,6 +1417,13 @@ function sectionTitle(key){
  const langIndex={pl:1,es:2,en:3,ru:4}[currentLang]||1;
  const useful=v=>v!==null&&v!==undefined&&v!==''&&typeof v!=='object';
  const values={...item,...item.specs};
+ const areaNumber=v=>{const m=String(v??'').trim().match(/^(\d+(?:[.,]\d+)?)\s*(?:m²|m2|м²)?$/i);return m?Number(m[1].replace(',','.')):NaN;};
+ // Explicit solarium fields take priority; legacy Dorotea data stores it as terraceArea.
+ if(item.slug==='penthouse-torrevieja' && !useful(values.solariumArea) && useful(values.terraceArea)){
+   values.solariumArea=values.terraceArea; delete values.terraceArea; delete values.terrace;
+ }
+ const combined=areaNumber(values.builtArea)+areaNumber(values.solariumArea);
+
  values.seaDistance=values.seaDistance??item.location?.distanceToSea??item.location?.distanceToBeach;
  const list=[];
  for(const row of fields){const [key]=row;let v=values[key];
@@ -1428,13 +1435,19 @@ function sectionTitle(key){
  if(typeof v==='boolean')v=({pl:['Nie','Tak'],es:['No','Sí'],en:['No','Yes'],ru:['Нет','Да'],uk:['Ні','Так']}[currentLang])[Number(v)];
  else if(typeof v==='number'&&row[5])v=`${v} ${row[5]}`;
  list.push({label:currentLang==='uk'?ukLabels[key]:row[langIndex],value:localizeValue(String(v))});}
+ if(Number.isFinite(combined)&&combined>0 && (item.slug==='penthouse-torrevieja'||values.areaExcludesSolarium===true)){
+ const label={pl:'Łącznie z solarium',es:'Total con solárium',en:'Total including solarium',ru:'Всего с солярием',uk:'Разом із солярієм'}[currentLang];
+ list.splice(1,0,{label,value:`${combined} m²`});
+ }
  return list;
  }
 
     function finalDescription(item, data){
-      const candidates = [item.translations?.[currentLang]?.pageDescription,
-        item.translations?.pl?.pageDescription, item.pageDescription, item.translations?.[currentLang]?.desc, item.desc];
-      return candidates.filter(v=>typeof v==='string').map(v=>v.trim()).find(Boolean)||'';
+      const x=getTranslation(item);
+      const beautiful=item.beautifulMultilang?.[currentLang] || (currentLang==='uk'?item.beautifulMultilang?.ua:null) || {};
+      const localized=v=>typeof v==='object'&&v&&!Array.isArray(v)?(v[currentLang]||(currentLang==='uk'?v.ua:null)):v;
+      const candidates=[x.pageDescription, localized(item.pageDescription), x.longDescription, beautiful.description, x.description, x.desc, data.desc];
+      return candidates.map(v=>Array.isArray(v)?v.filter(t=>typeof t==='string').join('\n\n'):v).filter(v=>typeof v==='string').map(v=>v.trim()).find(Boolean)||'';
     }
 
     function finalAmenities(item){
