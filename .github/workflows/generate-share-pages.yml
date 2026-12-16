@@ -1,5 +1,4 @@
 name: Generate property share pages
-
 on:
   workflow_dispatch:
   push:
@@ -10,38 +9,30 @@ on:
       - 'pl/resale/projects.json'
       - 'pl/new-developments/images/**'
       - 'pl/resale/images/**'
+      - 'images/christmas-tree.webp'
       - 'pl/new-developments/scripts/generate-share-pages.js'
       - '.github/workflows/generate-share-pages.yml'
-
 permissions:
   contents: write
-
 concurrency:
   group: property-share-pages
   cancel-in-progress: false
-
 jobs:
   generate:
     runs-on: ubuntu-latest
-
     steps:
       - uses: actions/checkout@v4
-
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-
       - name: Install dependencies
         run: npm install --no-save sharp node-fetch@3
-
       - name: Generate previews
         run: node pl/new-developments/scripts/generate-share-pages.js
-
       - name: Save previews
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
           for category in new-developments resale; do
             for folder in share share-images; do
               directory="pl/$category/$folder"
@@ -50,8 +41,8 @@ jobs:
               fi
             done
           done
-
+          git add -- pl/partners/share-images
           if ! git diff --cached --quiet; then
-            git commit -m "Update property previews"
+            git commit -m "Update property and partner previews"
             git push
           fi
