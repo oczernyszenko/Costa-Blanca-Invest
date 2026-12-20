@@ -1,0 +1,42 @@
+name: Generate neutral WhatsApp landing previews
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'pl/new-developments/**'
+      - 'pl/resale/**'
+      - 'pl/partner-property/generate-preview.js'
+      - '.github/workflows/generate-partner-landings.yml'
+permissions:
+  contents: write
+concurrency:
+  group: neutral-landing-previews
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install image converter
+        run: npm install --no-save --package-lock=false sharp
+      - name: Generate neutral preview pages
+        run: node pl/partner-property/generate-preview.js
+      - name: Publish preview pages
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- p
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Update neutral WhatsApp landing previews"
+          for attempt in 1 2 3; do
+            git pull --rebase origin main
+            if git push origin HEAD:main; then exit 0; fi
+            sleep 3
+          done
+          exit 1
