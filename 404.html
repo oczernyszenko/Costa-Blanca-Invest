@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>404 | Costa Blanca Invest</title>
+<meta name="robots" content="noindex, follow">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;min-height:100dvh;display:grid;place-items:center;background:#f7f9f8;color:#183746;font:16px/1.5 system-ui,sans-serif;padding:20px}main{width:min(100%,520px);border:1px solid #dfe7e6;border-radius:20px;padding:24px;background:white;text-align:center}h1{font-size:clamp(23px,5vw,32px);line-height:1.2;margin:16px 0 8px}p{margin:0 0 20px;color:#50666b}.brand{font-weight:750;color:#296c76}nav{display:grid;gap:8px}a{display:block;color:#296c76;background:#eef5f5;text-decoration:none;padding:11px 14px;border-radius:9px;font-weight:650}a:first-child{color:white;background:#296c76}a:focus-visible{outline:2px solid #296c76;outline-offset:3px}
+</style>
+</head>
+<body><main><div class="brand">Costa Blanca Invest</div>
+<h1 id="heading">Nie znaleziono strony</h1><p id="message">Sprawdź aktualne oferty nieruchomości.</p>
+<nav aria-label="Costa Blanca Invest"><a id="home" href="/">Strona główna</a><a id="new" href="/pl/new-developments/">Nowe inwestycje</a><a id="resale" href="/pl/resale/">Rynek wtórny</a></nav></main>
+<script>
+const texts={pl:['Nie znaleziono strony','Sprawdź aktualne oferty nieruchomości.','Strona główna','Nowe inwestycje','Rynek wtórny'],es:['Página no encontrada','Consulta las propiedades actuales.','Inicio','Obra nueva','Segunda mano'],en:['Page not found','Browse our current property listings.','Home','New developments','Resale'],ru:['Страница не найдена','Посмотрите актуальные предложения недвижимости.','Главная','Новостройки','Вторичный рынок'],uk:['Сторінку не знайдено','Перегляньте актуальні пропозиції нерухомості.','Головна','Новобудови','Вторинний ринок']};
+const q=new URLSearchParams(location.search);const requested=q.get('lang');const lang=Object.hasOwn(texts,requested)?requested:'pl';document.documentElement.lang=lang;
+['heading','message','home','new','resale'].forEach((id,i)=>document.getElementById(id).textContent=texts[lang][i]);
+if(lang!=='pl')document.querySelectorAll('nav a').forEach(a=>{a.href+='?lang='+encodeURIComponent(lang)});
+</script></body></html>
