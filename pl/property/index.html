@@ -96,7 +96,8 @@ Only one primary H1 + one main metadata line kept to avoid duplicate semantic bl
     const SUPPORTED_LANGS = ['pl','es','en','ru','uk'];
     // Secure auto-translation: put your DeepL/OpenAI key on the server, never inside this HTML.
     // Endpoint accepts: { text, targetLang, sourceLang } and returns: { text } or { translatedText }.
-    const TRANSLATE_ENDPOINT = '/api/translate';
+    // No translation service is deployed on this static GitHub Pages site.
+    const TRANSLATE_ENDPOINT = '';
     const TRANSLATION_CACHE_VERSION = '2026-05-05-v1';
 
     const CONTACT = {
@@ -680,6 +681,7 @@ function esc(value){return String(value ?? '').replace(/[&<>"']/g,ch=>({'&':'&am
         console.warn('Translation cache unavailable:', error);
       }
 
+      if(!TRANSLATE_ENDPOINT) return localTranslationFallback(sourceText, targetLang);
       const controller = new AbortController();
       const timer = setTimeout(() => controller.abort(), 6500);
       try{
@@ -1664,9 +1666,10 @@ function sectionTitle(key){
     }
 
     function applyMeta(data){
-  const canonical=getShareUrl(data);
+  const canonical=getPropertyUrl(data);
+  const shareUrl=getShareUrl(data);
 
-  // For social sharing, canonical/OG must point to the static share page, not to JS-rendered xml-catalog.
+  // The actual property page is canonical; social previews retain the existing static share URL.
   setAttr('#canonicalLink','href',canonical);
 
   document.documentElement.lang=currentLang;
@@ -1691,7 +1694,7 @@ function sectionTitle(key){
   setAttr('meta[property="og:locale"]','content',currentLang==='uk'?'uk_UA':currentLang==='pl'?'pl_PL':currentLang==='en'?'en_GB':currentLang==='es'?'es_ES':'ru_RU');
   setAttr('meta[property="og:title"]','content',titleText);
   setAttr('meta[property="og:description"]','content',cleanDesc);
-  setAttr('meta[property="og:url"]','content',canonical);
+  setAttr('meta[property="og:url"]','content',shareUrl);
   setAttr('meta[property="og:image"]','content',data.shareImage || data.image);
   setAttr('meta[property="og:image:url"]','content',data.shareImage || data.image);
   setAttr('meta[property="og:image:secure_url"]','content',data.shareImage || data.image);
@@ -1701,7 +1704,7 @@ function sectionTitle(key){
   setAttr('meta[name="twitter:title"]','content',titleText);
   setAttr('meta[name="twitter:description"]','content',cleanDesc);
   setAttr('meta[name="twitter:image"]','content',data.shareImage || data.image);
-  setAttr('meta[name="twitter:url"]','content',canonical);
+  setAttr('meta[name="twitter:url"]','content',shareUrl);
 }
 
     function getParamIcon(label){
@@ -1731,7 +1734,7 @@ function sectionTitle(key){
     const badgeLabels={
  sold:['Sprzedane','Vendido','Sold','Продано','Продано'],reserved:['Zarezerwowane','Reservado','Reserved','Зарезервировано','Зарезервовано'],ready:['Gotowe do zamieszkania','Listo para entrar','Ready to move in','Готов к заселению','Готове до заселення'],last_unit:['Ostatni lokal','Última vivienda','Last unit','Последний объект','Останній об’єкт'],investor_price:['Cena inwestorska','Precio de inversor','Investor price','Цена инвестора','Ціна інвестора'],new:['Nowość','Novedad','New listing','Новый объект','Новий об’єкт'],reduced:['Obniżka ceny','Precio rebajado','Price reduced','Цена снижена','Ціну знижено'],negotiable:['Cena do negocjacji','Negociable','Negotiable','Возможен торг','Можливий торг'],exclusive:['Na wyłączność','Exclusiva','Exclusive','Эксклюзив','Ексклюзив']};
     function localized(values){return values[['pl','es','en','ru','uk'].indexOf(currentLang)]||values[0];}
-    function resalePublicListing(item){return ['active','available','published'].includes(item.status)&&item.dataQuality?.photoRightsVerified===true&&item.dataQuality?.legalStatusVerified!==false&&(item.dataQuality?.availabilityVerified===true||item.dataQuality?.publicationApproved===true);}
+    function resalePublicListing(item){return ['active','available','published'].includes(item.status)&&item.dataQuality?.photoRightsVerified===true&&item.dataQuality?.legalStatusVerified!==false;}
     function resalePendingText(item){if(category!=='resale'||item.dataQuality?.availabilityVerified===true||!['active','available','published'].includes(item.status))return '';const texts=[['Dostępność do potwierdzenia','Dostępność i cena do potwierdzenia'],['Disponibilidad por confirmar','Disponibilidad y precio por confirmar'],['Availability to be confirmed','Availability and price to be confirmed'],['Наличие уточняется','Наличие и цена уточняются'],['Наявність уточнюється','Наявність і ціна уточнюються']];return localized(texts)[item.dataQuality?.priceVerified===false?1:0];}
     function propertyBadges(item){const keys=['sold','reserved'].includes(item.status)?[item.status]:[...arr(item.promotionBadges),...(item.priceNegotiable?['negotiable']:[])];return [...new Set(keys)].filter(k=>badgeLabels[k]).map(k=>`<span class="cbi-promo cbi-${k}">${esc(localized(badgeLabels[k]))}</span>`).join('');}
     function rankProperty(p){return (p.isOwn?0:100)+(p.status==='sold'?50:p.status==='reserved'?20:0);}
@@ -1742,7 +1745,9 @@ function sectionTitle(key){
     }
     function renderProperty(item){
       currentProperty=item;
-      if(['draft','inactive','archived'].includes(item.status))document.querySelector('meta[name="robots"]').content='noindex,nofollow';
+      const quality=item.dataQuality||{};
+      const publicResale=category!=='resale'||resalePublicListing(item);
+      document.querySelector('meta[name="robots"]').content=(params.get('preview')==='1'||!publicResale||['draft','inactive','archived','sold','reserved'].includes(item.status))?'noindex,follow':'index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1';
       const data=buildData(item);
       applyMeta(data);
       // No limits: render every unique photo and every plan from galleryOrdered/images/floorPlans.
@@ -1923,7 +1928,7 @@ function sectionTitle(key){
       document.getElementById('schemaJson').textContent=JSON.stringify(schema,null,2);
     }
 
-    function renderNotFound(projects){const ui=UI[currentLang]||UI.pl;const known=projects.map(p=>p.slug).filter(Boolean).slice(0,10).join('<br>');templateApp.className='not-found';templateApp.innerHTML=`<h1>${esc(ui.not_found)}</h1><p>slug: ${esc(requestedSlug)}</p><p style="font-size:14px;line-height:1.7">${known}</p><p><a class="btn btn-main" href="${LIVE_CATEGORY_PATH}">${esc(ui.back_link)}</a></p>`;}
+    function renderNotFound(projects){const ui=UI[currentLang]||UI.pl;document.querySelector('meta[name="robots"]').content='noindex,follow';document.getElementById('canonicalLink').removeAttribute('href');document.title=ui.not_found+' | Costa Blanca Invest';templateApp.className='not-found';templateApp.innerHTML=`<h1>${esc(ui.not_found)}</h1><p><a class="btn btn-main" href="${LIVE_CATEGORY_PATH}">${esc(ui.back_link)}</a></p>`;}
     async function fetchJsonFrom(url){const response=await fetch(url,{cache:'no-store'});if(!response.ok)throw new Error(`${url} HTTP ${response.status}`);const data=await response.json();if(!Array.isArray(data))throw new Error(`${url} is not array`);return data;}
     async function loadProjects(){
       try {
