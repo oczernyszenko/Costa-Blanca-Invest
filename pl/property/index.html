@@ -46,6 +46,7 @@
 .offer-saving{color:#ff9292;font-size:18px;font-weight:800}
 .offer-condition{color:#e1e9ed;font-size:13px;margin-bottom:8px}
 .cbi-promo-stack{position:absolute;top:14px;left:14px;z-index:5;display:flex;flex-wrap:wrap;gap:6px;max-width:90%;pointer-events:none}.cbi-promo{display:inline-block;background:#a88958;color:white;padding:6px 10px;border-radius:6px;font-size:13px;font-weight:700}.cbi-sold{background:#555}.cbi-reserved{background:#986519}.cbi-investor_price,.cbi-last_unit,.cbi-reduced{background:#b91c1c}.cbi-units{border-collapse:collapse;width:100%;font-size:14px}.cbi-units td,.cbi-units th{padding:10px;text-align:left;border-bottom:1px solid #ccc;white-space:nowrap}
+  .availability-note{display:inline-block;margin-top:8px;padding:7px 10px;border-radius:8px;background:#fff2df;color:#89511f;font-size:13px;font-weight:700;line-height:1.35}
 </style>
 </head>
 <body>
@@ -1729,6 +1730,8 @@ function sectionTitle(key){
     const badgeLabels={
  sold:['Sprzedane','Vendido','Sold','Продано','Продано'],reserved:['Zarezerwowane','Reservado','Reserved','Зарезервировано','Зарезервовано'],ready:['Gotowe do zamieszkania','Listo para entrar','Ready to move in','Готов к заселению','Готове до заселення'],last_unit:['Ostatni lokal','Última vivienda','Last unit','Последний объект','Останній об’єкт'],investor_price:['Cena inwestorska','Precio de inversor','Investor price','Цена инвестора','Ціна інвестора'],new:['Nowość','Novedad','New listing','Новый объект','Новий об’єкт'],reduced:['Obniżka ceny','Precio rebajado','Price reduced','Цена снижена','Ціну знижено'],negotiable:['Cena do negocjacji','Negociable','Negotiable','Возможен торг','Можливий торг'],exclusive:['Na wyłączność','Exclusiva','Exclusive','Эксклюзив','Ексклюзив']};
     function localized(values){return values[['pl','es','en','ru','uk'].indexOf(currentLang)]||values[0];}
+    function resalePublicListing(item){return ['active','available','published'].includes(item.status)&&item.dataQuality?.photoRightsVerified===true&&item.dataQuality?.legalStatusVerified!==false&&(item.dataQuality?.availabilityVerified===true||item.dataQuality?.publicationApproved===true);}
+    function resalePendingText(item){if(category!=='resale'||item.dataQuality?.availabilityVerified===true||!['active','available','published'].includes(item.status))return '';const texts=[['Dostępność do potwierdzenia','Dostępność i cena do potwierdzenia'],['Disponibilidad por confirmar','Disponibilidad y precio por confirmar'],['Availability to be confirmed','Availability and price to be confirmed'],['Наличие уточняется','Наличие и цена уточняются'],['Наявність уточнюється','Наявність і ціна уточнюються']];return localized(texts)[item.dataQuality?.priceVerified===false?1:0];}
     function propertyBadges(item){const keys=['sold','reserved'].includes(item.status)?[item.status]:[...arr(item.promotionBadges),...(item.priceNegotiable?['negotiable']:[])];return [...new Set(keys)].filter(k=>badgeLabels[k]).map(k=>`<span class="cbi-promo cbi-${k}">${esc(localized(badgeLabels[k]))}</span>`).join('');}
     function rankProperty(p){return (p.isOwn?0:100)+(p.status==='sold'?50:p.status==='reserved'?20:0);}
     function unitsTable(item){if(!arr(item.units).length)return '';const labels=localized([['Dostępność mieszkań','Lokal','Sypialnie','Pow. całk.','Cena teraz','Planowana cena po oddaniu','Status','Dostępne'],['Disponibilidad','Unidad','Dormitorios','Sup. total','Precio actual','Precio previsto a la entrega','Estado','Disponible'],['Unit availability','Unit','Bedrooms','Total area','Current price','Planned completion price','Status','Available'],['Квартиры и цены','Квартира','Спальни','Общая площадь','Цена сейчас','Плановая цена после сдачи','Статус','Доступно'],['Квартири та ціни','Квартира','Спальні','Загальна площа','Ціна зараз','Планова ціна після здачі','Статус','Доступно']]);const money=v=>v==null?'—':Number(v).toLocaleString(currentLang)+' €';return `<section class="section-card"><h2>${esc(labels[0])}</h2><div style="overflow-x:auto"><table class="cbi-units"><thead><tr>${labels.slice(1,7).map(x=>`<th>${esc(x)}</th>`).join('')}</tr></thead><tbody>${item.units.map(u=>`<tr><td>${esc(u.unit)}</td><td>${esc(u.bedrooms)}</td><td>${esc(u.totalArea)} m²</td><td>${esc(money(u.priceNow))}</td><td>${esc(money(u.plannedCompletionPrice))}</td><td>${propertyBadges(u)||esc(labels[7])}</td></tr>`).join('')}</tbody></table></div></section>`;}
@@ -1801,6 +1804,7 @@ function sectionTitle(key){
           <div class="summary-price"><small>${esc(data.ui.price_box_title)}</small>
             ${Number(item.previousPrice)>Number(item.priceValue) && Number(item.priceValue)>0 ? `<div class="offer-old-price">${Number(item.previousPrice).toLocaleString(currentLang==='en'?'en-IE':currentLang)} €</div>` : ''}
             <div class="price">${esc(data.price)}</div>
+            ${resalePendingText(item)?`<div class="availability-note">${esc(resalePendingText(item))}</div>`:''}
             ${Number(item.previousPrice)>Number(item.priceValue) && Number(item.priceValue)>0 ? `<div class="offer-saving">−${(Number(item.previousPrice)-Number(item.priceValue)).toLocaleString(currentLang==='en'?'en-IE':currentLang)} € (−${((Number(item.previousPrice)-Number(item.priceValue))/Number(item.previousPrice)*100).toLocaleString(currentLang==='en'?'en-IE':currentLang,{maximumFractionDigits:1})}%)</div>` : ''}
             ${item.priceNegotiable === true ? `<div class="offer-condition">${esc(({pl:'Cena możliwa do uzgodnienia przy szybkiej transakcji',es:'Precio sujeto a acuerdo para una operación rápida',en:'Price subject to agreement for a quick sale',ru:'Цена возможна при согласовании быстрой сделки',uk:'Ціна обговорюється за умови швидкої угоди'})[currentLang])}</div>` : ''}
             <a class="btn btn-light" href="https://wa.me/${CONTACT.whatsapp}?text=${waText}" target="_blank" rel="noopener noreferrer">WhatsApp</a><a class="btn btn-main" href="#contact">${esc(data.ui.form_submit)}</a></div>
@@ -1869,7 +1873,7 @@ function sectionTitle(key){
     }
 
     function getRelatedCards(currentSlug){
-      return allProjects.filter(p=>p && p.slug && p.slug!==currentSlug && !p.isComingSoon && !['inactive','archived','sold','reserved'].includes(p.status) && (p.status!=='draft'||params.get('preview')==='1')).sort((a,b)=>rankProperty(a)-rankProperty(b)||(a.sortOrder??999)-(b.sortOrder??999)).slice(0,3).map(project=>{
+      return allProjects.filter(p=>p && p.slug && p.slug!==currentSlug && !p.isComingSoon && !['inactive','archived','sold','reserved'].includes(p.status) && (p.status!=='draft'||params.get('preview')==='1') && (category!=='resale'||params.get('preview')==='1'||resalePublicListing(p))).sort((a,b)=>rankProperty(a)-rankProperty(b)||(a.sortOrder??999)-(b.sortOrder??999)).slice(0,3).map(project=>{
         const tr=project?.translations?.[currentLang]||project?.translations?.pl||{};
         const title=tr.title||project.title||project.slug;
         const meta=tr.meta||tr.subtitle||project.meta||safeLocation(project.location)||'';
@@ -1878,7 +1882,7 @@ function sectionTitle(key){
         if(currentLang!=='pl') query.set('lang',currentLang);
         if(params.get('preview')==='1') query.set('preview','1');
         const href=`/pl/property/?${query.toString()}`;
-        return `<a class="related-card" href="${esc(href)}"><img src="${esc(image)}" alt="${esc(title)}" loading="lazy" decoding="async" fetchpriority="low" onerror="window.handleBrokenImage&&window.handleBrokenImage(this)"><div class="related-body"><span class="related-chip">Costa Blanca</span>${propertyBadges(project)}<div class="related-title">${esc(title)}</div><p class="related-meta">${esc(meta)}</p></div></a>`;
+        return `<a class="related-card" href="${esc(href)}"><img src="${esc(image)}" alt="${esc(title)}" loading="lazy" decoding="async" fetchpriority="low" onerror="window.handleBrokenImage&&window.handleBrokenImage(this)"><div class="related-body"><span class="related-chip">Costa Blanca</span>${propertyBadges(project)}${resalePendingText(project)?`<div class="availability-note">${esc(resalePendingText(project))}</div>`:''}<div class="related-title">${esc(title)}</div><p class="related-meta">${esc(meta)}</p></div></a>`;
       }).join('');
     }
 
