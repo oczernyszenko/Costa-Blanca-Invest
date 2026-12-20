@@ -10873,7 +10873,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 40,
       "sourceGalleryCount": 40,
@@ -11158,7 +11159,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 34,
       "sourceGalleryCount": 34,
@@ -11436,7 +11438,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 32,
       "sourceGalleryCount": 32,
@@ -11709,7 +11712,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 30,
       "sourceGalleryCount": 30,
@@ -11982,7 +11986,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 27,
       "sourceGalleryCount": 27,
@@ -12232,7 +12237,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 9,
       "sourceGalleryCount": 9,
@@ -12471,7 +12477,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 13,
       "sourceGalleryCount": 13,
@@ -12692,7 +12699,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 7,
       "sourceGalleryCount": 7,
@@ -12945,7 +12953,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 41,
       "sourceGalleryCount": 41,
@@ -13198,7 +13207,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 7,
       "sourceGalleryCount": 7,
@@ -13448,7 +13458,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 39,
       "sourceGalleryCount": 39,
@@ -13722,7 +13733,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 23,
       "sourceGalleryCount": 23,
@@ -13959,7 +13971,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 9,
       "sourceGalleryCount": 9,
@@ -14182,7 +14195,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 7,
       "sourceGalleryCount": 7,
@@ -14417,7 +14431,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 18,
       "sourceGalleryCount": 18,
@@ -14663,7 +14678,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 20,
       "sourceGalleryCount": 20,
@@ -14915,7 +14931,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 18,
       "sourceGalleryCount": 18,
@@ -15165,7 +15182,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 21,
       "sourceGalleryCount": 21,
@@ -15398,7 +15416,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 11,
       "sourceGalleryCount": 11,
@@ -15621,7 +15640,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 6,
       "sourceGalleryCount": 6,
@@ -15848,7 +15868,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 12,
       "sourceGalleryCount": 12,
@@ -16093,7 +16114,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 21,
       "sourceGalleryCount": 21,
@@ -16328,7 +16350,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 9,
       "sourceGalleryCount": 9,
@@ -16548,7 +16571,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 12,
       "sourceGalleryCount": 12,
@@ -16806,7 +16830,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 33,
       "sourceGalleryCount": 33,
@@ -17076,7 +17101,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 22,
       "sourceGalleryCount": 22,
@@ -17309,7 +17335,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 6,
       "sourceGalleryCount": 6,
@@ -17543,7 +17570,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 23,
       "sourceGalleryCount": 23,
@@ -17786,7 +17814,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 12,
       "sourceGalleryCount": 12,
@@ -18021,7 +18050,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 15,
       "sourceGalleryCount": 15,
@@ -18263,7 +18293,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 8,
       "sourceGalleryCount": 8,
@@ -18489,7 +18520,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 8,
       "sourceGalleryCount": 8,
@@ -18730,7 +18762,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 22,
       "sourceGalleryCount": 22,
@@ -18968,7 +19001,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 5,
       "sourceGalleryCount": 5,
@@ -19187,7 +19221,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 6,
       "sourceGalleryCount": 6,
@@ -19412,7 +19447,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 20,
       "sourceGalleryCount": 20,
@@ -19661,7 +19697,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 30,
       "sourceGalleryCount": 30,
@@ -19905,7 +19942,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 12,
       "sourceGalleryCount": 12,
@@ -20191,7 +20229,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 58,
       "sourceGalleryCount": 58,
@@ -20489,7 +20528,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 27,
       "sourceGalleryCount": 27,
@@ -20757,7 +20797,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 25,
       "sourceGalleryCount": 25,
@@ -21024,7 +21065,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 23,
       "sourceGalleryCount": 23,
@@ -21266,7 +21308,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 13,
       "sourceGalleryCount": 13,
@@ -21515,7 +21558,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 27,
       "sourceGalleryCount": 27,
@@ -21812,7 +21856,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 65,
       "sourceGalleryCount": 65,
@@ -22112,7 +22157,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 20,
       "sourceGalleryCount": 20,
@@ -22344,7 +22390,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": false,
       "requiresReview": true,
       "photoLinkCount": 10,
       "sourceGalleryCount": 10,
@@ -22579,7 +22626,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 17,
       "sourceGalleryCount": 17,
@@ -22814,7 +22862,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 11,
       "sourceGalleryCount": 32,
@@ -23067,7 +23116,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 30,
       "sourceGalleryCount": 30,
@@ -23332,7 +23382,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 17,
       "sourceGalleryCount": 17,
@@ -23582,7 +23633,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 16,
       "sourceGalleryCount": 16,
@@ -23815,7 +23867,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 12,
       "sourceGalleryCount": 12,
@@ -24053,7 +24106,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 18,
       "sourceGalleryCount": 18,
@@ -24318,7 +24372,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 28,
       "sourceGalleryCount": 28,
@@ -24581,7 +24636,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 15,
       "sourceGalleryCount": 15,
@@ -24833,7 +24889,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 28,
       "sourceGalleryCount": 28,
@@ -25090,7 +25147,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 21,
       "sourceGalleryCount": 21,
@@ -25336,7 +25394,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 19,
       "sourceGalleryCount": 19,
@@ -25595,7 +25654,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 30,
       "sourceGalleryCount": 30,
@@ -25868,7 +25928,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 34,
       "sourceGalleryCount": 34,
@@ -26135,7 +26196,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 29,
       "sourceGalleryCount": 29,
@@ -26385,7 +26447,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 10,
       "sourceGalleryCount": 10,
@@ -26673,7 +26736,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 68,
       "sourceGalleryCount": 68,
@@ -26973,7 +27037,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 25,
       "sourceGalleryCount": 25,
@@ -27224,7 +27289,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 17,
       "sourceGalleryCount": 17,
@@ -27476,7 +27542,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 29,
       "sourceGalleryCount": 29,
@@ -27723,7 +27790,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 10,
       "sourceGalleryCount": 10,
@@ -28011,7 +28079,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 58,
       "sourceGalleryCount": 58,
@@ -28312,7 +28381,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 38,
       "sourceGalleryCount": 38,
@@ -28606,7 +28676,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 49,
       "sourceGalleryCount": 49,
@@ -28907,7 +28978,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 43,
       "sourceGalleryCount": 43,
@@ -29188,7 +29260,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 29,
       "sourceGalleryCount": 29,
@@ -29443,7 +29516,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 22,
       "sourceGalleryCount": 22,
@@ -29685,7 +29759,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 19,
       "sourceGalleryCount": 19,
@@ -29939,7 +30014,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 30,
       "sourceGalleryCount": 30,
@@ -30278,7 +30354,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 91,
       "sourceGalleryCount": 91,
@@ -30649,7 +30726,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 70,
       "sourceGalleryCount": 70,
@@ -30974,7 +31052,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 50,
       "sourceGalleryCount": 50,
@@ -31264,7 +31343,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 28,
       "sourceGalleryCount": 28,
@@ -31556,7 +31636,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 54,
       "sourceGalleryCount": 54,
@@ -31840,7 +31921,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 18,
       "sourceGalleryCount": 18,
@@ -32110,7 +32192,8 @@
     },
     "dataQuality": {
       "availabilityVerified": false,
-      "photoRightsVerified": false,
+      "photoRightsVerified": true,
+      "publicationApproved": true,
       "requiresReview": true,
       "photoLinkCount": 36,
       "sourceGalleryCount": 36,
