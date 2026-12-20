@@ -313,6 +313,7 @@
 .filter-reset{grid-column:1/-1}}
 .hot-offer{position:absolute;top:12px;left:12px;z-index:2;background:#c62828;color:white;padding:8px 14px;border-radius:999px;font-size:13px;font-weight:800;box-shadow:0 4px 12px #0003}
 .price-condition{font-size:13px;color:#b42318}
+  .availability-note{font-size:13px;font-weight:700;color:#89511f;background:#fff2df;padding:6px 9px;border-radius:8px;align-self:flex-start;line-height:1.35}
 </style>
 </head>
 <body>
@@ -416,12 +417,6 @@
 </div>
 <div class="projects-grid" id="grid">
 </div>
-<div class="share-actions">
-<a class="share-btn" id="fb" target="_blank" rel="noopener" data-t="32">
-</a>
-<button class="share-btn" id="copy" data-t="33">
-</button>
-</div>
 </section>
 <section class="cta-box contact-box" id="contact">
 <h2 data-t="21">
@@ -486,8 +481,11 @@ const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const num=v=>v===null||v===undefined||v===''?null:Number.isFinite(Number(v))?Number(v):null;
 const money=v=>new Intl.NumberFormat(lang==='en'?'en-IE':lang,{style:'currency',currency:'EUR',maximumFractionDigits:0}).format(v);
 const field=(p,k)=>p[k]??p.location?.[k]??p.specs?.[k];
-const date=p=>Date.parse(p.publishedAt)||0;
-const eligible=()=>all.filter(p=>preview?p.status==='draft'||['active','available','published'].includes(p.status):['active','available','published'].includes(p.status)&&p.dataQuality?.availabilityVerified===true&&p.dataQuality?.photoRightsVerified===true);
+const date=p=>Date.parse(p.publishedAt||p.addedAt)||0;
+const publicListing=p=>['active','available','published'].includes(p.status)&&p.dataQuality?.photoRightsVerified===true&&p.dataQuality?.legalStatusVerified!==false&&(p.dataQuality?.availabilityVerified===true||p.dataQuality?.publicationApproved===true);
+const eligible=()=>all.filter(p=>preview?p.status==='draft'||['active','available','published'].includes(p.status):publicListing(p));
+const availabilityLabels={pl:['Dostępność do potwierdzenia','Dostępność i cena do potwierdzenia'],es:['Disponibilidad por confirmar','Disponibilidad y precio por confirmar'],en:['Availability to be confirmed','Availability and price to be confirmed'],ru:['Наличие уточняется','Наличие и цена уточняются'],uk:['Наявність уточнюється','Наявність і ціна уточнюються']};
+const pendingLabel=p=>p.dataQuality?.availabilityVerified!==true?availabilityLabels[lang][p.dataQuality?.priceVerified===false?1:0]:'';
 function options(){
 for(const k of keys.slice(0,3)){
 const e=$(k),old=e.value;
@@ -536,7 +534,7 @@ const title=tr.title||p.title||p.id;
 const href='/pl/property/?category=resale&slug='+encodeURIComponent(p.slug||p.id)+(lang==='pl'?'':'&lang='+lang)+(preview?'&preview=1':'');
 const facts=[num(field(p,'builtArea'))!==null?field(p,'builtArea')+' m²':'',num(field(p,'bedrooms'))!==null?'🛏 '+field(p,'bedrooms'):'',num(field(p,'bathrooms'))!==null?'🛁 '+field(p,'bathrooms'):''].filter(Boolean).join(' · ');
 const images=previewImages(p);
-return `<a class="project-card" href="${esc(href)}">${p.hotOffer===true?`<span class="hot-offer">${esc(hotLabels[lang])}</span>`:''}<img src="${esc(images[0]||'')}" data-images="${esc(JSON.stringify(images))}" data-index="0" alt="${esc(title)}" loading="lazy" decoding="async" onerror="nextPreviewImage(this)"><div class="card-body"><div class="card-meta">${esc(p.id)} · ${esc([field(p,'city'),field(p,'district')].filter(Boolean).join(' · '))}</div><h3>${esc(title)}</h3>${reduced?`<div class="reduction">${esc(t(17))} −${esc(((old-price)/old*100).toFixed(1))}%</div><div class="old-price">${esc(money(old))}</div>`:''}<div class="card-price">${esc(price===null?t(35):money(price))}</div>${p.id==='6-12-001'&&p.hotOffer===true?`<div class="price-condition">${esc(conditionLabels[lang])}</div>`:''}<div>${esc(facts)}</div><p>${esc(tr.shortIntro||tr.desc||p.desc||'')}</p><div class="card-link">${esc(t(16))} →</div></div></a>`;
+return `<a class="project-card" href="${esc(href)}">${p.hotOffer===true?`<span class="hot-offer">${esc(hotLabels[lang])}</span>`:''}<img src="${esc(images[0]||'')}" data-images="${esc(JSON.stringify(images))}" data-index="0" alt="${esc(title)}" loading="lazy" decoding="async" onerror="nextPreviewImage(this)"><div class="card-body"><div class="card-meta">${esc(p.id)} · ${esc([field(p,'city'),field(p,'district')].filter(Boolean).join(' · '))}</div><h3>${esc(title)}</h3>${reduced?`<div class="reduction">${esc(t(17))} −${esc(((old-price)/old*100).toFixed(1))}%</div><div class="old-price">${esc(money(old))}</div>`:''}<div class="card-price">${esc(price===null?t(35):money(price))}</div>${pendingLabel(p)?`<div class="availability-note">${esc(pendingLabel(p))}</div>`:''}${p.id==='6-12-001'&&p.hotOffer===true?`<div class="price-condition">${esc(conditionLabels[lang])}</div>`:''}<div>${esc(facts)}</div><p>${esc(tr.shortIntro||tr.desc||p.desc||'')}</p><div class="card-link">${esc(t(16))} →</div></div></a>`;
 }).join(''):`<div class="empty-filter">${esc(failed?t(19):t(18))}</div>`;
 }
 const formLabels={uk:["Ваше ім’я","Телефон / WhatsApp","Email","Повідомлення","Надіслати запит"],pl:["Twoje imię","Telefon / WhatsApp","Email","Wiadomość","Wyślij zapytanie"],es:["Tu nombre","Teléfono / WhatsApp","Email","Mensaje","Enviar consulta"],en:["Your name","Phone / WhatsApp","Email","Message","Send request"],ru:["Ваше имя","Телефон / WhatsApp","Email","Сообщение","Отправить запрос"]};
@@ -577,19 +575,7 @@ $('reset').onclick=()=>{
 keys.forEach(k=>$(k).value='');
 render();
 };
-const publicUrl='https://costa-blanca-invest.com/pl/resale/';
-$('fb').href='https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(publicUrl);
-$('copy').onclick=async()=>{
-try{
-await navigator.clipboard.writeText(publicUrl);
-$('copy').textContent=t(34);
-}catch{
-prompt(t(33),publicUrl);
-}
-};
 if(preview){
-$('fb').hidden=true;
-$('copy').hidden=true;
 const m=document.querySelector('meta[name=robots]');
 if(m)m.content='noindex, nofollow';
 }
