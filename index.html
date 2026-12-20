@@ -111,6 +111,15 @@
 }</script>
 <link rel="stylesheet" href="/assets/css/common.css"/>
 <link rel="stylesheet" href="/assets/css/home.css"/>
+<style>
+.hero-copy .cta-actions .category-entry{flex:1 1 190px;background:var(--primary-dark);color:#fff;border-color:var(--primary-dark);white-space:normal;text-align:center;min-height:54px}
+.hero-copy .cta-actions .category-entry:hover{filter:brightness(1.09)}
+.hero-copy .cta-actions .category-entry:focus-visible,#directions .direction-card:focus-visible{outline:3px solid var(--accent-dark);outline-offset:3px}
+#directions .direction-card .card-body{display:flex;flex-direction:column;align-items:flex-start}
+#directions .category-link{margin-top:auto;padding-top:12px;color:var(--primary-dark);font-weight:800;font-size:1rem}
+#featured .featured-all{display:flex;justify-content:center;margin-top:22px}
+@media (max-width:768px){.hero-copy .cta-actions .category-entry{flex:0 0 auto;width:100%}}
+</style>
 </head>
 <body>
 <header class="topbar">
@@ -118,12 +127,10 @@
 <a aria-label="Costa Blanca Invest — strona główna" class="brand" href="https://costa-blanca-invest.com/">Costa Blanca Invest</a>
 <nav aria-label="Główna nawigacja" class="nav">
 <a aria-current="page" href="https://costa-blanca-invest.com/">Strona główna</a>
-<a href="#contact">Kontakt</a>
-<a href="#directions">Kategorie</a>
-
-
 <a href="/pl/new-developments/">Nowe inwestycje</a>
-<a href="/pl/resale/">Rynek wtórny</a></nav>
+<a href="/pl/resale/">Rynek wtórny</a>
+<a href="#directions">Kategorie</a>
+<a href="#contact">Kontakt</a></nav>
 <div aria-label="Language switcher" class="lang-switcher">
 <button class="lang-btn active" data-lang="pl" type="button">🇵🇱 PL</button>
 <button class="lang-btn" data-lang="es" type="button">🇪🇸 ES</button>
@@ -145,8 +152,8 @@
 <p class="subtitle">Nowe inwestycje i mieszkania na sprzedaż w Torrevieja i Alicante. Pomagamy znaleźć właściwą nieruchomość w Hiszpanii.</p>
 <p class="lead">Dostajesz konkretną selekcję, jasną strategię zakupu i realne wsparcie na każdym etapie — od pierwszego kontaktu do finalizacji.</p>
 <div class="cta-actions">
-<a class="btn btn-main" href="/pl/new-developments/">Zobacz nowe inwestycje</a>
-<a class="btn" href="#directions">Poznaj kierunki zakupu</a>
+<a class="btn category-entry" href="/pl/new-developments/">Zobacz nowe inwestycje</a>
+<a class="btn category-entry" href="/pl/resale/">Zobacz rynek wtórny</a>
 <a class="btn btn-light" href="https://wa.me/34604158859?text=Interesuje%20mnie%20nieruchomo%C5%9B%C4%87%20na%20Costa%20Blanca." rel="noopener noreferrer" target="_blank">💬 WhatsApp</a>
 </div>
 <div class="stats-grid" style="width:100%;margin-top:28px;">
@@ -164,10 +171,9 @@
 </div>
 </div>
 </div>
-</section><section class="section-card" id="featured"><h2 id="featured-title">Polecane nieruchomości w Torrevieja</h2><p class="featured-intro" id="featured-intro">Ceny bezpośrednio od dewelopera. Bez prowizji dla kupującego w wybranych ofertach.</p><div class="directions-grid" id="featured-grid"></div><p id="featured-message" role="status"></p></section><a class="partner-preview" id="partner-preview" href="/pl/partners/"><img class="partner-tree" id="partner-tree" src="/images/christmas-tree.webp" alt="" width="1265" height="2048" loading="lazy" hidden/><div class="partner-copy"><p class="partner-kicker">Costa Blanca Invest · Program partnerski</p><h2 id="partner-title">ZARABIAJ Z NAMI!</h2><p id="partner-season">Poleć klienta przed Nowym Rokiem i zostań naszym partnerem!</p><span class="partner-commission" id="partner-commission">Prowizja od 5%</span><p id="partner-terms">Dla profesjonalnych pośredników w wybranych ofertach. Indywidualne warunki dla pozostałych partnerów.</p><p id="partner-audience">Agencje · Agenci · Ambasadorzy marki</p><span class="partner-cta" id="partner-cta">Zostań naszym partnerem →</span></div></a>
-<section class="section-card fade-up" id="directions">
-<h2>Nieruchomości w Hiszpanii na Costa Blanca – Torrevieja i Alicante</h2>
-<p class="center-text">Nowe inwestycje i mieszkania na sprzedaż w Torrevieja i Alicante. Pomagamy znaleźć właściwą nieruchomość w Hiszpanii.</p>
+</section><section class="section-card fade-up" id="directions">
+<h2>Wybierz kategorię nieruchomości</h2>
+<p class="center-text">Nowe inwestycje bezpośrednio od deweloperów i nieruchomości z rynku wtórnego.</p>
 <div class="directions-grid">
 <a class="direction-card card-investments" href="/pl/new-developments/">
 <img alt="Nowe inwestycje na Costa Blanca w Hiszpanii — apartamenty i wille od deweloperów nad morzem" decoding="async" fetchpriority="high" height="400" loading="eager" src="/images/new-developments-torrevieja.jpg" width="600"/>
@@ -175,6 +181,7 @@
 <div class="chip">Deweloperzy</div>
 <h3>Nowe inwestycje</h3>
 <p>Apartamenty, penthouse’y i wille od sprawdzonych deweloperów w Hiszpanii.</p>
+<span class="category-link">Zobacz katalog →</span>
 </div>
 </a>
 <a class="direction-card card-plots" href="/pl/resale/" id="resale">
@@ -184,11 +191,15 @@
 <div class="chip">Rynek wtórny</div>
 <h3>Rynek wtórny</h3>
 <p>Mieszkania, apartamenty i domy z rynku wtórnego w Torrevieja i Alicante.</p>
+<span class="category-link">Zobacz katalog →</span>
 </div>
 </a>
 
 </div>
 <div class="bank-note"><strong id="bank-title">Nieruchomości bankowe</strong> · <span id="bank-soon">Wkrótce</span></div></section>
+
+<section class="section-card" id="featured"><h2 id="featured-title">Polecane nowe inwestycje</h2><p class="featured-intro" id="featured-intro">Ceny bezpośrednio od dewelopera. Bez prowizji dla kupującego w wybranych ofertach.</p><div class="directions-grid" id="featured-grid"></div><p id="featured-message" role="status"></p><div class="featured-all"><a class="btn category-entry" id="featured-all-link" href="/pl/new-developments/">Wszystkie nowe inwestycje →</a></div></section><a class="partner-preview" id="partner-preview" href="/pl/partners/"><img class="partner-tree" id="partner-tree" src="/images/christmas-tree.webp" alt="" width="1265" height="2048" loading="lazy" hidden/><div class="partner-copy"><p class="partner-kicker">Costa Blanca Invest · Program partnerski</p><h2 id="partner-title">ZARABIAJ Z NAMI!</h2><p id="partner-season">Poleć klienta przed Nowym Rokiem i zostań naszym partnerem!</p><span class="partner-commission" id="partner-commission">Prowizja od 5%</span><p id="partner-terms">Dla profesjonalnych pośredników w wybranych ofertach. Indywidualne warunki dla pozostałych partnerów.</p><p id="partner-audience">Agencje · Agenci · Ambasadorzy marki</p><span class="partner-cta" id="partner-cta">Zostań naszym partnerem →</span></div></a>
+
 <section class="section-card fade-up" id="why-us">
 <h2>Dlaczego Costa Blanca Invest</h2>
 <p class="center-text">Łączymy selekcję ofert, znajomość rynku Costa Blanca i prostą ścieżkę współpracy dla klientów zagranicznych.</p>
@@ -319,7 +330,7 @@
     "subtitle": "Nowe inwestycje i mieszkania na sprzedaż w Torrevieja i Alicante. Pomagamy znaleźć właściwą nieruchomość w Hiszpanii.",
     "lead": "Dostajesz konkretną selekcję, jasną strategię zakupu i realne wsparcie na każdym etapie — od pierwszego kontaktu do finalizacji.",
     "hero_cta_1": "Zobacz nowe inwestycje",
-    "hero_cta_2": "Poznaj kierunki zakupu",
+    "hero_cta_2": "Zobacz rynek wtórny",
     "hero_cta_3": "💬 WhatsApp",
     "stat_1_n": "Strategia zamiast chaosu",
     "stat_1_t": "Nowe inwestycje i mieszkania na sprzedaż w Torrevieja i Alicante. Pomagamy znaleźć właściwą nieruchomość w Hiszpanii.",
@@ -327,8 +338,8 @@
     "stat_2_t": "Torrevieja i Alicante to nasz główny obszar działania. Bliskość morza, infrastruktura i dostęp do usług są ważne zarówno przy zakupie mieszkania do życia, jak i na wynajem.",
     "stat_3_n": "Dostęp do właściwych nieruchomości",
     "stat_3_t": "Proces zaczyna się od zrozumienia celu, budżetu i strategii. Pomagamy porównać oferty i uporządkować kolejne etapy zakupu; potencjał wzrostu wartości i wynajmu wymaga indywidualnej oceny.",
-    "directions_title": "Nieruchomości w Hiszpanii na Costa Blanca – Torrevieja i Alicante",
-    "directions_intro": "Nowe inwestycje i mieszkania na sprzedaż w Torrevieja i Alicante. Pomagamy znaleźć właściwą nieruchomość w Hiszpanii.",
+    "directions_title": "Wybierz kategorię nieruchomości",
+    "directions_intro": "Nowe inwestycje bezpośrednio od deweloperów i nieruchomości z rynku wtórnego.",
     "chip_1": "Deweloperzy",
     "card_1_h": "Nowe inwestycje",
     "card_1_p": "Apartamenty, penthouse’y i wille od sprawdzonych deweloperów w Hiszpanii.",
@@ -387,7 +398,7 @@
     "nav_resale": "Rynek wtórny",
     "bank_title": "Nieruchomości bankowe",
     "bank_soon": "Wkrótce",
-    "featured_title": "Polecane nieruchomości w Torrevieja",
+    "featured_title": "Polecane nowe inwestycje",
     "view_offer": "Zobacz ofertę",
     "extra_title": "Dodatkowe możliwości",
     "resale_cta": "Zapytaj o oferty"
@@ -411,7 +422,7 @@
     "subtitle": "Obra nueva y viviendas en venta en Torrevieja y Alicante. Te ayudamos a encontrar la propiedad adecuada en España.",
     "lead": "Trabajamos con clientes que buscan una compra segura, una ubicación sólida, potencial de inversión y un proceso fiable desde el primer contacto hasta el cierre.",
     "hero_cta_1": "Ver obra nueva",
-    "hero_cta_2": "Conocer opciones",
+    "hero_cta_2": "Ver segunda mano",
     "hero_cta_3": "💬 WhatsApp",
     "stat_1_n": "Opciones de compra",
     "stat_1_t": "Obra nueva y viviendas en venta en Torrevieja y Alicante. Te ayudamos a encontrar la propiedad adecuada en España.",
@@ -419,8 +430,8 @@
     "stat_2_t": "Torrevieja y Alicante son nuestras zonas prioritarias. La cercanía al mar, los servicios y la infraestructura importan tanto para vivir como para alquilar.",
     "stat_3_n": "Acceso a las propiedades adecuadas",
     "stat_3_t": "Empezamos por conocer el objetivo y presupuesto del comprador. Ayudamos a comparar ofertas y organizar la compra; la rentabilidad y la revalorización requieren una evaluación individual.",
-    "directions_title": "Inmuebles en España en Costa Blanca – Torrevieja y Alicante",
-    "directions_intro": "Obra nueva y viviendas en venta en Torrevieja y Alicante. Te ayudamos a encontrar la propiedad adecuada en España.",
+    "directions_title": "Elige la categoría de inmueble",
+    "directions_intro": "Obra nueva y propiedades de segunda mano.",
     "chip_1": "Promotores",
     "card_1_h": "Obra nueva",
     "card_1_p": "Apartamentos, áticos y villas de promotores fiables en España.",
@@ -479,7 +490,7 @@
     "nav_resale": "Segunda mano",
     "bank_title": "Inmuebles bancarios",
     "bank_soon": "Próximamente",
-    "featured_title": "Propiedades destacadas en Torrevieja",
+    "featured_title": "Obra nueva destacada",
     "view_offer": "Ver propiedad",
     "extra_title": "Otras posibilidades",
     "resale_cta": "Consultar ofertas"
@@ -503,7 +514,7 @@
     "subtitle": "New developments and homes for sale in Torrevieja and Alicante. We help you find the right property in Spain.",
     "lead": "We work with clients who are looking for a secure purchase, a strong location, investment potential, and a reliable process from first contact to closing.",
     "hero_cta_1": "View new developments",
-    "hero_cta_2": "Explore options",
+    "hero_cta_2": "View resale properties",
     "hero_cta_3": "💬 WhatsApp",
     "stat_1_n": "Buying options",
     "stat_1_t": "New developments and homes for sale in Torrevieja and Alicante. We help you find the right property in Spain.",
@@ -511,8 +522,8 @@
     "stat_2_t": "Torrevieja and Alicante are our priority areas. Proximity to the sea, services and infrastructure matter for both residential and rental purchases.",
     "stat_3_n": "Access to the right properties",
     "stat_3_t": "We start with your goals, budget and strategy, help compare offers and organise the purchase process. Rental returns and capital growth require individual assessment.",
-    "directions_title": "Property in Spain on Costa Blanca – Torrevieja and Alicante",
-    "directions_intro": "New developments and homes for sale in Torrevieja and Alicante. We help you find the right property in Spain.",
+    "directions_title": "Choose a property category",
+    "directions_intro": "New developments and resale properties.",
     "chip_1": "Developers",
     "card_1_h": "New developments",
     "card_1_p": "Apartments, penthouses and villas from reliable developers in Spain.",
@@ -571,7 +582,7 @@
     "nav_resale": "Resale properties",
     "bank_title": "Bank-owned properties",
     "bank_soon": "Coming soon",
-    "featured_title": "Featured properties in Torrevieja",
+    "featured_title": "Featured new developments",
     "view_offer": "View property",
     "extra_title": "Additional opportunities",
     "resale_cta": "Enquire about properties"
@@ -595,7 +606,7 @@
     "subtitle": "Новостройки и квартиры на продажу в Торревьехе и Аликанте. Помогаем подобрать недвижимость в Испании.",
     "lead": "Мы работаем с клиентами, для которых важны безопасная покупка, сильная локация, инвестиционный потенциал и понятный процесс от первого контакта до сделки.",
     "hero_cta_1": "Смотреть новостройки",
-    "hero_cta_2": "Изучить направления",
+    "hero_cta_2": "Смотреть вторичную недвижимость",
     "hero_cta_3": "💬 WhatsApp",
     "stat_1_n": "Варианты покупки",
     "stat_1_t": "Новостройки и квартиры на продажу в Торревьехе и Аликанте. Помогаем подобрать недвижимость в Испании.",
@@ -603,8 +614,8 @@
     "stat_2_t": "Торревьеха и Аликанте — наши приоритетные направления. Близость моря, инфраструктура и услуги важны для проживания и аренды.",
     "stat_3_n": "Доступ к нужным объектам",
     "stat_3_t": "Начинаем с цели, бюджета и стратегии покупателя. Помогаем сравнить предложения и организовать этапы покупки; доходность и рост стоимости требуют индивидуальной оценки.",
-    "directions_title": "Недвижимость в Испании на Costa Blanca – Торревьеха и Аликанте",
-    "directions_intro": "Новостройки и квартиры на продажу в Торревьехе и Аликанте. Помогаем подобрать недвижимость в Испании.",
+    "directions_title": "Выберите категорию недвижимости",
+    "directions_intro": "Новостройки и недвижимость на вторичном рынке.",
     "chip_1": "Застройщики",
     "card_1_h": "Новостройки",
     "card_1_p": "Апартаменты, пентхаусы и виллы от надёжных застройщиков в Испании.",
@@ -663,7 +674,7 @@
     "nav_resale": "Вторичная недвижимость",
     "bank_title": "Банковская недвижимость",
     "bank_soon": "Скоро",
-    "featured_title": "Рекомендуемые объекты в Торревьехе",
+    "featured_title": "Рекомендуемые новостройки",
     "view_offer": "Смотреть объект",
     "extra_title": "Дополнительные возможности",
     "resale_cta": "Запросить предложения"
@@ -685,7 +696,7 @@
     "subtitle": "Допомагаємо знайти житло на Коста-Бланці.",
     "lead": "Підбір пропозицій та підтримка на кожному етапі купівлі.",
     "hero_cta_1": "Переглянути новобудови",
-    "hero_cta_2": "Категорії нерухомості",
+    "hero_cta_2": "Переглянути вторинну нерухомість",
     "hero_cta_3": "💬 WhatsApp",
     "stat_1_n": "Стратегія замість хаосу",
     "stat_1_t": "Підбираємо житло відповідно до ваших потреб.",
@@ -693,8 +704,8 @@
     "stat_2_t": "Море, інфраструктура та комфорт для життя.",
     "stat_3_n": "Відповідні пропозиції",
     "stat_3_t": "Враховуємо мету, бюджет і перспективи об’єкта.",
-    "directions_title": "Категорії нерухомості",
-    "directions_intro": "Оберіть напрямок пошуку.",
+    "directions_title": "Оберіть категорію нерухомості",
+    "directions_intro": "Новобудови та нерухомість на вторинному ринку.",
     "chip_1": "Забудовники",
     "card_1_h": "Новобудови",
     "card_1_p": "Квартири, пентхауси та вілли від забудовників.",
@@ -749,7 +760,7 @@
     "nav_resale": "Вторинна нерухомість",
     "bank_title": "Банківська нерухомість",
     "bank_soon": "Незабаром",
-    "featured_title": "Рекомендована нерухомість у Торрев’єсі",
+    "featured_title": "Рекомендовані новобудови",
     "view_offer": "Переглянути об’єкт",
     "extra_title": "Додаткові можливості",
     "resale_cta": "Запитати пропозиції"
@@ -893,7 +904,7 @@ uk:['Ціни безпосередньо від забудовника. Без �
           heroBtns[0].textContent = t.hero_cta_1;
           heroBtns[0].href = buildLangUrl('/pl/new-developments/', state.currentLang);
           heroBtns[1].textContent = t.hero_cta_2;
-          heroBtns[1].href = '#directions';
+          heroBtns[1].href = buildLangUrl('/pl/resale/', state.currentLang);
           heroBtns[2].textContent = t.hero_cta_3 || t.write_now;
           heroBtns[2].href = `https://wa.me/34604158859?text=${encodeURIComponent(t.page_title)}`;
         }
@@ -910,6 +921,11 @@ uk:['Ціни безпосередньо від забудовника. Без �
         }
 
         if (directionCards.length >= 2) { [0,1].forEach(i=>{directionCards[i].querySelector('.chip').textContent=t['chip_'+(i+1)];directionCards[i].querySelector('h3').textContent=t['card_'+(i+1)+'_h'];directionCards[i].querySelector('p').textContent=t['card_'+(i+1)+'_p'];}); directionCards[0].href=buildLangUrl('/pl/new-developments/',state.currentLang); directionCards[1].href=buildLangUrl('/pl/resale/',state.currentLang); }
+
+        const catalogAction = {pl:'Zobacz katalog →',es:'Ver catálogo →',en:'View catalogue →',ru:'Смотреть каталог →',uk:'Переглянути каталог →'}[state.currentLang];
+        directionCards.forEach(card => {const link=card.querySelector('.category-link');if(link)link.textContent=catalogAction;});
+        const featuredAll=document.getElementById('featured-all-link');
+        if(featuredAll){featuredAll.textContent={pl:'Wszystkie nowe inwestycje →',es:'Toda la obra nueva →',en:'All new developments →',ru:'Все новостройки →',uk:'Усі новобудови →'}[state.currentLang];featuredAll.href=buildLangUrl('/pl/new-developments/',state.currentLang);}
 
         if (benefitCards.length >= 3) {
           document.querySelector('#why-us h2').textContent = t.why_title;
