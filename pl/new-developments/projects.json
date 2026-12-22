@@ -3137,4 +3137,349 @@
       }
     }
   }
+  [
+  {
+    "slug": "horizon-resort-ii-san-miguel-bungalow-2-bed",
+    "sortOrder": null,
+    "catalogTier": "curated-premium",
+    "status": "draft",
+    "title": "Horizon Resort II — Bungalow z 2 sypialniami i prywatnym ogrodem",
+    "image": "",
+    "images": [],
+    "href": "",
+    "price": "219 900 €",
+    "priceValue": 219900,
+    "currency": "EUR",
+    "filterLocation": "san-miguel-de-salinas",
+    "meta": "San Miguel de Salinas · Costa Blanca",
+    "desc": "2 sypialnie, 2 łazienki, prywatny ogród i wspólny basen. Oddanie planowane na wrzesień 2027 r.",
+    "chip": "Bungalow",
+    "seoTitle": "Horizon Resort II — Bungalow z 2 sypialniami i prywatnym ogrodem",
+    "seoDescription": "2 sypialnie, 2 łazienki, prywatny ogród i wspólny basen. Oddanie planowane na wrzesień 2027 r. Cena bez VAT i kosztów zakupu. Aktualną dostępność i dokładne parametry lokalu należy potwierdzić u dewelopera.",
+    "keywords": [
+      "San Miguel de Salinas",
+      "Costa Blanca",
+      "Bungalow",
+      "Horizon Resort II"
+    ],
+    "badges": [],
+    "cta": {
+      "pl": "Poproś o aktualną dostępność",
+      "es": "Solicitar disponibilidad actual",
+      "en": "Request current availability",
+      "ru": "Запросить актуальное наличие",
+      "ua": "Запитати актуальну наявність",
+      "uk": "Запитати актуальну наявність"
+    },
+    "objectCode": null,
+    "publicCode": null,
+    "canonicalSlug": "horizon-resort-ii-san-miguel-bungalow-2-bed",
+    "shareSlug": "horizon-resort-ii-san-miguel-bungalow-2-bed",
+    "location": {
+      "country": "Spain",
+      "province": "Alicante",
+      "city": "San Miguel de Salinas",
+      "area": "Costa Blanca",
+      "address": "San Miguel de Salinas · Costa Blanca",
+      "filterLocation": "san-miguel-de-salinas",
+      "distanceToSea": null,
+      "distanceToBeach": null,
+      "latitude": null,
+      "longitude": null,
+      "mapUrl": ""
+    },
+    "pricing": {
+      "currency": "EUR",
+      "priceText": "219 900 €",
+      "priceFrom": 219900,
+      "priceTo": 219900,
+      "priceStatus": "published_source_pending_confirmation",
+      "commission": null,
+      "vatIncluded": false,
+      "purchaseCostsIncluded": false
+    },
+    "specs": {
+      "propertyType": "Bungalow",
+      "bedrooms": "2",
+      "bathrooms": "2",
+      "builtArea": null,
+      "terraceArea": null,
+      "plotArea": null,
+      "gardenArea": "20.2 m²",
+      "floor": "Ground floor",
+      "pool": "Communal",
+      "parking": null
+    },
+    "construction": {
+      "deliveryYear": 2027,
+      "status": "under_construction",
+      "deliveryEstimate": "2027-09",
+      "paymentPlan": ""
+    },
+    "media": {
+      "mainImage": "",
+      "gallery": [],
+      "floorPlans": [],
+      "documents": []
+    },
+    "floorPlans": [],
+    "documents": [],
+    "translations": {
+      "pl": {
+        "title": "Horizon Resort II — Bungalow z 2 sypialniami i prywatnym ogrodem",
+        "meta": "San Miguel de Salinas · Costa Blanca",
+        "price": "219 900 €",
+        "desc": "2 sypialnie, 2 łazienki, prywatny ogród i wspólny basen. Oddanie planowane na wrzesień 2027 r.",
+        "chip": "Bungalow",
+        "alt": "Horizon Resort II — Bungalow z 2 sypialniami i prywatnym ogrodem",
+        "shortIntro": "2 sypialnie, 2 łazienki, prywatny ogród i wspólny basen. Oddanie planowane na wrzesień 2027 r.",
+        "pageDescription": "2 sypialnie, 2 łazienki, prywatny ogród i wspólny basen. Oddanie planowane na wrzesień 2027 r. Cena bez VAT i kosztów zakupu. Aktualną dostępność i dokładne parametry lokalu należy potwierdzić u dewelopera.",
+        "seoTitle": "Horizon Resort II — Bungalow z 2 sypialniami i prywatnym ogrodem",
+        "seoDescription": "2 sypialnie, 2 łazienki, prywatny ogród i wspólny basen. Oddanie planowane na wrzesień 2027 r. Cena bez VAT i kosztów zakupu. Aktualną dostępność i dokładne parametry lokalu należy potwierdzić u dewelopera.",
+        "focusKeyword": "Horizon Resort II — Bungalow z 2 sypialniami i prywatnym ogrodem"
+      },
+      "es": {
+        "title": "Horizon Resort II — Bungalow de 2 dormitorios con jardín privado",
+        "meta": "San Miguel de Salinas · Costa Blanca",
+        "price": "219 900 €",
+        "desc": "2 dormitorios, 2 baños, jardín privado y piscina comunitaria. Entrega prevista en septiembre de 2027.",
+        "chip": "Bungalow",
+        "alt": "Horizon Resort II — Bungalow de 2 dormitorios con jardín privado",
+        "shortIntro": "2 dormitorios, 2 baños, jardín privado y piscina comunitaria. Entrega prevista en septiembre de 2027.",
+        "pageDescription": "2 dormitorios, 2 baños, jardín privado y piscina comunitaria. Entrega prevista en septiembre de 2027. Precio sin IVA ni gastos de compraventa. Consultar disponibilidad y características exactas de la unidad con la promotora.",
+        "seoTitle": "Horizon Resort II — Bungalow de 2 dormitorios con jardín privado",
+        "seoDescription": "2 dormitorios, 2 baños, jardín privado y piscina comunitaria. Entrega prevista en septiembre de 2027. Precio sin IVA ni gastos de compraventa. Consultar disponibilidad y características exactas de la unidad con la promotora.",
+        "focusKeyword": "Horizon Resort II — Bungalow de 2 dormitorios con jardín privado"
+      },
+      "en": {
+        "title": "Horizon Resort II — Two-bedroom bungalow with private garden",
+        "meta": "San Miguel de Salinas · Costa Blanca",
+        "price": "219 900 €",
+        "desc": "2 bedrooms, 2 bathrooms, a private garden and communal pool. Expected delivery in September 2027.",
+        "chip": "Bungalow",
+        "alt": "Horizon Resort II — Two-bedroom bungalow with private garden",
+        "shortIntro": "2 bedrooms, 2 bathrooms, a private garden and communal pool. Expected delivery in September 2027.",
+        "pageDescription": "2 bedrooms, 2 bathrooms, a private garden and communal pool. Expected delivery in September 2027. Price excludes VAT and purchase costs. Confirm current availability and exact unit specifications with the developer.",
+        "seoTitle": "Horizon Resort II — Two-bedroom bungalow with private garden",
+        "seoDescription": "2 bedrooms, 2 bathrooms, a private garden and communal pool. Expected delivery in September 2027. Price excludes VAT and purchase costs. Confirm current availability and exact unit specifications with the developer.",
+        "focusKeyword": "Horizon Resort II — Two-bedroom bungalow with private garden"
+      },
+      "ru": {
+        "title": "Horizon Resort II — Бунгало с двумя спальнями и частным садом",
+        "meta": "San Miguel de Salinas · Costa Blanca",
+        "price": "219 900 €",
+        "desc": "2 спальни, 2 санузла, частный сад и общий бассейн. Планируемая сдача — сентябрь 2027 года.",
+        "chip": "Бунгало",
+        "alt": "Horizon Resort II — Бунгало с двумя спальнями и частным садом",
+        "shortIntro": "2 спальни, 2 санузла, частный сад и общий бассейн. Планируемая сдача — сентябрь 2027 года.",
+        "pageDescription": "2 спальни, 2 санузла, частный сад и общий бассейн. Планируемая сдача — сентябрь 2027 года. Цена без НДС и расходов на покупку. Актуальное наличие и точные характеристики конкретного объекта необходимо подтвердить у застройщика.",
+        "seoTitle": "Horizon Resort II — Бунгало с двумя спальнями и частным садом",
+        "seoDescription": "2 спальни, 2 санузла, частный сад и общий бассейн. Планируемая сдача — сентябрь 2027 года. Цена без НДС и расходов на покупку. Актуальное наличие и точные характеристики конкретного объекта необходимо подтвердить у застройщика.",
+        "focusKeyword": "Horizon Resort II — Бунгало с двумя спальнями и частным садом"
+      },
+      "ua": {
+        "title": "Horizon Resort II — Бунгало з двома спальнями та приватним садом",
+        "meta": "San Miguel de Salinas · Costa Blanca",
+        "price": "219 900 €",
+        "desc": "2 спальні, 2 санвузли, приватний сад і спільний басейн. Запланована здача — вересень 2027 року.",
+        "chip": "Бунгало",
+        "alt": "Horizon Resort II — Бунгало з двома спальнями та приватним садом",
+        "shortIntro": "2 спальні, 2 санвузли, приватний сад і спільний басейн. Запланована здача — вересень 2027 року.",
+        "pageDescription": "2 спальні, 2 санвузли, приватний сад і спільний басейн. Запланована здача — вересень 2027 року. Ціна без ПДВ та витрат на купівлю. Актуальну наявність і точні характеристики конкретного об’єкта необхідно підтвердити у забудовника.",
+        "seoTitle": "Horizon Resort II — Бунгало з двома спальнями та приватним садом",
+        "seoDescription": "2 спальні, 2 санвузли, приватний сад і спільний басейн. Запланована здача — вересень 2027 року. Ціна без ПДВ та витрат на купівлю. Актуальну наявність і точні характеристики конкретного об’єкта необхідно підтвердити у забудовника.",
+        "focusKeyword": "Horizon Resort II — Бунгало з двома спальнями та приватним садом"
+      },
+      "uk": {
+        "title": "Horizon Resort II — Бунгало з двома спальнями та приватним садом",
+        "meta": "San Miguel de Salinas · Costa Blanca",
+        "price": "219 900 €",
+        "desc": "2 спальні, 2 санвузли, приватний сад і спільний басейн. Запланована здача — вересень 2027 року.",
+        "chip": "Бунгало",
+        "alt": "Horizon Resort II — Бунгало з двома спальнями та приватним садом",
+        "shortIntro": "2 спальні, 2 санвузли, приватний сад і спільний басейн. Запланована здача — вересень 2027 року.",
+        "pageDescription": "2 спальні, 2 санвузли, приватний сад і спільний басейн. Запланована здача — вересень 2027 року. Ціна без ПДВ та витрат на купівлю. Актуальну наявність і точні характеристики конкретного об’єкта необхідно підтвердити у забудовника.",
+        "seoTitle": "Horizon Resort II — Бунгало з двома спальнями та приватним садом",
+        "seoDescription": "2 спальні, 2 санвузли, приватний сад і спільний басейн. Запланована здача — вересень 2027 року. Ціна без ПДВ та витрат на купівлю. Актуальну наявність і точні характеристики конкретного об’єкта необхідно підтвердити у забудовника.",
+        "focusKeyword": "Horizon Resort II — Бунгало з двома спальнями та приватним садом"
+      }
+    },
+    "publication": {
+      "ready": false,
+      "reason": "Подтвердить актуальные параметры и наличие; получить разрешенные фото/планы, присвоить уникальный код CBI, проверить фильтр города и дубли."
+    }
+  },
+  {
+    "slug": "horizon-resort-san-miguel-bungalow-2-bed",
+    "sortOrder": null,
+    "catalogTier": "curated-premium",
+    "status": "draft",
+    "title": "Horizon Resort — Bungalow z 2 sypialniami i prywatnym ogrodem",
+    "image": "",
+    "images": [],
+    "href": "",
+    "price": "224 900 €",
+    "priceValue": 224900,
+    "currency": "EUR",
+    "filterLocation": "san-miguel-de-salinas",
+    "meta": "San Miguel de Salinas · Costa Blanca",
+    "desc": "2 sypialnie, 2 łazienki, prywatny ogród i wspólny basen. W ofercie jako gotowy do zamieszkania.",
+    "chip": "Bungalow",
+    "seoTitle": "Horizon Resort — Bungalow z 2 sypialniami i prywatnym ogrodem",
+    "seoDescription": "2 sypialnie, 2 łazienki, prywatny ogród i wspólny basen. W ofercie jako gotowy do zamieszkania. Cena bez VAT i kosztów zakupu. Aktualną dostępność i dokładne parametry lokalu należy potwierdzić u dewelopera.",
+    "keywords": [
+      "San Miguel de Salinas",
+      "Costa Blanca",
+      "Bungalow",
+      "Horizon Resort"
+    ],
+    "badges": [],
+    "cta": {
+      "pl": "Poproś o aktualną dostępność",
+      "es": "Solicitar disponibilidad actual",
+      "en": "Request current availability",
+      "ru": "Запросить актуальное наличие",
+      "ua": "Запитати актуальну наявність",
+      "uk": "Запитати актуальну наявність"
+    },
+    "objectCode": null,
+    "publicCode": null,
+    "canonicalSlug": "horizon-resort-san-miguel-bungalow-2-bed",
+    "shareSlug": "horizon-resort-san-miguel-bungalow-2-bed",
+    "location": {
+      "country": "Spain",
+      "province": "Alicante",
+      "city": "San Miguel de Salinas",
+      "area": "Costa Blanca",
+      "address": "San Miguel de Salinas · Costa Blanca",
+      "filterLocation": "san-miguel-de-salinas",
+      "distanceToSea": null,
+      "distanceToBeach": null,
+      "latitude": null,
+      "longitude": null,
+      "mapUrl": ""
+    },
+    "pricing": {
+      "currency": "EUR",
+      "priceText": "224 900 €",
+      "priceFrom": 224900,
+      "priceTo": 224900,
+      "priceStatus": "published_source_pending_confirmation",
+      "commission": null,
+      "vatIncluded": false,
+      "purchaseCostsIncluded": false
+    },
+    "specs": {
+      "propertyType": "Bungalow",
+      "bedrooms": "2",
+      "bathrooms": "2",
+      "builtArea": "68.2 m²",
+      "terraceArea": null,
+      "plotArea": null,
+      "gardenArea": "33.44 m²",
+      "floor": "Ground floor",
+      "pool": "Communal",
+      "parking": null
+    },
+    "construction": {
+      "deliveryYear": 2026,
+      "status": "completed_reported",
+      "deliveryEstimate": "2026-Q4",
+      "paymentPlan": ""
+    },
+    "media": {
+      "mainImage": "",
+      "gallery": [],
+      "floorPlans": [],
+      "documents": []
+    },
+    "floorPlans": [],
+    "documents": [],
+    "translations": {
+      "pl": {
+        "title": "Horizon Resort — Bungalow z 2 sypialniami i prywatnym ogrodem",
+        "meta": "San Miguel de Salinas · Costa Blanca",
+        "price": "224 900 €",
+        "desc": "2 sypialnie, 2 łazienki, prywatny ogród i wspólny basen. W ofercie jako gotowy do zamieszkania.",
+        "chip": "Bungalow",
+        "alt": "Horizon Resort — Bungalow z 2 sypialniami i prywatnym ogrodem",
+        "shortIntro": "2 sypialnie, 2 łazienki, prywatny ogród i wspólny basen. W ofercie jako gotowy do zamieszkania.",
+        "pageDescription": "2 sypialnie, 2 łazienki, prywatny ogród i wspólny basen. W ofercie jako gotowy do zamieszkania. Cena bez VAT i kosztów zakupu. Aktualną dostępność i dokładne parametry lokalu należy potwierdzić u dewelopera.",
+        "seoTitle": "Horizon Resort — Bungalow z 2 sypialniami i prywatnym ogrodem",
+        "seoDescription": "2 sypialnie, 2 łazienki, prywatny ogród i wspólny basen. W ofercie jako gotowy do zamieszkania. Cena bez VAT i kosztów zakupu. Aktualną dostępność i dokładne parametry lokalu należy potwierdzić u dewelopera.",
+        "focusKeyword": "Horizon Resort — Bungalow z 2 sypialniami i prywatnym ogrodem"
+      },
+      "es": {
+        "title": "Horizon Resort — Bungalow de 2 dormitorios con jardín privado",
+        "meta": "San Miguel de Salinas · Costa Blanca",
+        "price": "224 900 €",
+        "desc": "2 dormitorios, 2 baños, jardín privado y piscina comunitaria. Anunciado como listo para entrar a vivir.",
+        "chip": "Bungalow",
+        "alt": "Horizon Resort — Bungalow de 2 dormitorios con jardín privado",
+        "shortIntro": "2 dormitorios, 2 baños, jardín privado y piscina comunitaria. Anunciado como listo para entrar a vivir.",
+        "pageDescription": "2 dormitorios, 2 baños, jardín privado y piscina comunitaria. Anunciado como listo para entrar a vivir. Precio sin IVA ni gastos de compraventa. Consultar disponibilidad y características exactas de la unidad con la promotora.",
+        "seoTitle": "Horizon Resort — Bungalow de 2 dormitorios con jardín privado",
+        "seoDescription": "2 dormitorios, 2 baños, jardín privado y piscina comunitaria. Anunciado como listo para entrar a vivir. Precio sin IVA ni gastos de compraventa. Consultar disponibilidad y características exactas de la unidad con la promotora.",
+        "focusKeyword": "Horizon Resort — Bungalow de 2 dormitorios con jardín privado"
+      },
+      "en": {
+        "title": "Horizon Resort — Two-bedroom bungalow with private garden",
+        "meta": "San Miguel de Salinas · Costa Blanca",
+        "price": "224 900 €",
+        "desc": "2 bedrooms, 2 bathrooms, a private garden and communal pool. Advertised as ready to move in.",
+        "chip": "Bungalow",
+        "alt": "Horizon Resort — Two-bedroom bungalow with private garden",
+        "shortIntro": "2 bedrooms, 2 bathrooms, a private garden and communal pool. Advertised as ready to move in.",
+        "pageDescription": "2 bedrooms, 2 bathrooms, a private garden and communal pool. Advertised as ready to move in. Price excludes VAT and purchase costs. Confirm current availability and exact unit specifications with the developer.",
+        "seoTitle": "Horizon Resort — Two-bedroom bungalow with private garden",
+        "seoDescription": "2 bedrooms, 2 bathrooms, a private garden and communal pool. Advertised as ready to move in. Price excludes VAT and purchase costs. Confirm current availability and exact unit specifications with the developer.",
+        "focusKeyword": "Horizon Resort — Two-bedroom bungalow with private garden"
+      },
+      "ru": {
+        "title": "Horizon Resort — Бунгало с двумя спальнями и частным садом",
+        "meta": "San Miguel de Salinas · Costa Blanca",
+        "price": "224 900 €",
+        "desc": "2 спальни, 2 санузла, частный сад и общий бассейн. В объявлении указано, что объект готов к заселению.",
+        "chip": "Бунгало",
+        "alt": "Horizon Resort — Бунгало с двумя спальнями и частным садом",
+        "shortIntro": "2 спальни, 2 санузла, частный сад и общий бассейн. В объявлении указано, что объект готов к заселению.",
+        "pageDescription": "2 спальни, 2 санузла, частный сад и общий бассейн. В объявлении указано, что объект готов к заселению. Цена без НДС и расходов на покупку. Актуальное наличие и точные характеристики конкретного объекта необходимо подтвердить у застройщика.",
+        "seoTitle": "Horizon Resort — Бунгало с двумя спальнями и частным садом",
+        "seoDescription": "2 спальни, 2 санузла, частный сад и общий бассейн. В объявлении указано, что объект готов к заселению. Цена без НДС и расходов на покупку. Актуальное наличие и точные характеристики конкретного объекта необходимо подтвердить у застройщика.",
+        "focusKeyword": "Horizon Resort — Бунгало с двумя спальнями и частным садом"
+      },
+      "ua": {
+        "title": "Horizon Resort — Бунгало з двома спальнями та приватним садом",
+        "meta": "San Miguel de Salinas · Costa Blanca",
+        "price": "224 900 €",
+        "desc": "2 спальні, 2 санвузли, приватний сад і спільний басейн. В оголошенні зазначено, що об’єкт готовий до заселення.",
+        "chip": "Бунгало",
+        "alt": "Horizon Resort — Бунгало з двома спальнями та приватним садом",
+        "shortIntro": "2 спальні, 2 санвузли, приватний сад і спільний басейн. В оголошенні зазначено, що об’єкт готовий до заселення.",
+        "pageDescription": "2 спальні, 2 санвузли, приватний сад і спільний басейн. В оголошенні зазначено, що об’єкт готовий до заселення. Ціна без ПДВ та витрат на купівлю. Актуальну наявність і точні характеристики конкретного об’єкта необхідно підтвердити у забудовника.",
+        "seoTitle": "Horizon Resort — Бунгало з двома спальнями та приватним садом",
+        "seoDescription": "2 спальні, 2 санвузли, приватний сад і спільний басейн. В оголошенні зазначено, що об’єкт готовий до заселення. Ціна без ПДВ та витрат на купівлю. Актуальну наявність і точні характеристики конкретного об’єкта необхідно підтвердити у забудовника.",
+        "focusKeyword": "Horizon Resort — Бунгало з двома спальнями та приватним садом"
+      },
+      "uk": {
+        "title": "Horizon Resort — Бунгало з двома спальнями та приватним садом",
+        "meta": "San Miguel de Salinas · Costa Blanca",
+        "price": "224 900 €",
+        "desc": "2 спальні, 2 санвузли, приватний сад і спільний басейн. В оголошенні зазначено, що об’єкт готовий до заселення.",
+        "chip": "Бунгало",
+        "alt": "Horizon Resort — Бунгало з двома спальнями та приватним садом",
+        "shortIntro": "2 спальні, 2 санвузли, приватний сад і спільний басейн. В оголошенні зазначено, що об’єкт готовий до заселення.",
+        "pageDescription": "2 спальні, 2 санвузли, приватний сад і спільний басейн. В оголошенні зазначено, що об’єкт готовий до заселення. Ціна без ПДВ та витрат на купівлю. Актуальну наявність і точні характеристики конкретного об’єкта необхідно підтвердити у забудовника.",
+        "seoTitle": "Horizon Resort — Бунгало з двома спальнями та приватним садом",
+        "seoDescription": "2 спальні, 2 санвузли, приватний сад і спільний басейн. В оголошенні зазначено, що об’єкт готовий до заселення. Ціна без ПДВ та витрат на купівлю. Актуальну наявність і точні характеристики конкретного об’єкта необхідно підтвердити у забудовника.",
+        "focusKeyword": "Horizon Resort — Бунгало з двома спальнями та приватним садом"
+      }
+    },
+    "publication": {
+      "ready": false,
+      "reason": "Подтвердить актуальные параметры и наличие; получить разрешенные фото/планы, присвоить уникальный код CBI, проверить фильтр города и дубли."
+    }
+  }
+]
+
 ]
