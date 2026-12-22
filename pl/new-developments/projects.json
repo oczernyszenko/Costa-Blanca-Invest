@@ -3140,13 +3140,13 @@
   ,
   {
     "slug": "horizon-resort-ii-san-miguel-bungalow-2-bed",
-    "sortOrder": null,
+    "sortOrder": 10,
     "catalogTier": "curated-premium",
-    "status": "draft",
+    "status": "active",
     "title": "Horizon Resort II — Bungalow z 2 sypialniami i prywatnym ogrodem",
     "image": "",
     "images": [],
-    "href": "",
+    "href": "/pl/property/?category=new-developments&slug=horizon-resort-ii-san-miguel-bungalow-2-bed",
     "price": "219 900 €",
     "priceValue": 219900,
     "currency": "EUR",
@@ -3171,8 +3171,8 @@
       "ua": "Запитати актуальну наявність",
       "uk": "Запитати актуальну наявність"
     },
-    "objectCode": null,
-    "publicCode": null,
+    "objectCode": "786",
+    "publicCode": "CBI-786",
     "canonicalSlug": "horizon-resort-ii-san-miguel-bungalow-2-bed",
     "shareSlug": "horizon-resort-ii-san-miguel-bungalow-2-bed",
     "location": {
@@ -3193,7 +3193,7 @@
       "priceText": "219 900 €",
       "priceFrom": 219900,
       "priceTo": 219900,
-      "priceStatus": "published_source_pending_confirmation",
+      "priceStatus": "published",
       "commission": null,
       "vatIncluded": false,
       "purchaseCostsIncluded": false
@@ -3305,19 +3305,21 @@
       }
     },
     "publication": {
-      "ready": false,
-      "reason": "Подтвердить актуальные параметры и наличие; получить разрешенные фото/планы, присвоить уникальный код CBI, проверить фильтр города и дубли."
+      "ready": true,
+      "availabilityConfirmationRequired": true,
+      "mediaPending": true,
+      "reason": "Публичная карточка с указанием, что актуальное наличие и характеристики необходимо подтвердить. Фотографии пока не загружены."
     }
   },
   {
     "slug": "horizon-resort-san-miguel-bungalow-2-bed",
-    "sortOrder": null,
+    "sortOrder": 11,
     "catalogTier": "curated-premium",
-    "status": "draft",
+    "status": "active",
     "title": "Horizon Resort — Bungalow z 2 sypialniami i prywatnym ogrodem",
     "image": "",
     "images": [],
-    "href": "",
+    "href": "/pl/property/?category=new-developments&slug=horizon-resort-san-miguel-bungalow-2-bed",
     "price": "224 900 €",
     "priceValue": 224900,
     "currency": "EUR",
@@ -3342,8 +3344,8 @@
       "ua": "Запитати актуальну наявність",
       "uk": "Запитати актуальну наявність"
     },
-    "objectCode": null,
-    "publicCode": null,
+    "objectCode": "787",
+    "publicCode": "CBI-787",
     "canonicalSlug": "horizon-resort-san-miguel-bungalow-2-bed",
     "shareSlug": "horizon-resort-san-miguel-bungalow-2-bed",
     "location": {
@@ -3364,7 +3366,7 @@
       "priceText": "224 900 €",
       "priceFrom": 224900,
       "priceTo": 224900,
-      "priceStatus": "published_source_pending_confirmation",
+      "priceStatus": "published",
       "commission": null,
       "vatIncluded": false,
       "purchaseCostsIncluded": false
@@ -3476,8 +3478,10 @@
       }
     },
     "publication": {
-      "ready": false,
-      "reason": "Подтвердить актуальные параметры и наличие; получить разрешенные фото/планы, присвоить уникальный код CBI, проверить фильтр города и дубли."
+      "ready": true,
+      "availabilityConfirmationRequired": true,
+      "mediaPending": true,
+      "reason": "Публичная карточка с указанием, что актуальное наличие и характеристики необходимо подтвердить. Фотографии пока не загружены."
     }
   }
 ]
