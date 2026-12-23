@@ -185,40 +185,32 @@ async function generateOne(p, category, lang, buffer) {
   ].filter(Boolean);
 
   const marketingTitle = tr?.marketingTitle || tr?.title || (lang === 'pl' ? p.marketingTitle : undefined) || title;
-  const words = String(marketingTitle).split(/\s+/);
-  const lines = [''];
-  for (const word of words) {
-    const i = lines.length - 1;
-    if (lines[i] && (lines[i] + ' ' + word).length > 32 && i === 0) lines.push(word);
-    else lines[i] += (lines[i] ? ' ' : '') + word;
+  // Full-frame property photograph. All commercial copy goes into OG metadata.
+  // For a small aspect-ratio difference use a centred cover; otherwise retain
+  // the entire original photograph and fill the remaining area with the same
+  // photograph, softly blurred (no white bands or overlay over the property).
+  const normalized = await sharp(buffer).rotate().png().toBuffer();
+  const {width, height} = await sharp(normalized).metadata();
+  if (!width || !height) throw new Error('Invalid image dimensions');
+  const targetRatio = 1200 / 630;
+  const sourceRatio = width / height;
+  const retained = Math.min(sourceRatio / targetRatio, targetRatio / sourceRatio);
+  let jpg;
+  if (retained >= 0.92) {
+    jpg = await sharp(normalized).resize(1200, 630, {
+      fit:'cover', position:'centre'
+    }).jpeg({quality:92, mozjpeg:true}).toBuffer();
+  } else {
+    const background = await sharp(normalized).resize(1200, 630, {
+      fit:'cover', position:'centre'
+    }).blur(28).modulate({brightness:0.86}).flatten({background:'#183746'}).png().toBuffer();
+    const foreground = await sharp(normalized).resize(1200, 630, {
+      fit:'inside'
+    }).flatten({background:'#183746'}).png().toBuffer();
+    jpg = await sharp(background).composite([
+      {input:foreground, gravity:'centre'}
+    ]).jpeg({quality:92, mozjpeg:true}).toBuffer();
   }
-  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630">
-    <g font-family="DejaVu Sans, sans-serif">
-      ${badges.map((label,i) => `<rect x="32" y="${28+i*49}" width="${Math.min(1136,Math.max(240,label.length*15+32))}" height="42" fill="${i===0 && hot ? '#82333d' : '#92774d'}"/>
-      <text x="48" y="${56+i*49}" font-size="21" font-weight="700" fill="#ffffff">${esc(label)}</text>`).join('')}
-      <rect y="425" width="1200" height="205" fill="#FAF9F6"/>
-      <rect y="425" width="1200" height="3" fill="#B49A70"/>
-      <text x="36" y="457" font-size="17" letter-spacing="3" fill="#78664b">COSTA BLANCA INVEST</text>
-      ${lines.map((line,i) => `<text x="36" y="${496+i*38}" font-size="${Math.min(36,Math.floor(1100/Math.max(1,line.length)))}" font-weight="700" fill="#202020">${esc(line)}</text>`).join('')}
-      <text x="36" y="584" font-size="23" fill="#555555">${esc(location)}</text>
-      ${negotiable ? `<text x="36" y="612" font-size="17" fill="#555555">${esc(t[4])}</text>` : ''}
-      ${reduced ? `<text x="1164" y="490" text-anchor="end" font-size="24" fill="#777777" text-decoration="line-through">${esc(oldPrice)}</text>
-      <text x="1164" y="522" text-anchor="end" font-size="23" fill="#82333d">−${esc(discount)}%</text>` : ''}
-      <text x="1164" y="575" text-anchor="end" font-size="${Math.min(48,Math.floor(650/Math.max(1,price.length)))}" font-weight="700" fill="#92774d">${esc(price)}</text>
-      <text x="1164" y="610" text-anchor="end" font-size="17" fill="#555555">${esc(t[6])} ›</text>
-    </g>
-  </svg>`;
-
-  const photo = await sharp(buffer).rotate().resize(1200,425,{
-    fit:'cover', position:'centre'
-  }).png().toBuffer();
-
-  const jpg = await sharp({
-    create:{width:1200,height:630,channels:3,background:'#FAF9F6'}
-  }).composite([
-    {input:photo,top:0,left:0},
-    {input:Buffer.from(svg),top:0,left:0}
-  ]).jpeg({quality:92}).toBuffer();
 
   const hash = crypto
     .createHash('sha256')
@@ -235,14 +227,15 @@ async function generateOne(p, category, lang, buffer) {
   const targetUrl =
     `${SITE}/pl/property/?category=${category}&slug=${encodeURIComponent(slug)}&lang=${lang}`;
 
-  const shareTitle = hot
-    ? `🔥 ${t[1]} — ${marketingTitle}`
-    : marketingTitle;
+  // Price first: some social clients hide the description or shorten the title.
+  // Keep the site name in og:site_name and the full marketing title in the page.
+  const shareTitle = [price, hot ? `🔥 ${t[1]}` : '', marketingTitle]
+    .filter(Boolean).join(' · ');
 
   const description = [
-    hot ? t[1] : '',
+    ...badges,
     negotiable ? `${t[4]}: ${price}` : price,
-    reduced ? `${t[5]}: ${oldPrice}` : '',
+    reduced ? `${t[5]}: ${oldPrice} (−${discount}%)` : '',
     location,
     tr?.seoDescription || tr?.desc ||
     p.seoDescription ||
