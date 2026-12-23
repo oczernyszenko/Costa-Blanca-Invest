@@ -33,16 +33,40 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          for category in new-developments resale; do
-            for folder in share share-images; do
-              directory="pl/$category/$folder"
-              if [ -d "$directory" ]; then
-                git add -- "$directory"
-              fi
+          # Other workflows (sitemap, partner landings) can update main
+          # while images are being rendered. Never force-push or overwrite
+          # their changes: regenerate from the latest main and retry.
+          for attempt in 1 2 3; do
+            for category in new-developments resale; do
+              for folder in share share-images; do
+                directory="pl/$category/$folder"
+                if [ -d "$directory" ]; then
+                  git add -- "$directory"
+                fi
+              done
             done
-          done
-          git add -- pl/partners/share-images
-          if ! git diff --cached --quiet; then
+            if [ -d pl/partners/share-images ]; then
+              git add -- pl/partners/share-images
+            fi
+            if git diff --cached --quiet; then
+              echo "No preview changes"
+              exit 0
+            fi
             git commit -m "Update property and partner previews"
-            git push
-          fi
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+
+            if [ "$attempt" -eq 3 ]; then
+              echo "::error::Preview publishing failed after 3 attempts."
+              exit 1
+            fi
+            git fetch origin main
+            if [ "$(git rev-parse FETCH_HEAD)" = "$(git rev-parse HEAD^)" ]; then
+              echo "::error::Push failed without a concurrent update; check permissions."
+              exit 1
+            fi
+            # This is only the temporary Actions checkout, not a remote reset.
+            git reset --hard FETCH_HEAD
+            node pl/new-developments/scripts/generate-share-pages.js
+          done
